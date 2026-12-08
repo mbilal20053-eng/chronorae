@@ -1,0 +1,2105 @@
+{
+ "voice": "en-GB-RyanNeural",
+ "rate_percent": 4.0,
+ "duration": 54.528,
+ "script_words": 130,
+ "words_per_minute": 143.0,
+ "boundary_events": [
+  {
+   "text": "Over",
+   "offset": 358,
+   "start": 0.16,
+   "dur": 0.276437
+  },
+  {
+   "text": "two",
+   "offset": 363,
+   "start": 0.448458,
+   "dur": 0.228375
+  },
+  {
+   "text": "million",
+   "offset": 367,
+   "start": 0.688854,
+   "dur": 0.396625
+  },
+  {
+   "text": "stone",
+   "offset": 375,
+   "start": 1.0975,
+   "dur": 0.360583
+  },
+  {
+   "text": "blocks",
+   "offset": 381,
+   "start": 1.470104,
+   "dur": 0.627896
+  },
+  {
+   "text": "How",
+   "offset": 410,
+   "start": 2.372979,
+   "dur": 0.240375
+  },
+  {
+   "text": "were",
+   "offset": 414,
+   "start": 2.625375,
+   "dur": 0.084125
+  },
+  {
+   "text": "they",
+   "offset": 419,
+   "start": 2.721541,
+   "dur": 0.132208
+  },
+  {
+   "text": "moved",
+   "offset": 424,
+   "start": 2.86577,
+   "dur": 0.745211
+  },
+  {
+   "text": "Around",
+   "offset": 452,
+   "start": 4.190958,
+   "dur": 0.420666
+  },
+  {
+   "text": "twenty-six",
+   "offset": 459,
+   "start": 4.623645,
+   "dur": 0.576916
+  },
+  {
+   "text": "hundred",
+   "offset": 470,
+   "start": 5.212604,
+   "dur": 0.3125
+  },
+  {
+   "text": "BC",
+   "offset": 478,
+   "start": 5.537125,
+   "dur": 0.504812
+  },
+  {
+   "text": "Khufu's",
+   "offset": 520,
+   "start": 6.234229,
+   "dur": 0.432687
+  },
+  {
+   "text": "pyramid",
+   "offset": 538,
+   "start": 6.678937,
+   "dur": 0.420666
+  },
+  {
+   "text": "rose",
+   "offset": 546,
+   "start": 7.111625,
+   "dur": 0.348562
+  },
+  {
+   "text": "at",
+   "offset": 551,
+   "start": 7.472208,
+   "dur": 0.084125
+  },
+  {
+   "text": "Giza",
+   "offset": 590,
+   "start": 7.568375,
+   "dur": 0.735587
+  },
+  {
+   "text": "Most",
+   "offset": 606,
+   "start": 8.453375,
+   "dur": 0.348562
+  },
+  {
+   "text": "of",
+   "offset": 611,
+   "start": 8.813937,
+   "dur": 0.060104
+  },
+  {
+   "text": "its",
+   "offset": 614,
+   "start": 8.886062,
+   "dur": 0.132208
+  },
+  {
+   "text": "stone",
+   "offset": 618,
+   "start": 9.030291,
+   "dur": 0.3125
+  },
+  {
+   "text": "was",
+   "offset": 624,
+   "start": 9.354812,
+   "dur": 0.132208
+  },
+  {
+   "text": "cut",
+   "offset": 628,
+   "start": 9.499041,
+   "dur": 0.240375
+  },
+  {
+   "text": "nearby",
+   "offset": 632,
+   "start": 9.751437,
+   "dur": 0.751929
+  },
+  {
+   "text": "But",
+   "offset": 661,
+   "start": 10.892604,
+   "dur": 0.15625
+  },
+  {
+   "text": "its",
+   "offset": 665,
+   "start": 11.060875,
+   "dur": 0.120187
+  },
+  {
+   "text": "fine",
+   "offset": 669,
+   "start": 11.193083,
+   "dur": 0.288458
+  },
+  {
+   "text": "white",
+   "offset": 674,
+   "start": 11.493562,
+   "dur": 0.228375
+  },
+  {
+   "text": "casing",
+   "offset": 680,
+   "start": 11.733937,
+   "dur": 0.372604
+  },
+  {
+   "text": "came",
+   "offset": 687,
+   "start": 12.118562,
+   "dur": 0.264416
+  },
+  {
+   "text": "from",
+   "offset": 692,
+   "start": 12.395,
+   "dur": 0.180291
+  },
+  {
+   "text": "Tura",
+   "offset": 733,
+   "start": 12.587312,
+   "dur": 0.420666
+  },
+  {
+   "text": "across",
+   "offset": 749,
+   "start": 13.17625,
+   "dur": 0.360583
+  },
+  {
+   "text": "the",
+   "offset": 756,
+   "start": 13.548854,
+   "dur": 0.084125
+  },
+  {
+   "text": "Nile",
+   "offset": 760,
+   "start": 13.645,
+   "dur": 0.710596
+  },
+  {
+   "text": "In",
+   "offset": 787,
+   "start": 14.86,
+   "dur": 0.16827
+  },
+  {
+   "text": "twenty",
+   "offset": 790,
+   "start": 15.040291,
+   "dur": 0.3125
+  },
+  {
+   "text": "thirteen",
+   "offset": 797,
+   "start": 15.364812,
+   "dur": 0.588937
+  },
+  {
+   "text": "near",
+   "offset": 807,
+   "start": 16.182125,
+   "dur": 0.204333
+  },
+  {
+   "text": "the",
+   "offset": 812,
+   "start": 16.398458,
+   "dur": 0.096145
+  },
+  {
+   "text": "Red",
+   "offset": 816,
+   "start": 16.506625,
+   "dur": 0.240375
+  },
+  {
+   "text": "Sea",
+   "offset": 820,
+   "start": 16.759041,
+   "dur": 0.336541
+  },
+  {
+   "text": "archaeologists",
+   "offset": 825,
+   "start": 17.37202,
+   "dur": 0.78125
+  },
+  {
+   "text": "found",
+   "offset": 840,
+   "start": 18.165291,
+   "dur": 0.288458
+  },
+  {
+   "text": "Egypt's",
+   "offset": 846,
+   "start": 18.46577,
+   "dur": 0.432687
+  },
+  {
+   "text": "oldest",
+   "offset": 854,
+   "start": 18.910479,
+   "dur": 0.336541
+  },
+  {
+   "text": "inscribed",
+   "offset": 861,
+   "start": 19.259041,
+   "dur": 0.456729
+  },
+  {
+   "text": "papyri",
+   "offset": 871,
+   "start": 19.727791,
+   "dur": 0.649041
+  },
+  {
+   "text": "including",
+   "offset": 879,
+   "start": 20.605187,
+   "dur": 0.46875
+  },
+  {
+   "text": "logbooks",
+   "offset": 889,
+   "start": 21.085958,
+   "dur": 0.48077
+  },
+  {
+   "text": "from",
+   "offset": 898,
+   "start": 21.57875,
+   "dur": 0.144229
+  },
+  {
+   "text": "an",
+   "offset": 903,
+   "start": 21.735,
+   "dur": 0.060104
+  },
+  {
+   "text": "inspector",
+   "offset": 906,
+   "start": 21.807125,
+   "dur": 1.565875
+  },
+  {
+   "text": "Merer",
+   "offset": 953,
+   "start": 22.564333,
+   "dur": 0.808667
+  },
+  {
+   "text": "His",
+   "offset": 970,
+   "start": 23.353166,
+   "dur": 0.216354
+  },
+  {
+   "text": "crew",
+   "offset": 974,
+   "start": 23.581541,
+   "dur": 0.240375
+  },
+  {
+   "text": "of",
+   "offset": 979,
+   "start": 23.833937,
+   "dur": 0.060104
+  },
+  {
+   "text": "about",
+   "offset": 982,
+   "start": 23.906062,
+   "dur": 0.276437
+  },
+  {
+   "text": "forty",
+   "offset": 988,
+   "start": 24.19452,
+   "dur": 0.384625
+  },
+  {
+   "text": "loaded",
+   "offset": 994,
+   "start": 24.591145,
+   "dur": 0.336541
+  },
+  {
+   "text": "Tura",
+   "offset": 1037,
+   "start": 24.939708,
+   "dur": 0.32452
+  },
+  {
+   "text": "limestone",
+   "offset": 1052,
+   "start": 25.27625,
+   "dur": 0.564895
+  },
+  {
+   "text": "onto",
+   "offset": 1062,
+   "start": 25.853166,
+   "dur": 0.204333
+  },
+  {
+   "text": "boats",
+   "offset": 1067,
+   "start": 26.06952,
+   "dur": 1.458654
+  },
+  {
+   "text": "bound",
+   "offset": 1073,
+   "start": 26.394041,
+   "dur": 1.134133
+  },
+  {
+   "text": "for",
+   "offset": 1079,
+   "start": 26.706541,
+   "dur": 0.821633
+  },
+  {
+   "text": "Giza",
+   "offset": 1119,
+   "start": 26.814708,
+   "dur": 0.713466
+  },
+  {
+   "text": "On",
+   "offset": 1156,
+   "start": 28.005666,
+   "dur": 0.216354
+  },
+  {
+   "text": "land",
+   "offset": 1159,
+   "start": 28.234041,
+   "dur": 0.360583
+  },
+  {
+   "text": "stones",
+   "offset": 1165,
+   "start": 28.786916,
+   "dur": 0.432687
+  },
+  {
+   "text": "likely",
+   "offset": 1172,
+   "start": 29.231645,
+   "dur": 0.336541
+  },
+  {
+   "text": "rode",
+   "offset": 1179,
+   "start": 29.580187,
+   "dur": 1.338487
+  },
+  {
+   "text": "on",
+   "offset": 1184,
+   "start": 29.916729,
+   "dur": 1.001945
+  },
+  {
+   "text": "sledges",
+   "offset": 1187,
+   "start": 30.072979,
+   "dur": 0.845695
+  },
+  {
+   "text": "A",
+   "offset": 1196,
+   "start": 31.114229,
+   "dur": 0.144229
+  },
+  {
+   "text": "tomb",
+   "offset": 1198,
+   "start": 31.270479,
+   "dur": 0.276437
+  },
+  {
+   "text": "painting",
+   "offset": 1203,
+   "start": 31.558937,
+   "dur": 0.444708
+  },
+  {
+   "text": "centuries",
+   "offset": 1213,
+   "start": 32.23202,
+   "dur": 0.504812
+  },
+  {
+   "text": "later",
+   "offset": 1223,
+   "start": 32.748854,
+   "dur": 0.336541
+  },
+  {
+   "text": "shows",
+   "offset": 1230,
+   "start": 33.301729,
+   "dur": 0.264416
+  },
+  {
+   "text": "water",
+   "offset": 1236,
+   "start": 33.578166,
+   "dur": 0.336541
+  },
+  {
+   "text": "poured",
+   "offset": 1242,
+   "start": 33.926729,
+   "dur": 0.252395
+  },
+  {
+   "text": "before",
+   "offset": 1249,
+   "start": 34.1911449,
+   "dur": 0.240375
+  },
+  {
+   "text": "a",
+   "offset": 1256,
+   "start": 34.443562,
+   "dur": 0.048083
+  },
+  {
+   "text": "sledge",
+   "offset": 1258,
+   "start": 34.5036449,
+   "dur": 0.384625
+  },
+  {
+   "text": "hauling",
+   "offset": 1265,
+   "start": 34.900291,
+   "dur": 1.613941
+  },
+  {
+   "text": "a",
+   "offset": 1273,
+   "start": 35.212791,
+   "dur": 1.301441
+  },
+  {
+   "text": "colossal",
+   "offset": 1275,
+   "start": 35.2728949,
+   "dur": 1.241337
+  },
+  {
+   "text": "statue",
+   "offset": 1284,
+   "start": 35.693562,
+   "dur": 0.82067
+  },
+  {
+   "text": "Tests",
+   "offset": 1292,
+   "start": 36.614625,
+   "dur": 0.384625
+  },
+  {
+   "text": "show",
+   "offset": 1298,
+   "start": 37.01125,
+   "dur": 1.816367
+  },
+  {
+   "text": "damp",
+   "offset": 1303,
+   "start": 37.239625,
+   "dur": 1.587992
+  },
+  {
+   "text": "sand",
+   "offset": 1308,
+   "start": 37.552125,
+   "dur": 1.275492
+  },
+  {
+   "text": "can",
+   "offset": 1313,
+   "start": 37.816541,
+   "dur": 1.011076
+  },
+  {
+   "text": "halve",
+   "offset": 1317,
+   "start": 37.94875,
+   "dur": 0.878866
+  },
+  {
+   "text": "the",
+   "offset": 1323,
+   "start": 38.237208,
+   "dur": 0.590409
+  },
+  {
+   "text": "pull",
+   "offset": 1327,
+   "start": 38.321354,
+   "dur": 0.506262
+  },
+  {
+   "text": "Going",
+   "offset": 1354,
+   "start": 39.350104,
+   "dur": 0.774993
+  },
+  {
+   "text": "up",
+   "offset": 1360,
+   "start": 39.6866449,
+   "dur": 0.438452
+  },
+  {
+   "text": "Most",
+   "offset": 1364,
+   "start": 40.403375,
+   "dur": 1.824992
+  },
+  {
+   "text": "experts",
+   "offset": 1369,
+   "start": 40.824041,
+   "dur": 1.404326
+  },
+  {
+   "text": "say",
+   "offset": 1377,
+   "start": 41.304812,
+   "dur": 0.923555
+  },
+  {
+   "text": "ramps",
+   "offset": 1381,
+   "start": 41.5211449,
+   "dur": 0.707222
+  },
+  {
+   "text": "At",
+   "offset": 1388,
+   "start": 42.46625,
+   "dur": 0.16827
+  },
+  {
+   "text": "Hatnub",
+   "offset": 1429,
+   "start": 42.646541,
+   "dur": 0.408645
+  },
+  {
+   "text": "quarry",
+   "offset": 1446,
+   "start": 43.067208,
+   "dur": 0.384625
+  },
+  {
+   "text": "a",
+   "offset": 1454,
+   "start": 43.620104,
+   "dur": 0.036062
+  },
+  {
+   "text": "steep",
+   "offset": 1456,
+   "start": 43.668166,
+   "dur": 0.300479
+  },
+  {
+   "text": "one",
+   "offset": 1462,
+   "start": 43.980666,
+   "dur": 0.204333
+  },
+  {
+   "text": "from",
+   "offset": 1466,
+   "start": 44.1970199,
+   "dur": 0.16827
+  },
+  {
+   "text": "Khufu's",
+   "offset": 1509,
+   "start": 44.377312,
+   "dur": 0.420666
+  },
+  {
+   "text": "time",
+   "offset": 1527,
+   "start": 44.81,
+   "dur": 0.276437
+  },
+  {
+   "text": "has",
+   "offset": 1532,
+   "start": 45.098458,
+   "dur": 0.144229
+  },
+  {
+   "text": "post",
+   "offset": 1536,
+   "start": 45.254708,
+   "dur": 0.276437
+  },
+  {
+   "text": "holes",
+   "offset": 1541,
+   "start": 45.543166,
+   "dur": 2.286085
+  },
+  {
+   "text": "likely",
+   "offset": 1548,
+   "start": 46.084041,
+   "dur": 1.74521
+  },
+  {
+   "text": "for",
+   "offset": 1555,
+   "start": 46.444625,
+   "dur": 1.384626
+  },
+  {
+   "text": "hauling",
+   "offset": 1559,
+   "start": 46.564812,
+   "dur": 1.264439
+  },
+  {
+   "text": "ropes",
+   "offset": 1567,
+   "start": 46.9975,
+   "dur": 0.831751
+  },
+  {
+   "text": "Giza's",
+   "offset": 1632,
+   "start": 48.090583,
+   "dur": 1.437995
+  },
+  {
+   "text": "exact",
+   "offset": 1649,
+   "start": 48.475187,
+   "dur": 1.053391
+  },
+  {
+   "text": "design",
+   "offset": 1655,
+   "start": 48.787687,
+   "dur": 0.740891
+  },
+  {
+   "text": "Still",
+   "offset": 1663,
+   "start": 49.780875,
+   "dur": 1.124992
+  },
+  {
+   "text": "debated",
+   "offset": 1669,
+   "start": 50.141437,
+   "dur": 0.76443
+  },
+  {
+   "text": "The",
+   "offset": 1699,
+   "start": 51.390666,
+   "dur": 1.438009
+  },
+  {
+   "text": "stones",
+   "offset": 1703,
+   "start": 51.558937,
+   "dur": 1.269738
+  },
+  {
+   "text": "are",
+   "offset": 1710,
+   "start": 51.955583,
+   "dur": 0.873092
+  },
+  {
+   "text": "silent",
+   "offset": 1714,
+   "start": 52.039708,
+   "dur": 0.788967
+  },
+  {
+   "text": "Merer's",
+   "offset": 1759,
+   "start": 53.080958,
+   "dur": 1.500005
+  },
+  {
+   "text": "logbooks",
+   "offset": 1777,
+   "start": 53.5016449,
+   "dur": 1.079318
+  },
+  {
+   "text": "aren't",
+   "offset": 1786,
+   "start": 54.018458,
+   "dur": 0.562505
+  }
+ ],
+ "words": [
+  {
+   "line": 1,
+   "index": 0,
+   "text": "Over",
+   "start": 0.16,
+   "end": 0.436,
+   "spoken": [
+    "Over"
+   ]
+  },
+  {
+   "line": 1,
+   "index": 1,
+   "text": "two",
+   "start": 0.448,
+   "end": 0.677,
+   "spoken": [
+    "two"
+   ]
+  },
+  {
+   "line": 1,
+   "index": 2,
+   "text": "million",
+   "start": 0.689,
+   "end": 1.085,
+   "spoken": [
+    "million"
+   ]
+  },
+  {
+   "line": 1,
+   "index": 3,
+   "text": "stone",
+   "start": 1.097,
+   "end": 1.458,
+   "spoken": [
+    "stone"
+   ]
+  },
+  {
+   "line": 1,
+   "index": 4,
+   "text": "blocks.",
+   "start": 1.47,
+   "end": 2.098,
+   "spoken": [
+    "blocks"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 0,
+   "text": "How",
+   "start": 2.373,
+   "end": 2.613,
+   "spoken": [
+    "How"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 1,
+   "text": "were",
+   "start": 2.625,
+   "end": 2.71,
+   "spoken": [
+    "were"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 2,
+   "text": "they",
+   "start": 2.722,
+   "end": 2.854,
+   "spoken": [
+    "they"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 3,
+   "text": "moved?",
+   "start": 2.866,
+   "end": 3.611,
+   "spoken": [
+    "moved"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 0,
+   "text": "Around",
+   "start": 4.191,
+   "end": 4.612,
+   "spoken": [
+    "Around"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 1,
+   "text": "2600",
+   "start": 4.624,
+   "end": 5.525,
+   "spoken": [
+    "twenty-six",
+    "hundred"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 2,
+   "text": "BC,",
+   "start": 5.537,
+   "end": 6.042,
+   "spoken": [
+    "BC"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 3,
+   "text": "Khufu's",
+   "start": 6.234,
+   "end": 6.667,
+   "spoken": [
+    "Khufu's"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 4,
+   "text": "pyramid",
+   "start": 6.679,
+   "end": 7.1,
+   "spoken": [
+    "pyramid"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 5,
+   "text": "rose",
+   "start": 7.112,
+   "end": 7.46,
+   "spoken": [
+    "rose"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 6,
+   "text": "at",
+   "start": 7.472,
+   "end": 7.556,
+   "spoken": [
+    "at"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 7,
+   "text": "Giza.",
+   "start": 7.568,
+   "end": 8.304,
+   "spoken": [
+    "Giza"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 0,
+   "text": "Most",
+   "start": 8.453,
+   "end": 8.802,
+   "spoken": [
+    "Most"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 1,
+   "text": "of",
+   "start": 8.814,
+   "end": 8.874,
+   "spoken": [
+    "of"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 2,
+   "text": "its",
+   "start": 8.886,
+   "end": 9.018,
+   "spoken": [
+    "its"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 3,
+   "text": "stone",
+   "start": 9.03,
+   "end": 9.343,
+   "spoken": [
+    "stone"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 4,
+   "text": "was",
+   "start": 9.355,
+   "end": 9.487,
+   "spoken": [
+    "was"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 5,
+   "text": "cut",
+   "start": 9.499,
+   "end": 9.739,
+   "spoken": [
+    "cut"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 6,
+   "text": "nearby.",
+   "start": 9.751,
+   "end": 10.503,
+   "spoken": [
+    "nearby"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 0,
+   "text": "But",
+   "start": 10.893,
+   "end": 11.049,
+   "spoken": [
+    "But"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 1,
+   "text": "its",
+   "start": 11.061,
+   "end": 11.181,
+   "spoken": [
+    "its"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 2,
+   "text": "fine",
+   "start": 11.193,
+   "end": 11.482,
+   "spoken": [
+    "fine"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 3,
+   "text": "white",
+   "start": 11.494,
+   "end": 11.722,
+   "spoken": [
+    "white"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 4,
+   "text": "casing",
+   "start": 11.734,
+   "end": 12.107,
+   "spoken": [
+    "casing"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 0,
+   "text": "came",
+   "start": 12.119,
+   "end": 12.383,
+   "spoken": [
+    "came"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 1,
+   "text": "from",
+   "start": 12.395,
+   "end": 12.575,
+   "spoken": [
+    "from"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 2,
+   "text": "Tura,",
+   "start": 12.587,
+   "end": 13.008,
+   "spoken": [
+    "Tura"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 3,
+   "text": "across",
+   "start": 13.176,
+   "end": 13.537,
+   "spoken": [
+    "across"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 4,
+   "text": "the",
+   "start": 13.549,
+   "end": 13.633,
+   "spoken": [
+    "the"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 5,
+   "text": "Nile.",
+   "start": 13.645,
+   "end": 14.356,
+   "spoken": [
+    "Nile"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 0,
+   "text": "In",
+   "start": 14.86,
+   "end": 15.028,
+   "spoken": [
+    "In"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 1,
+   "text": "2013,",
+   "start": 15.04,
+   "end": 15.954,
+   "spoken": [
+    "twenty",
+    "thirteen"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 2,
+   "text": "near",
+   "start": 16.182,
+   "end": 16.386,
+   "spoken": [
+    "near"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 3,
+   "text": "the",
+   "start": 16.398,
+   "end": 16.495,
+   "spoken": [
+    "the"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 4,
+   "text": "Red",
+   "start": 16.507,
+   "end": 16.747,
+   "spoken": [
+    "Red"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 5,
+   "text": "Sea,",
+   "start": 16.759,
+   "end": 17.096,
+   "spoken": [
+    "Sea"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 6,
+   "text": "archaeologists",
+   "start": 17.372,
+   "end": 18.153,
+   "spoken": [
+    "archaeologists"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 0,
+   "text": "found",
+   "start": 18.165,
+   "end": 18.454,
+   "spoken": [
+    "found"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 1,
+   "text": "Egypt's",
+   "start": 18.466,
+   "end": 18.898,
+   "spoken": [
+    "Egypt's"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 2,
+   "text": "oldest",
+   "start": 18.91,
+   "end": 19.247,
+   "spoken": [
+    "oldest"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 3,
+   "text": "inscribed",
+   "start": 19.259,
+   "end": 19.716,
+   "spoken": [
+    "inscribed"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 4,
+   "text": "papyri,",
+   "start": 19.728,
+   "end": 20.377,
+   "spoken": [
+    "papyri"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 0,
+   "text": "including",
+   "start": 20.605,
+   "end": 21.074,
+   "spoken": [
+    "including"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 1,
+   "text": "logbooks",
+   "start": 21.086,
+   "end": 21.567,
+   "spoken": [
+    "logbooks"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 2,
+   "text": "from",
+   "start": 21.579,
+   "end": 21.723,
+   "spoken": [
+    "from"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 3,
+   "text": "an",
+   "start": 21.735,
+   "end": 21.795,
+   "spoken": [
+    "an"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 4,
+   "text": "inspector,",
+   "start": 21.807,
+   "end": 22.564,
+   "spoken": [
+    "inspector"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 5,
+   "text": "Merer.",
+   "start": 22.564,
+   "end": 23.353,
+   "spoken": [
+    "Merer"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 0,
+   "text": "His",
+   "start": 23.353,
+   "end": 23.57,
+   "spoken": [
+    "His"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 1,
+   "text": "crew",
+   "start": 23.582,
+   "end": 23.822,
+   "spoken": [
+    "crew"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 2,
+   "text": "of",
+   "start": 23.834,
+   "end": 23.894,
+   "spoken": [
+    "of"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 3,
+   "text": "about",
+   "start": 23.906,
+   "end": 24.182,
+   "spoken": [
+    "about"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 4,
+   "text": "forty",
+   "start": 24.195,
+   "end": 24.579,
+   "spoken": [
+    "forty"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 5,
+   "text": "loaded",
+   "start": 24.591,
+   "end": 24.928,
+   "spoken": [
+    "loaded"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 6,
+   "text": "Tura",
+   "start": 24.94,
+   "end": 25.264,
+   "spoken": [
+    "Tura"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 7,
+   "text": "limestone",
+   "start": 25.276,
+   "end": 25.841,
+   "spoken": [
+    "limestone"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 0,
+   "text": "onto",
+   "start": 25.853,
+   "end": 26.057,
+   "spoken": [
+    "onto"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 1,
+   "text": "boats",
+   "start": 26.07,
+   "end": 26.394,
+   "spoken": [
+    "boats"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 2,
+   "text": "bound",
+   "start": 26.394,
+   "end": 26.707,
+   "spoken": [
+    "bound"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 3,
+   "text": "for",
+   "start": 26.707,
+   "end": 26.815,
+   "spoken": [
+    "for"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 4,
+   "text": "Giza.",
+   "start": 26.815,
+   "end": 27.528,
+   "spoken": [
+    "Giza"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 0,
+   "text": "On",
+   "start": 28.006,
+   "end": 28.222,
+   "spoken": [
+    "On"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 1,
+   "text": "land,",
+   "start": 28.234,
+   "end": 28.595,
+   "spoken": [
+    "land"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 2,
+   "text": "stones",
+   "start": 28.787,
+   "end": 29.22,
+   "spoken": [
+    "stones"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 3,
+   "text": "likely",
+   "start": 29.232,
+   "end": 29.568,
+   "spoken": [
+    "likely"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 4,
+   "text": "rode",
+   "start": 29.58,
+   "end": 29.917,
+   "spoken": [
+    "rode"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 5,
+   "text": "on",
+   "start": 29.917,
+   "end": 30.073,
+   "spoken": [
+    "on"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 6,
+   "text": "sledges.",
+   "start": 30.073,
+   "end": 30.919,
+   "spoken": [
+    "sledges"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 0,
+   "text": "A",
+   "start": 31.114,
+   "end": 31.258,
+   "spoken": [
+    "A"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 1,
+   "text": "tomb",
+   "start": 31.27,
+   "end": 31.547,
+   "spoken": [
+    "tomb"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 2,
+   "text": "painting,",
+   "start": 31.559,
+   "end": 32.004,
+   "spoken": [
+    "painting"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 3,
+   "text": "centuries",
+   "start": 32.232,
+   "end": 32.737,
+   "spoken": [
+    "centuries"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 4,
+   "text": "later,",
+   "start": 32.749,
+   "end": 33.085,
+   "spoken": [
+    "later"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 5,
+   "text": "shows",
+   "start": 33.302,
+   "end": 33.566,
+   "spoken": [
+    "shows"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 6,
+   "text": "water",
+   "start": 33.578,
+   "end": 33.915,
+   "spoken": [
+    "water"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 0,
+   "text": "poured",
+   "start": 33.927,
+   "end": 34.179,
+   "spoken": [
+    "poured"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 1,
+   "text": "before",
+   "start": 34.191,
+   "end": 34.432,
+   "spoken": [
+    "before"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 2,
+   "text": "a",
+   "start": 34.444,
+   "end": 34.492,
+   "spoken": [
+    "a"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 3,
+   "text": "sledge",
+   "start": 34.504,
+   "end": 34.888,
+   "spoken": [
+    "sledge"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 4,
+   "text": "hauling",
+   "start": 34.9,
+   "end": 35.213,
+   "spoken": [
+    "hauling"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 5,
+   "text": "a",
+   "start": 35.213,
+   "end": 35.273,
+   "spoken": [
+    "a"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 6,
+   "text": "colossal",
+   "start": 35.273,
+   "end": 35.694,
+   "spoken": [
+    "colossal"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 7,
+   "text": "statue.",
+   "start": 35.694,
+   "end": 36.514,
+   "spoken": [
+    "statue"
+   ]
+  },
+  {
+   "line": 15,
+   "index": 0,
+   "text": "Tests",
+   "start": 36.615,
+   "end": 36.999,
+   "spoken": [
+    "Tests"
+   ]
+  },
+  {
+   "line": 15,
+   "index": 1,
+   "text": "show",
+   "start": 37.011,
+   "end": 37.24,
+   "spoken": [
+    "show"
+   ]
+  },
+  {
+   "line": 15,
+   "index": 2,
+   "text": "damp",
+   "start": 37.24,
+   "end": 37.552,
+   "spoken": [
+    "damp"
+   ]
+  },
+  {
+   "line": 15,
+   "index": 3,
+   "text": "sand",
+   "start": 37.552,
+   "end": 37.817,
+   "spoken": [
+    "sand"
+   ]
+  },
+  {
+   "line": 15,
+   "index": 4,
+   "text": "can",
+   "start": 37.817,
+   "end": 37.949,
+   "spoken": [
+    "can"
+   ]
+  },
+  {
+   "line": 15,
+   "index": 5,
+   "text": "halve",
+   "start": 37.949,
+   "end": 38.237,
+   "spoken": [
+    "halve"
+   ]
+  },
+  {
+   "line": 15,
+   "index": 6,
+   "text": "the",
+   "start": 38.237,
+   "end": 38.321,
+   "spoken": [
+    "the"
+   ]
+  },
+  {
+   "line": 15,
+   "index": 7,
+   "text": "pull.",
+   "start": 38.321,
+   "end": 38.828,
+   "spoken": [
+    "pull"
+   ]
+  },
+  {
+   "line": 16,
+   "index": 0,
+   "text": "Going",
+   "start": 39.35,
+   "end": 39.687,
+   "spoken": [
+    "Going"
+   ]
+  },
+  {
+   "line": 16,
+   "index": 1,
+   "text": "up?",
+   "start": 39.687,
+   "end": 40.125,
+   "spoken": [
+    "up"
+   ]
+  },
+  {
+   "line": 16,
+   "index": 2,
+   "text": "Most",
+   "start": 40.403,
+   "end": 40.824,
+   "spoken": [
+    "Most"
+   ]
+  },
+  {
+   "line": 16,
+   "index": 3,
+   "text": "experts",
+   "start": 40.824,
+   "end": 41.305,
+   "spoken": [
+    "experts"
+   ]
+  },
+  {
+   "line": 16,
+   "index": 4,
+   "text": "say",
+   "start": 41.305,
+   "end": 41.521,
+   "spoken": [
+    "say"
+   ]
+  },
+  {
+   "line": 16,
+   "index": 5,
+   "text": "ramps.",
+   "start": 41.521,
+   "end": 42.228,
+   "spoken": [
+    "ramps"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 0,
+   "text": "At",
+   "start": 42.466,
+   "end": 42.635,
+   "spoken": [
+    "At"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 1,
+   "text": "Hatnub",
+   "start": 42.647,
+   "end": 43.055,
+   "spoken": [
+    "Hatnub"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 2,
+   "text": "quarry,",
+   "start": 43.067,
+   "end": 43.452,
+   "spoken": [
+    "quarry"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 3,
+   "text": "a",
+   "start": 43.62,
+   "end": 43.656,
+   "spoken": [
+    "a"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 4,
+   "text": "steep",
+   "start": 43.668,
+   "end": 43.969,
+   "spoken": [
+    "steep"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 5,
+   "text": "one",
+   "start": 43.981,
+   "end": 44.185,
+   "spoken": [
+    "one"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 6,
+   "text": "from",
+   "start": 44.197,
+   "end": 44.365,
+   "spoken": [
+    "from"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 7,
+   "text": "Khufu's",
+   "start": 44.377,
+   "end": 44.798,
+   "spoken": [
+    "Khufu's"
+   ]
+  },
+  {
+   "line": 17,
+   "index": 8,
+   "text": "time",
+   "start": 44.81,
+   "end": 45.086,
+   "spoken": [
+    "time"
+   ]
+  },
+  {
+   "line": 18,
+   "index": 0,
+   "text": "has",
+   "start": 45.098,
+   "end": 45.243,
+   "spoken": [
+    "has"
+   ]
+  },
+  {
+   "line": 18,
+   "index": 1,
+   "text": "post",
+   "start": 45.255,
+   "end": 45.531,
+   "spoken": [
+    "post"
+   ]
+  },
+  {
+   "line": 18,
+   "index": 2,
+   "text": "holes,",
+   "start": 45.543,
+   "end": 46.084,
+   "spoken": [
+    "holes"
+   ]
+  },
+  {
+   "line": 18,
+   "index": 3,
+   "text": "likely",
+   "start": 46.084,
+   "end": 46.445,
+   "spoken": [
+    "likely"
+   ]
+  },
+  {
+   "line": 18,
+   "index": 4,
+   "text": "for",
+   "start": 46.445,
+   "end": 46.565,
+   "spoken": [
+    "for"
+   ]
+  },
+  {
+   "line": 18,
+   "index": 5,
+   "text": "hauling",
+   "start": 46.565,
+   "end": 46.998,
+   "spoken": [
+    "hauling"
+   ]
+  },
+  {
+   "line": 18,
+   "index": 6,
+   "text": "ropes.",
+   "start": 46.998,
+   "end": 47.829,
+   "spoken": [
+    "ropes"
+   ]
+  },
+  {
+   "line": 19,
+   "index": 0,
+   "text": "Giza's",
+   "start": 48.091,
+   "end": 48.475,
+   "spoken": [
+    "Giza's"
+   ]
+  },
+  {
+   "line": 19,
+   "index": 1,
+   "text": "exact",
+   "start": 48.475,
+   "end": 48.788,
+   "spoken": [
+    "exact"
+   ]
+  },
+  {
+   "line": 19,
+   "index": 2,
+   "text": "design?",
+   "start": 48.788,
+   "end": 49.529,
+   "spoken": [
+    "design"
+   ]
+  },
+  {
+   "line": 19,
+   "index": 3,
+   "text": "Still",
+   "start": 49.781,
+   "end": 50.141,
+   "spoken": [
+    "Still"
+   ]
+  },
+  {
+   "line": 19,
+   "index": 4,
+   "text": "debated.",
+   "start": 50.141,
+   "end": 50.906,
+   "spoken": [
+    "debated"
+   ]
+  },
+  {
+   "line": 20,
+   "index": 0,
+   "text": "The",
+   "start": 51.391,
+   "end": 51.559,
+   "spoken": [
+    "The"
+   ]
+  },
+  {
+   "line": 20,
+   "index": 1,
+   "text": "stones",
+   "start": 51.559,
+   "end": 51.956,
+   "spoken": [
+    "stones"
+   ]
+  },
+  {
+   "line": 20,
+   "index": 2,
+   "text": "are",
+   "start": 51.956,
+   "end": 52.04,
+   "spoken": [
+    "are"
+   ]
+  },
+  {
+   "line": 20,
+   "index": 3,
+   "text": "silent.",
+   "start": 52.04,
+   "end": 52.829,
+   "spoken": [
+    "silent"
+   ]
+  },
+  {
+   "line": 20,
+   "index": 4,
+   "text": "Merer's",
+   "start": 53.081,
+   "end": 53.502,
+   "spoken": [
+    "Merer's"
+   ]
+  },
+  {
+   "line": 20,
+   "index": 5,
+   "text": "logbooks",
+   "start": 53.502,
+   "end": 54.018,
+   "spoken": [
+    "logbooks"
+   ]
+  },
+  {
+   "line": 20,
+   "index": 6,
+   "text": "aren't.",
+   "start": 54.018,
+   "end": 54.581,
+   "spoken": [
+    "aren't"
+   ]
+  }
+ ]
+}

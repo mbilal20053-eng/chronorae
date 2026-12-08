@@ -1,0 +1,10 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="en-GB">
+<voice name="en-GB-RyanNeural">
+<mstts:silence type="Leading-exact" value="80ms"/>
+<mstts:silence type="Tailing-exact" value="100ms"/>
+<mstts:silence type="Sentenceboundary-exact" value="260ms"/>
+<prosody rate="+8.1%" pitch="-2%">
+Sixty-six million years ago, Tyrannosaurus disappeared. <break time="140ms"/>What killed the dinosaurs? <break time="300ms"/>In Italy, a thin clay layer held about thirty times the usual iridium, a metal far more common in asteroids. <break time="220ms"/>In nineteen eighty, Luis and Walter <phoneme alphabet="ipa" ph="ˈælvərɛzɪz">Alvarez's</phoneme> team blamed a giant impact. But where? <break time="300ms"/>In nineteen ninety-one, researchers pointed to <phoneme alphabet="ipa" ph="ˈtʃiːkʃʊluːb">Chicxulub</phoneme>, a huge crater buried in Mexico. <break time="180ms"/>The asteroid was about ten kilometres wide. Soot, sulphur and dust dimmed the Sun and chilled the planet. <break time="180ms"/>One model suggests photosynthesis stalled for almost two years. Food chains collapsed. About three quarters of species vanished. <break time="280ms"/>India's volcanoes were erupting too; their role is still debated. Most scientists blame the impact above all. <break time="300ms"/>But some dinosaurs survived. You call them birds. <break time="250ms"/>Subscribe for more. 
+</prosody>
+</voice>
+</speak>

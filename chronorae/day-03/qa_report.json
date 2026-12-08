@@ -1,0 +1,97 @@
+[
+ {
+  "check": "duration about 50 s (48-52)",
+  "pass": true,
+  "detail": "50.77 s"
+ },
+ {
+  "check": "resolution 1080x1920",
+  "pass": true,
+  "detail": "1080x1920"
+ },
+ {
+  "check": "30 fps",
+  "pass": true,
+  "detail": "30/1, 1523 frames"
+ },
+ {
+  "check": "H.264 video",
+  "pass": true,
+  "detail": "h264 High yuv420p"
+ },
+ {
+  "check": "AAC audio",
+  "pass": true,
+  "detail": "aac 48000 Hz 2 ch"
+ },
+ {
+  "check": "audio and video same length",
+  "pass": true,
+  "detail": "video 50.77 s, audio 50.77 s"
+ },
+ {
+  "check": "no clipping",
+  "pass": true,
+  "detail": "true peak -1.6 dBTP, sample peak -1.66 dBFS, clipped samples 0"
+ },
+ {
+  "check": "loudness suitable for Shorts",
+  "pass": true,
+  "detail": "-15.0 LUFS integrated"
+ },
+ {
+  "check": "voice position in final matches timings",
+  "pass": true,
+  "detail": "offset 5.0 ms"
+ },
+ {
+  "check": "word timings match speech onsets after pauses",
+  "pass": false,
+  "detail": "17 onsets, mean 95 ms, worst 154 ms"
+ },
+ {
+  "check": "captions equal the script word for word",
+  "pass": true,
+  "detail": "94 caption words, 94 script words"
+ },
+ {
+  "check": "captions never overlap",
+  "pass": true,
+  "detail": "36 caption cards"
+ },
+ {
+  "check": "speaking rate calm documentary pace (105-150 wpm)",
+  "pass": true,
+  "detail": "113.1 wpm, 94 words, voice en-GB-RyanNeural"
+ },
+ {
+  "check": "visual changes every few seconds",
+  "pass": true,
+  "detail": "20 shots, 2.06-3.25 s, mean 2.54 s"
+ },
+ {
+  "check": "no unintended black frames",
+  "pass": true,
+  "detail": "black sections: none"
+ },
+ {
+  "check": "thumbnail.png",
+  "pass": true,
+  "detail": "1080x1920, 0.51 MB"
+ },
+ {
+  "check": "thumbnail_1280x720.png",
+  "pass": true,
+  "detail": "1280x720, 0.24 MB"
+ },
+ {
+  "check": "title under 60 characters",
+  "pass": true,
+  "detail": "22 characters"
+ },
+ {
+  "check": "description has 3 hashtags",
+  "pass": true,
+  "detail": "#Megalodon #Sharks #Science"
+ }
+]

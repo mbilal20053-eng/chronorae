@@ -1,0 +1,102 @@
+CHRONORAE - Day 02 - "What killed the dinosaurs?"
+Credits and licences. Assets retrieved 1 December 2026.
+Wikimedia Commons file data was read through Wikipedia's public API.
+
+Changes made to the photos, paintings and prints below unless noted: cropped, warm
+colour grade, slow pan and zoom, text and graphics overlaid.
+
+=====================================================================
+IMAGES THAT REQUIRE ATTRIBUTION (keep these in the video description)
+=====================================================================
+
+1. "K–Pg boundary in Colorado" (Trinidad Lake State Park)
+   Author: Jeffrey Beall
+   Licence: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+   Source: https://commons.wikimedia.org/wiki/File:K%E2%80%93Pg_boundary_in_Colorado.JPG
+
+2. "Iridium (Element - 77) 1"
+   Author: James St. John
+   Licence: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+   Source: https://commons.wikimedia.org/wiki/File:Iridium_(Element_-_77)_1.jpg
+   Extra change: shown as a small inset card
+
+3. "Cassowary head frontal" (southern cassowary)
+   Author: Paul IJsendoorn
+   Licence: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+   Source: https://commons.wikimedia.org/wiki/File:Cassowary_head_frontal.jpg
+
+=====================================================================
+PUBLIC DOMAIN AND CC0 IMAGES
+=====================================================================
+
+4. Donald E. Davis, painting of the Chicxulub impact, made for NASA
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:Chicxulub_impact_-_artist_impression.jpg
+   Used in: opening shot, one later shot and both thumbnails
+   Extra change (thumbnails): stronger colour and contrast, pale areas warmed
+
+5. Tyrannosaurus rex skeleton, National Museum of Natural History
+   Smithsonian photo by John Gibbons, published by USDA
+   Licence: Public domain (as recorded on Wikimedia Commons)
+   Source: https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_skeleton_is_on_display_in_the_Dinosaurs_hall_at_the_Smithsonian%27s_National_Museum_of_Natural_History_in_Washington,_D.C..jpg
+
+6. Charles R. Knight, Tyrannosaurus rex and Triceratops
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_and_Triceratops,_painting_by_Charles_R_Knight.jpg
+
+7. Luis and Walter Alvarez at the boundary, Gubbio, Italy
+   U.S. Government photo
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:LWA_with_Walt.JPG
+
+8. Yucatán radar elevation image (Shuttle Radar Topography Mission), NASA/JPL
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:Chicxulub.jpg
+   Extra changes: upper panel only; dashed rim line added (not on the original)
+
+9. Asteroid Bennu mosaic, NASA/Goddard/University of Arizona
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:BennuAsteroid.jpg
+   Extra changes: background removed, rotated, placed in drawn scenes
+
+10. Triceratops skeleton, photo by TheUltimateGrass
+    Licence: CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+    Source: https://commons.wikimedia.org/wiki/File:HustonTriceratops.jpg
+
+11. and 12. Deccan Traps scenery, photos by Shyamal L.
+    Licence: CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+    Sources: https://commons.wikimedia.org/wiki/File:Deccan_Traps.jpg
+             https://commons.wikimedia.org/wiki/File:Deccan_Trap.jpg
+
+13. John James Audubon, Great Blue Heron, plate 211 of The Birds of America
+    Licence: Public domain
+    Source: https://commons.wikimedia.org/wiki/File:211_Great_blue_Heron.jpg
+
+=====================================================================
+MAP DATA
+=====================================================================
+
+Natural Earth, 1:10m land. Public domain.
+https://www.naturalearthdata.com/  (file from github.com/nvkelso/natural-earth-vector)
+
+=====================================================================
+MADE FOR THIS VIDEO (code in src/art.py; no third-party rights)
+=====================================================================
+
+Maps, globe, iridium chart, size comparison (with image 9), darkened-sky, winter,
+leaf, month grid and species-dot graphics.
+
+Background music: original piece synthesised by code (src/audio.py). No samples,
+no third-party recording. Mixed about 22 dB below the narration.
+
+Narration: Azure AI Speech neural text-to-speech, voice en-GB-RyanNeural
+(synthetic voice). Use is subject to your Azure terms.
+
+Fonts used to render text: Georgia and Segoe UI (supplied with Windows).
+
+=====================================================================
+STYLE AND ORIGINALITY
+=====================================================================
+
+Script, wording, graphics, music and thumbnail design were made for this video.
+No footage, script, wording or thumbnail from any other YouTube channel was used.

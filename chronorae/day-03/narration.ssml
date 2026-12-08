@@ -1,0 +1,10 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="en-GB">
+<voice name="en-GB-RyanNeural">
+<mstts:silence type="Leading-exact" value="80ms"/>
+<mstts:silence type="Tailing-exact" value="100ms"/>
+<mstts:silence type="Sentenceboundary-exact" value="260ms"/>
+<prosody rate="-24.7%" pitch="-2%">
+Longer than a school bus. <break time="200ms"/>That was <phoneme alphabet="ipa" ph="ˈmɛɡələdɒn">Megalodon</phoneme>, the biggest shark that ever lived. <break time="250ms"/>It hunted the oceans from about twenty-three to three point six million years ago. <break time="150ms"/>But no complete skeleton exists. <break time="200ms"/>We have giant teeth, up to eighteen centimetres long, and a few huge <phoneme alphabet="ipa" ph="ˈvɜːtɪbreɪ">vertebrae</phoneme>. <break time="150ms"/>From these, scientists estimate fifteen to eighteen metres. That is about three times the largest great white. <break time="200ms"/>One 3D model suggests over sixty tonnes. <break time="200ms"/>Estimates still vary, from fourteen metres to over twenty, and experts debate its body shape. <break time="220ms"/>Now only its teeth remain. <break time="300ms"/>Subscribe for more. 
+</prosody>
+</voice>
+</speak>

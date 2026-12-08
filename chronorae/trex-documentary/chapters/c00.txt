@@ -1,0 +1,43 @@
+@title COLD OPEN | Hell Creek, Montana
+@pool badlands
+The ground here is the colour of old bread and rust.
+Wind moves across a dry, broken landscape of clay and sandstone, and nothing in it is moving fast.
+But sixty-six million years ago, this was a river plain, warm, wet, and crowded with life.
+@pool flora badlands
+There were ferns and palms, towering conifers, and some of the first flowering trees.
+Rivers wandered across a low coastal plain, and to the east, a shallow inland sea was slowly draining away.
+@pool hell_creek_fauna
+Herds of horned dinosaurs grazed along the banks.
+Duck-billed dinosaurs waded in the shallows.
+And somewhere in the trees, something very large was listening.
+@pool skull_trex
+It weighed as much as a bull elephant, or more.
+Its skull was about a metre and a half long.
+Its jaws held teeth as thick as bananas, and its bite could crush bone.
+@title TYRANNOSAURUS REX | The Tyrant Lizard King
+@pool skeleton_full skull_trex
+We know it by a name that sounds like a legend: tyrant lizard king.
+It is the most famous dinosaur that ever lived.
+It has been on cinema screens, on lunchboxes, in the playgrounds of every country on Earth.
+Yet almost everything about it was unknown, until we dug it out of the ground.
+@pool field
+This film is about how we know what we know.
+Every claim you are about to hear began as a fossil: a bone, a tooth, a footprint, a scrap of rock.
+Then someone measured it, scanned it, argued about it, and sometimes proved themselves wrong.
+@pool skeleton_full skull_trex
+Over the next three hours, we will follow the evidence.
+How a few bones in Montana became an icon.
+Where tyrannosaurs came from, and how they grew.
+How hard they could bite, what they could smell, how fast they could move.
+And what happened on the day their world ended.
+@pool badlands
+Along the way we will meet the scientists who disagree, because they do.
+Was it a hunter, or a scavenger?
+Did it run?
+Did it hunt in groups?
+Was the small tyrannosaur called Nanotyrannus a different animal, or just a teenage rex?
+@pool skeleton_full skull_trex
+Some of these questions have answers.
+Some have answers that changed only recently.
+And a few may never be settled.
+Let us begin where the story began, with a man, a hammer, and a hillside in Montana.

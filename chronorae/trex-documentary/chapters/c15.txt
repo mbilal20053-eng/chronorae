@@ -1,0 +1,91 @@
+@title CHAPTER FIFTEEN | Famous Specimens
+@pool skeleton_full
+Behind every fact in this film is a specific animal, with a specific story.
+Some of those animals are now almost as famous as the species itself.
+Let us meet a few of them.
+@chart map_specimens
+@pool badlands
+They are scattered across the northern plains, from Saskatchewan in Canada, down through Montana and the Dakotas.
+Each one was found by a different person, in a different year, in the same ancient rocks.
+@title SUE
+@interlude 27|skeleton_full
+@pool skeleton_full
+The most famous of all is Sue.
+She was found on the twelfth of August, 1990, by a fossil hunter named Susan Hendrickson, who was working with a commercial fossil company, the Black Hills Institute.
+It was the last day of the season, and the team's truck had a flat tyre.
+@pool badlands
+Hendrickson went for a walk, and found small pieces of bone at the foot of a cliff, near Faith, in South Dakota.
+Above them, in the rock, were the ends of huge vertebrae, and a part of a rib.
+It was a Tyrannosaurus, and it was almost complete.
+@pool skeleton_full
+More than ninety per cent of the skeleton was recovered, a record at the time.
+It included the whole skull, with its teeth.
+It showed, for the first time, the shape of nearly every part of the animal.
+@pool field
+The legal story was a mess.
+The skeleton was on land that was held in trust for a Native American rancher, and the rancher claimed the bones.
+In 1992, federal agents seized the fossil from the Black Hills Institute, and a long court case followed.
+@pool history
+In the end, the court decided that the fossil belonged to the landowner.
+It was put up for auction, in New York, in October 1997.
+The Field Museum in Chicago bought it for about eight million dollars, with help from donors, including McDonald's and Disney.
+@pool skeleton_full
+It was a record price for a fossil at the time, and it launched a debate about whether fossils belong in museums or in the hands of private collectors.
+Today, Sue is on display in Chicago, and is studied by researchers from around the world.
+@title STAN
+@interlude 27|skull_trex
+@pool skull_trex
+Stan was found in 1987, in South Dakota, by an amateur collector named Stan Sacrison.
+The skeleton, which is about seventy per cent complete, includes a superb skull.
+It is catalogued as BHI 3033, and it has been moulded and cast many times, so copies of Stan stand in museums all around the world.
+@pool skull_trex
+As we saw, it is also a record of a hard life.
+It has an abundance of injuries, including a hole in its skull from another rex's tooth.
+In 2020, the original skeleton was sold at auction in New York, for almost thirty-two million dollars, the highest price ever paid for a fossil at that time.
+@title SCOTTY
+@pool skeleton_full
+Scotty, or RSM P2523.8, was found in Saskatchewan in 1991.
+The discoverer was a local school principal, Robert Gebhardt, who was out walking with visitors.
+It took years to excavate, because the bones were embedded in hard sandstone.
+@pool skeleton_full
+When the skeleton was studied in detail, in 2019, researchers estimated that it weighed almost nine tonnes.
+That would make it the heaviest Tyrannosaurus known.
+Growth rings in the bones suggested that it was around thirty years old.
+@pool skeleton_full
+It is displayed at the Royal Saskatchewan Museum, in Regina.
+The name comes from a bottle of Scotch whisky, that the team opened to celebrate the discovery.
+@title TRIX
+@interlude 27|skull_trex
+@pool skull_trex
+Trix is one of the most complete adult skeletons known, and is now in the Netherlands.
+It was found in Montana in 2013, and bought by the Naturalis museum in Leiden, with the help of donors.
+It is about thirty years old, which makes it one of the oldest rexes known.
+@pool skull_trex
+Studies of Trix have revealed a lot about disease and injury.
+There are signs of infection, broken ribs, and a possible wound to the jaw.
+That is the kind of life you would expect.
+@title THE WANKEL REX
+@interlude 27|skeleton_full
+@pool skeleton_full
+In 1988, a rancher named Kathy Wankel, looking along a hillside in Montana, found a piece of bone sticking out of the rock.
+It was part of a Tyrannosaurus, and it turned out to include a complete pair of arms, which were rare at the time.
+She took it to Jack Horner at the Museum of the Rockies, and the dig that followed produced one of the most important skeletons in the field.
+@pool skeleton_full
+The specimen later toured the United States, and spent years at the Smithsonian's National Museum of Natural History, where millions of visitors saw it.
+It was a reminder that a world-class fossil can be found by an ordinary person on a walk.
+@title WHAT THEY HAVE IN COMMON
+@pool field
+These animals are all very different.
+They were found by professionals and by amateurs, on public land and on private land, in the United States and in Canada.
+But they have one thing in common.
+@pool skeleton_full
+Each one is a window onto a real life.
+We can see how big it grew, how old it was, how it was hurt, and sometimes how it died.
+Without them, everything in this film would be speculation.
+@pool badlands
+And the supply is not endless.
+Every year, the badlands erode a little more, and some of the next generation of discoveries are being lost to the weather.
+That is why the work of finding them is still urgent.
+@title NEXT | What we still do not know
+@pool night_sky
+After the facts and the debates, what are the biggest open questions?

@@ -1,0 +1,4 @@
+azure-cognitiveservices-speech==1.53.1
+numpy==2.5.5
+pillow==13.0.0
+requests==2.34.2

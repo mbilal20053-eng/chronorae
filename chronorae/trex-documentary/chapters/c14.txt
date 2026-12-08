@@ -1,0 +1,121 @@
+@title CHAPTER FOURTEEN | Fossil Hunting and Preparation
+@pool badlands
+Everything in this film began with a person walking across a hillside, looking at the ground.
+There is no machine that finds dinosaurs.
+There is no shortcut.
+It is slow, hot, and often disappointing, and every skeleton in every museum started this way.
+@title FINDING A DINOSAUR
+@interlude 25|badlands
+@pool badlands
+In the Hell Creek badlands, the rock is eroding all the time.
+Wind and rain wear it away, and every season some new bone is exposed on the surface.
+Paleontologists walk the slopes, with their eyes on the ground, looking for fragments.
+@pool field
+These bits of broken bone, scattered downhill from where they weathered out, are called float.
+A good prospector follows the float uphill, tracing the scatter back to its source, like a trail of crumbs.
+Where the fragments stop, the bone is still in the rock.
+@pool field
+Then comes the first test.
+Is it a dinosaur, or just a piece of a tree, a turtle, or a crocodile?
+Is it a Tyrannosaurus, or a Triceratops?
+The answers come from tiny clues: the texture of the bone, the shape of a fragment, a tooth, or a claw.
+@title THE DIG
+@interlude 25|field
+@pool field
+Once something promising is found, the excavation starts.
+It begins with permission, because much of the land is privately owned, or managed by public agencies, and fossils on it are protected by law.
+Then the team sets up a grid, and begins to remove the rock above the bone, a layer at a time.
+@pool field
+Heavy digging is done with picks and shovels, and sometimes with jackhammers, until the team is close to the fossil.
+Then the tools get smaller.
+Hand picks, chisels, awls, and brushes, and finally dental tools.
+@pool field
+Every bone is mapped, photographed, and measured before it is moved.
+The position tells a story.
+Which way is the skull facing?
+Are the bones jumbled, or in their natural order?
+Are there tooth marks, or other animals' bones nearby?
+@pool field
+That context is as important as the bone itself.
+Once a bone is taken out of the ground, the information about where it lay is gone, unless it was recorded.
+This is why paleontologists work so slowly.
+@title THE JACKET
+@interlude 25|field
+@pool field
+Fossil bone can be very fragile.
+After millions of years in the ground, it may crumble at a touch.
+So, before it can be moved, it has to be protected.
+@pool field
+First, the exposed bone is hardened with a glue, soaked into the cracks.
+Then it is covered with wet paper or foil, to stop the plaster from sticking.
+Strips of burlap, soaked in wet plaster, are laid over the top.
+@pool field
+When the plaster sets, it becomes a rigid shell.
+The block of rock and bone is then undercut, and carefully rolled over, and the bottom is plastered too.
+The result is called a field jacket.
+@pool field
+Jackets can weigh hundreds of kilograms, or even tonnes.
+Large ones are moved on sledges, or lifted by crane.
+In a few remote places, they have been moved by helicopter, as happened with the Tyrannosaurus known as B-rex in 2000.
+@title THE LAB
+@pool field
+At the museum, the jackets are opened in the preparation laboratory.
+The work is done by specialists, called preparators, who are very patient people.
+They use needles, and air-powered pens, a little like a tiny jackhammer, to chip away the rock around each bone.
+@pool field
+They work under a microscope, sometimes one grain at a time.
+When a crack appears, they fill it with glue, and when a bone is broken, they put it back together.
+A single large skull can take months, and a full skeleton, thousands of hours.
+@pool skeleton_full
+Sue's preparation took years, and it was done in public, with visitors looking through a window at the lab.
+That was unusual at the time, and it helped make the Field Museum's tyrannosaur famous.
+@pool skeleton_full
+Once the bones are clean, they are measured, studied and described.
+Some are moulded and cast, so that other museums can mount copies, and researchers can compare specimens without travelling.
+Some are used in the mount that visitors see, and others are kept in drawers for research.
+@title SEEING INSIDE
+@interlude 25|field
+@pool field
+The bones can now be studied in ways that early paleontologists could not imagine.
+Medical CT scanners can look inside a skull without breaking it, and show the sinuses, the nerves, and the shape of the brain.
+That is how we know about the inner ear and the olfactory bulbs.
+@pool histology
+Thin slices of bone, under a microscope, reveal the growth rings that tell us how old an animal was.
+Chemical analysis of the teeth shows what the animal ate, and what the climate was like.
+Computers can run models of the skull, and of the whole animal in motion.
+@pool field
+Surface scanning, called photogrammetry, can make a perfect three-dimensional copy of a fossil from hundreds of photographs.
+Those digital copies can be shared with anyone in the world.
+It has made research faster, and the science more open.
+@title SOFT TISSUE
+@interlude 25|histology
+@pool histology
+And then, there is the most surprising result of all.
+In 2000, the B-rex skeleton was excavated in Montana.
+Mary Schweitzer, a paleontologist, dissolved a small piece of its leg bone in weak acid, to study it.
+@pool histology
+What was left was not what she expected.
+It was soft, flexible, and stretchy, and it looked like blood vessels.
+There were tiny structures inside that looked like cells.
+@pool histology
+In 2007, her team reported that they had recovered fragments of protein, collagen, from the bone.
+The sequences were closest to those of birds, such as chickens and ostriches, which fits the idea that birds are the descendants of dinosaurs.
+@pool histology
+It was a bombshell, and not everyone accepted it.
+Some scientists argued that the soft material might be the remains of bacteria that had moved into the bone, rather than original tissue.
+Further work has supported the idea that at least some original molecules can survive, under unusual conditions.
+@pool histology
+How a molecule could last sixty-six million years is still unclear.
+It is one of the active puzzles of the field.
+And it is a good example of how even the best-studied fossil can still hold surprises.
+@title DATING THE BONES
+@pool extinction
+How do we know that a Tyrannosaurus is sixty-eight to sixty-six million years old?
+Not from the bone itself, but from the rocks around it.
+@pool extinction
+Volcanic ash layers in the Hell Creek Formation contain minerals that can be dated by the decay of radioactive elements.
+The ash gives an age for the layer, and the bones above or below it can be placed in that sequence.
+The famous boundary clay with its iridium is the final marker, just above the last dinosaur bones.
+@title NEXT | Meet the famous skeletons
+@pool skeleton_full
+And now, a look at some of the individual animals themselves.

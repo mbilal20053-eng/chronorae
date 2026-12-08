@@ -1,0 +1,164 @@
+@title CHAPTER ONE | Discovery
+@pool history field
+Before there was a Tyrannosaurus, there was a fight over bones.
+In the 1870s and 1880s, two American paleontologists, Othniel Charles Marsh and Edward Drinker Cope, set out to outdo each other.
+Each wanted to name more dinosaurs than the other.
+@pool history field
+They bribed rival work crews.
+They spied on each other's quarries.
+Legend says that they even smashed fossils, rather than let a competitor have them.
+The feud, now called the Bone Wars, was ugly, and it was expensive, and it ruined both men's finances.
+@pool skeleton_full
+But it also filled museums.
+Between them, Marsh and Cope named well over a hundred new dinosaurs, including Allosaurus, Stegosaurus, Diplodocus and Triceratops.
+The American West, it turned out, was an enormous buried zoo.
+@pool teeth
+And yet, in all that digging, nobody found the big one.
+Not properly.
+In 1874, a teacher named Arthur Lakes found a large, curved, serrated tooth near Golden, Colorado.
+Nobody could say what animal it came from, and it was filed away.
+@pool teeth
+Then, in 1892, Cope described two enormous backbones from South Dakota.
+He called the animal Manospondylus gigas, the giant porous vertebra.
+He knew it was big and meat-eating, and not much more.
+Only much later would anyone suspect that he had held a piece of the first Tyrannosaurus ever found, a fact that, as we will see, nearly cost the king its name.
+@title WHAT IS A TYPE SPECIMEN?
+@interlude 30|history
+@pool history
+Before we go on, it helps to know how an animal gets its scientific name.
+When a paleontologist describes a new species, they choose one skeleton as the reference.
+It is called the type specimen, or holotype, and it is kept in a museum, under a catalogue number, so that anyone can go back and check it.
+@pool skeleton_full
+Every later discovery is compared with it.
+If a new fossil matches the type, it belongs to the same species.
+If it does not, it might be something new.
+@pool history
+That is why the museum numbers we mention in this film, such as CM 9380, matter.
+They are the anchors that the whole science is tied to.
+A name is not an opinion.
+It is a claim about a particular piece of the Earth, which anyone is free to examine.
+@title BARNUM BROWN | 1873 to 1963
+@interlude 30|field
+@pool field
+The man who would find the king was born in Kansas, in 1873, in a town that sat on the edge of a coal seam.
+His name was Barnum Brown.
+As a boy he found fossils in the dirt of his family's farm, and he never stopped looking.
+He joined the American Museum of Natural History in New York, and became its most successful fossil hunter.
+@pool badlands
+Brown was a showman, a charmer and a restless traveller.
+He wore a long fur coat in the field, and he was nicknamed Mr. Bones.
+In his long career he collected fossils on several continents, and he also worked as a scout for oil companies, a job that helped pay for his digging.
+@pool badlands
+In 1900, he was working in eastern Wyoming, when he found the bones of a huge flesh-eating dinosaur in a hillside.
+It was a good find, though it was battered and incomplete.
+He shipped it to New York.
+And then, in the summer of 1902, he went north, into the badlands of eastern Montana, along a stream called Hell Creek.
+@pool badlands
+It is easy to see why people named it that.
+In summer the sun bakes the clay.
+There is almost no shade, and the wind does not stop.
+The rocks of the Hell Creek Formation, which Brown himself would later name, were laid down during roughly the last two million years of the age of dinosaurs.
+@pool field
+Brown rode along the creek and began to turn over rocks.
+In that first season he spotted a scatter of fossil bone weathering out of a sandstone ledge.
+He dug in, and found enormous teeth, and part of a huge hip, and fragments of a skull.
+It took him and his crew years to get most of it out.
+The sandstone was as hard as concrete, and every large block had to be wrapped, braced, and dragged by horse and wagon to the nearest railway, many days away.
+@pool skeleton_full history
+In 1905, the museum's president, Henry Fairfield Osborn, published the animal's description.
+Osborn gave it a new name, from Greek and Latin: Tyrannosaurus rex.
+Tyrannos, tyrant.
+Sauros, lizard.
+Rex, king.
+@pool history skull_trex
+He published the Wyoming dinosaur in the same paper, under a different name: Dynamosaurus imperiosus.
+Later scientists realised that both were the same species, and that Tyrannosaurus rex, by order of the page, had priority.
+It is a small piece of luck that we call it the tyrant lizard king, and not the powerful, imperious lizard.
+@title A SENSATION
+@pool history
+The reaction to the discovery was immediate.
+Here was the largest meat-eating land animal that anyone had ever seen, found in the American West, and described by one of the most famous scientists in the country.
+Newspapers took notice, and so did the public.
+@pool skeleton_full
+Part of the appeal was the name.
+A tyrant, a lizard and a king, in just three words, was perfect for a headline.
+But part of it was the sheer scale.
+A skull almost as long as a person is tall, and teeth like daggers, made it an animal that people could not forget.
+@pool skull_trex
+It also helped that Osborn, the museum president, was a gifted promoter.
+He understood that a dramatic animal could bring in visitors, and support, and money for more expeditions.
+The tyrant lizard king became the museum's star, and it has been a star ever since.
+@title A KING IN TWO PIECES
+@interlude 30|skeleton_full skull_trex
+@pool skeleton_full skull_trex
+In 1908, Brown went back to Hell Creek, and found something better.
+It was a second Tyrannosaurus, much more complete, with most of its skull and a good part of the body.
+That specimen, catalogued as AMNH 5027, is still on display in New York.
+It is the skeleton that, more than any other, taught the world what a Tyrannosaurus looked like.
+@pool skeleton_full skull_trex
+The first Hell Creek skeleton, the one from 1902, was eventually sold, in 1941, to the Carnegie Museum in Pittsburgh.
+It is the type specimen, the official reference that defines the species, and it is still called CM 9380.
+Scientists everywhere use these two animals as the benchmark against which every other Tyrannosaurus is compared.
+@pool history skeleton_full
+But what did it look like in life?
+In 1906, the artist Charles Knight painted a Tyrannosaurus for the museum, working with Osborn's team.
+It stood upright, with its tail trailing on the ground, like a giant kangaroo.
+That was the best guess that anyone could make at the time, and it ruled the imagination for sixty years.
+@pool skeleton_full skull_trex
+Skeletons were mounted in that pose, with the body tilted at a steep angle and the tail dragging.
+It appeared in books, in museums, in films.
+It was wrong in a way that matters, because the real animal's spine was nearly horizontal, balanced like a seesaw over its hips.
+@title HOW A SKELETON GETS ITS POSE
+@pool skeleton_full
+There is a lesson in that tail-dragging pose, which has to do with how we study fossils.
+A skeleton in a museum is never found in the pose that you see.
+It is found as a jumble of bones, usually incomplete, spread across a layer of rock.
+@pool field
+Someone has to decide how the bones fit together, how the joints bend, and how the whole body is held.
+That decision is a scientific hypothesis, built from comparison with living animals.
+And like any hypothesis, it can be tested, and changed.
+@pool skeleton_full
+In the early twentieth century, the best comparison anyone had was a kangaroo, or a bird standing on its toes, and so the dinosaurs were drawn upright.
+Later, careful study of the joints in the hip and the tail showed that this posture did not work.
+And dinosaur trackways, which show lines of footprints but almost never the drag mark of a tail, pointed the same way.
+@title THE DINOSAUR RENAISSANCE
+@interlude 30|relatives skeleton_full
+@pool relatives skeleton_full
+That change began in 1969, when the paleontologist John Ostrom described Deinonychus, a small, agile, bird-like predator.
+Ostrom argued that dinosaurs were active animals, not sluggish ones.
+His student Robert Bakker pushed the idea hard, and the field changed within a decade.
+@pool skeleton_full skull_trex
+Museums remounted their skeletons.
+The Tyrannosaurus came down from its tripod, lowered its head, and lifted its tail.
+It became a horizontal, balanced, athletic animal, and every later reconstruction followed.
+@pool skull_trex field
+And the bones kept coming.
+Today, paleontologists have recovered roughly fifty partial skeletons of Tyrannosaurus rex, a dozen or so of them reasonably complete.
+They have come from Montana, South Dakota, North Dakota, Wyoming, Colorado, Utah, New Mexico, Texas, and from Saskatchewan and Alberta in Canada.
+@pool badlands field
+For a dinosaur this famous, that is a very small number.
+Fossilisation is rare.
+Most animals leave no trace at all, and the few that do are usually found only when erosion strips back the rock around them.
+@title THE NAME NEARLY LOST
+@pool field badlands
+Remember Cope's Manospondylus, that giant porous vertebra from South Dakota?
+In 1917, Osborn himself suggested that it might be the same animal as his Tyrannosaurus.
+If so, the rules of naming would say that the older name, Manospondylus, should win.
+@pool field anatomy_other
+The two original bones were lost for decades.
+In 2000, the Black Hills Institute went back to the site where they had been found and recovered more bone from the same place.
+It might well have been a Tyrannosaurus.
+But there is no way to prove it from the scraps that remain.
+@pool skeleton_full skull_trex
+And in any case, taxonomy has a rule for this.
+When an old name has been ignored for fifty years, and the newer name has been used widely, the newer name can be kept.
+So the king remains the king, and Manospondylus is a footnote.
+@pool badlands
+That is the first thing to understand about the Tyrannosaurus rex story.
+It was never a single discovery.
+It was a series of finds, of mistakes and corrections, spread across more than a century.
+And it is still going.
+@title NEXT | Where did tyrannosaurs come from?
+@pool badlands relatives
+Because the king did not arrive out of nowhere.
+It was the last, and largest, of a family that had been evolving for a hundred million years.

@@ -1,0 +1,144 @@
+@title CHAPTER FIVE | The Bite
+@pool skull_trex
+If you had to choose one thing that made Tyrannosaurus famous, it would be its jaws.
+Not the arms, not the roar, not the size.
+The bite.
+But how do you measure the bite of an animal that has been dead for sixty-six million years?
+@title THREE WAYS TO MEASURE A BITE
+@interlude 28|skull_trex
+@pool skull_trex
+There are three main approaches.
+The first is anatomical.
+You study the skull, work out where the jaw muscles attached, estimate how big they were, and calculate how much force they could pull with.
+@pool field
+The second is physical.
+You build a computer model of the skull, apply forces, and see how it copes.
+This is called finite element analysis, the same method engineers use to test bridges and aircraft parts.
+@pool teeth
+The third is forensic.
+You look for the marks that the teeth left on the bones of other animals, and work out how hard a bite would have to be to leave them.
+Each method has its own weak spots.
+Used together, they point in the same direction.
+@title THE NUMBERS
+@pool skull_trex
+In 2012, Karl Bates and Peter Falkingham built a detailed model of the jaw muscles of Tyrannosaurus.
+They estimated that, at the back of the jaw, a bite could produce a force of between about thirty-five thousand and fifty-seven thousand newtons.
+@chart bite
+@pool teeth
+To give those numbers some meaning, a human bite, on the back molars, is around several hundred newtons.
+A lion is around four thousand.
+A saltwater crocodile, the strongest bite measured in any living animal, is about sixteen thousand.
+@pool reptiles
+So Tyrannosaurus, by these estimates, bit with at least twice the force of the biggest living crocodile, and perhaps more than three times as much.
+It is also several times stronger than any other land predator that has been measured.
+@pool skull_trex
+In 2017, Paul Gignac and Gregory Erickson took a different approach.
+They studied the marks of teeth in the bones of Tyrannosaurus's prey, and measured how large and deep they were.
+They tested how hard a tooth had to be pushed, to leave a mark of that kind, in fresh bone.
+@pool teeth
+Their result was a bite force of up to about thirty-five thousand newtons, at the back teeth.
+That matches the bottom of the first range.
+So the real number is probably somewhere in that zone, and bigger than any living predator's.
+@title THE JAW MUSCLES
+@pool skull_trex
+Where does the force come from?
+It comes from the muscles that close the jaw, which attach to the back of the skull, and the lower jaw.
+In Tyrannosaurus, those muscles were large, and the openings in the skull roof, through which they passed, were big.
+@pool skull_trex
+The back of the skull was wide, and the lower jaw was deep and strongly built.
+The muscles ran from the roof of the skull, down to the jaw, like a pair of thick ropes.
+When they contracted, the whole system closed with enormous force.
+@pool skull_trex
+There is also a curious detail in the lower jaw.
+It had a flexible joint, in the middle, which allowed a small amount of movement between the front and the back.
+Some researchers have suggested that this helped to absorb shocks, when the teeth hit a bone.
+@title WHY IT MATTERS
+@interlude 28|teeth
+@pool teeth
+But force is only half the story.
+The other half is how that force is applied.
+A Tyrannosaurus tooth is thick, and the force is concentrated through the small area of its tip.
+Gignac and Erickson calculated that the pressure at the tip of a tooth was enormous, higher than the crushing strength of bone.
+@pool field
+That is what we mean by bone-crushing.
+It is not that the jaw squeezed a bone like a nutcracker.
+It is that the teeth were so thick, and the force so concentrated, that they could punch through bone, and break it apart.
+@pool skull_trex
+There is another ingredient.
+Tyrannosaurus had a very strong neck.
+The big muscles of the neck and back could pull the head backwards, after the teeth had gone in.
+So the bite worked in two steps: a deep puncture, then a pull.
+@title EVIDENCE IN THE BONES
+@pool hell_creek_fauna
+We have actual fossils that show this.
+Triceratops bones from the Hell Creek Formation carry deep grooves and punctures, in patterns that match the teeth of a large tyrannosaur.
+Some of the marks are on the pelvis.
+Some are on the ribs, and the shoulder blades.
+@pool hell_creek_fauna
+In one Triceratops, a brow horn was bitten.
+The bone around the bite shows signs of healing, so the Triceratops survived, and carried the marks for the rest of its life.
+@pool hell_creek_fauna
+And in a duck-billed dinosaur, Edmontosaurus, researchers found a tail with a bite taken out of it.
+The wound had healed over.
+Even more remarkably, a tooth tip from a Tyrannosaurus was still stuck in the bone.
+We will come back to this one.
+@pool field
+There is more.
+In 1998, a team in Saskatchewan described a coprolite, a fossil dropping, that was very large, and almost half bone.
+Researchers attributed it to a Tyrannosaurus, because it came from the same rocks and the size is right for a big predator.
+It tells us that rexes did not just bite bones, they swallowed them.
+@title HOW IT FED
+@pool hell_creek_fauna
+What happened after the bite?
+Fossil bones give us some clues.
+Many of them show long, parallel grooves, where the teeth have been dragged across the surface.
+@pool teeth
+The pattern suggests that tyrannosaurs fed by pulling flesh off a bone, with the front teeth, which were small, and shaped like chisels.
+They would grip the meat, and then pull back, using the neck muscles, to tear it off.
+@pool teeth
+The big back teeth did the heavy work.
+They could crush a rib, or break a limb bone, to get to the marrow inside.
+In this way, a Tyrannosaurus could eat a carcass much more completely than other predators, which tend to leave the bones behind.
+@title LIPS, OR NO LIPS?
+@interlude 28|skull_trex
+@pool skull_trex
+Not everything about the mouth is settled.
+For years, artists drew Tyrannosaurus with its teeth bare, like a crocodile.
+In 2023, a team led by Thomas Cullen argued that this was wrong.
+@pool teeth
+They compared the teeth of large theropods with those of living reptiles.
+They found that the teeth of big theropods are not worn in the way that the exposed teeth of crocodiles are.
+Their conclusion was that the teeth were covered by scaly lips, like those of a monitor lizard.
+@pool skull_trex
+The idea is persuasive, and it is now widely used in reconstructions.
+But other scientists, who had studied the same bones, still argue that the evidence does not settle the question.
+It is a good reminder of how new data can change even the face of the most famous dinosaur.
+@title TEETH THAT SNAP, AND TEETH THAT DO NOT
+@pool teeth
+Teeth break, and Tyrannosaurus teeth did break.
+Fossil teeth show chips and wear.
+Because they were replaced every year or two, a broken tooth was never a disaster.
+@pool field
+Remember that Edmontosaurus tail, with a tooth tip still stuck in the bone, and healed over.
+That tells us that the tooth broke off in a living animal, and the animal got away.
+@pool skull_trex
+So a rex was not a perfect killer.
+It missed, it bit down wrong, and it paid for mistakes with its teeth.
+Like every predator, it lived in a world where food was not always easy to get.
+@title A BITE AND ITS COST
+@pool skeleton_full
+A skull that can do all this needs a lot of support.
+That is why the head is so deep and so heavily braced, and the neck so thick.
+The bite also needed a very strong anchor for the muscles that closed the jaw.
+@pool skull_trex
+The cost was weight.
+A Tyrannosaurus head could weigh several hundred kilograms.
+Carrying it, balancing it, and swinging it, was a huge part of the animal's daily work.
+@pool skull_trex
+But the payoff was real.
+It could do something that almost no other animal could.
+It could eat the whole of its prey, bones and all.
+@title NEXT | What could it sense?
+@pool birds_senses
+Because the strongest bite is no use to a hunter that cannot find anything to bite.
+So how did a Tyrannosaurus find its prey?

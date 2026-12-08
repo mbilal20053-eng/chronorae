@@ -1,0 +1,98 @@
+{
+ "great_pyramid": {
+  "title": "Kheops-Pyramid.jpg",
+  "author": "Nina",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "sphinx_roberts": {
+  "title": "The Great Sphinx, Pyramids of Gizeh-1839) by David Roberts, RA.jpg",
+  "author": "David Roberts",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "khufu_statuette": {
+  "title": "Kairo Museum Statuette Cheops 03 (cropped).jpg",
+  "author": "Olaf Tausch",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statuette_Cheops_03_(cropped).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "giza_1914": {
+  "title": "Egypt, Giza.jpg",
+  "author": "Auguste Léon",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt,_Giza.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "casing_stone": {
+  "title": "KhufuPyramidCasingStone-BritishMuseum-August19-08.jpg",
+  "author": "CaptMondo",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:KhufuPyramidCasingStone-BritishMuseum-August19-08.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "rennell_map": {
+  "title": "MemphisJamesRennell01.jpg",
+  "author": "James Rennell",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:MemphisJamesRennell01.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "tura_lepsius": {
+  "title": "Tourah-lepsius.jpg",
+  "author": "Karl Richard Lepsius",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tourah-lepsius.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "ti_boats": {
+  "title": "Saqqara BW 11 c.jpg",
+  "author": "Saqqara_BW_11.jpg : Berthold Werner derivative work: JMCC1 ( talk )",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Saqqara_BW_11_c.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "meketre_boat": {
+  "title": "Model Paddling Boat MET 20.3.5 EGDP011928.jpg",
+  "author": "",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Model_Paddling_Boat_MET_20.3.5_EGDP011928.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "colossus": {
+  "title": "Colosse-djéhoutihétep2.jpg",
+  "author": "sir john gardner wilkinson",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Colosse-dj%C3%A9houtih%C3%A9tep2.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "sphinx_bonfils": {
+  "title": "Sphinx partially excavated2.jpg",
+  "author": "Maison Bonfils (Beirut, Lebanon), photographers : Félix (1831-1885), his wife, Lydie (1837-1918) and his son, Adrien (1861-1929). Most possible done by Félix",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "giza_roberts": {
+  "title": "Egypt and Nubia, Volume II: Pyramids of Geezeh (1848)",
+  "author": "David Roberts; lithograph by Louis Haghe",
+  "source": "Cleveland Museum of Art, Bequest of John Bonebrake",
+  "page": "https://clevelandart.org/art/2012.155",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ }
+}

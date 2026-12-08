@@ -1,0 +1,150 @@
+@title CHAPTER THIRTEEN | Extinction
+@pool night_sky
+Sixty-six million years ago, on an ordinary day, an object about ten kilometres across was moving at tens of kilometres per second towards the Earth.
+It was an asteroid, a lump of rock the size of a mountain.
+Nothing could have been done about it, and nothing noticed it.
+@chart map_na
+@pool extinction
+It struck what is now the Yucatán Peninsula, in Mexico, on the edge of a shallow tropical sea.
+The impact released energy that is hard to imagine, many thousands of times greater than all the world's nuclear weapons combined.
+And, in a geological instant, about three quarters of all the species on Earth were gone.
+@title HOW WE KNOW
+@interlude 27|history
+@pool history
+The idea that an impact ended the dinosaurs is relatively new.
+It began in the 1970s, with a father and son, Luis and Walter Alvarez.
+Walter was a geologist, and he was studying a thin layer of clay in the hills near Gubbio, in Italy.
+@pool extinction
+The clay lay exactly between two kinds of limestone, one full of the fossils of tiny sea animals from the Cretaceous, the other nearly empty of them, from the following period.
+He wanted to know how long it had taken to be deposited.
+His father, a physicist, suggested a way to find out.
+@pool extinction
+They measured the amount of a rare metal in the clay, called iridium.
+Iridium is extremely rare in the Earth's crust, because it sank into the core when the planet formed.
+But it is much more common in asteroids.
+@pool extinction
+What they found was a shock.
+The clay layer held far more iridium than anything around it, about thirty times the normal amount.
+In 1980, they published the idea that it was dust from an asteroid, that had been blasted all over the world.
+@pool extinction
+At first, many scientists doubted it.
+But the same iridium layer was soon found at other sites, all around the world, always exactly at the boundary between the Cretaceous and the next period, the Paleogene.
+Then came more clues: grains of shocked quartz, which are only made by violent impacts, and tiny glass beads, which form when rock is melted and thrown into the air.
+@title THE CRATER
+@interlude 27|extinction
+@pool extinction
+That left one big problem.
+Where was the crater?
+It had to be big, and it had to be the right age.
+@pool extinction
+In fact, the first evidence for it had been found a decade earlier.
+In the late 1970s, the geophysicists Glen Penfield and Antonio Camargo, who were working for the Mexican state oil company, had mapped a huge, curved pattern in gravity and magnetic data, under the northern Yucatán.
+It was a ring, about one hundred and eighty kilometres across, buried beneath a kilometre of younger rock.
+@pool extinction
+The data were not widely published at the time.
+In 1990, Penfield met the geologist Alan Hildebrand, and the two connected the buried ring with the impact idea.
+The crater was named Chicxulub, after a small town near its centre.
+@pool extinction
+In 2016, scientists drilled into the crater's ring, under the sea, and brought up cores of rock.
+They found granite that had been blasted upwards from deep in the crust, and then covered with melted rock and debris.
+It confirmed what the models predicted, and the dating put the impact at about sixty-six million years ago.
+@title THE DAY
+@pool extinction
+What would have happened, in the hours and years after the impact?
+Scientists have worked it out from the rocks, from computer models, and from the physics of explosions.
+@pool extinction
+In the first minutes, the impact would have thrown out a huge cloud of molten rock, which fell back, all across the continent, as burning debris.
+Earthquakes would have shaken the whole planet.
+@pool seaway
+Within hours, giant waves, much taller than any modern tsunami, would have swept around the Gulf of Mexico, and out into the oceans.
+Their deposits have been found in the rocks of Texas, Mexico, and elsewhere.
+@pool extinction
+Closer to the crater, the heat would have been intense, enough to start fires over a wide area.
+How far the fires spread across the world is still debated.
+But the effect over the next months and years was probably more important.
+@pool extinction
+The rock at the impact site was rich in sulphur.
+When it was vaporised, it formed a cloud of tiny droplets in the upper atmosphere, which reflected sunlight back into space.
+Dust and soot added to the gloom.
+@pool night_sky
+For months, perhaps years, the world was dark and cold.
+Plants could not make food from sunlight.
+The temperature may have dropped by many degrees, and the sea became more acidic.
+@pool flora
+When the plants failed, the herbivores starved.
+When the herbivores starved, the predators followed.
+It was a collapse of the whole food chain, from the bottom up.
+@title THE KING'S LAST DAYS
+@interlude 27|badlands
+@pool badlands
+For Tyrannosaurus, the impact would have been terrible, although it was far from the crater.
+Hell Creek was more than three thousand kilometres away.
+But the same dust, darkness and cold would have reached it, within days or weeks.
+@pool skeleton_full
+An eight-tonne predator needs an enormous amount of food.
+When the herbivores began to die, there would have been very little left to eat.
+It is likely that large animals were among the first to disappear.
+@pool extinction
+There is a remarkable site in North Dakota that may give us a glimpse of the first hours.
+It is called Tanis, and it lies in the Hell Creek Formation.
+In 2019, Robert DePalma and colleagues described a layer of fish, trees and debris, all piled together, with tiny glass beads in the fish's gills.
+@pool extinction
+They argued that it recorded the arrival of waves from the impact, a surge of water that travelled up an inland river, and buried everything within minutes.
+It has been a very controversial claim, and other scientists have challenged some of the details.
+But it shows how much research is still going on.
+@title A SLOWER ENDING?
+@interlude 27|extinction
+@pool extinction
+There is another part of the story, and it is worth telling.
+Around the same time, huge volcanic eruptions were under way in what is now India.
+Over about a million years, they poured out lava, carbon dioxide and sulphur gas, and the main phases overlapped with the impact.
+@pool extinction
+They are called the Deccan Traps.
+Some scientists argued that the volcanoes, and not the asteroid, were the real killers.
+Others have argued for a combination.
+@pool extinction
+In 2020, a team led by Pincelli Hull examined the evidence from deep-sea cores, and from the fossil record.
+They found that the Deccan eruptions caused some warming, but that the major environmental changes, and the main extinction, matched the timing of the impact.
+Most scientists today agree that the impact was the decisive blow, though the volcanoes may have made ecosystems more fragile.
+@title THE OCEANS
+@pool seaway
+The extinction was not only a story of the land.
+In the oceans, the great marine reptiles, the mosasaurs, which had been the top predators of the Cretaceous seas, disappeared.
+So did the ammonites, the coiled shellfish that had lived for hundreds of millions of years.
+@pool extinction
+The base of the ocean food chain was hit hard.
+Many of the tiny floating plants and animals, the plankton, which make up the foundation of marine food webs, died out.
+Their shells, preserved in the deep sea mud, are among the clearest records of the extinction.
+@pool seaway
+With the base of the food web gone, those above it could not last.
+It took millions of years for marine life to rebuild.
+And when it did, the oceans were full of animals that had been small, and obscure, in the age of the dinosaurs.
+@title WHO SURVIVED
+@interlude 27|feather_skin
+@pool feather_skin
+Not everything died.
+Birds survived, as the descendants of small, feathered dinosaurs, and they are the only dinosaurs that exist today.
+Mammals survived, along with crocodilians, turtles, frogs, and many fish.
+@pool reptiles
+The survivors had one thing in common.
+They were mostly small, and many of them could burrow, or hide in water, or live on seeds and dead matter.
+Those foods were available even in the dark.
+@pool flora
+Within a few years, ferns spread across the burned and ruined landscape.
+In the rocks of that age, there is a spike in fern spores, just above the impact layer.
+Life was already recovering.
+@title WHAT THE EXTINCTION MEANS
+@pool skeleton_full
+It is worth thinking about how close this was to a coin toss.
+The asteroid landed in shallow sea, rich in sulphur-bearing rock.
+A little to one side, in the deep ocean, or in a different kind of rock, the effects might have been much milder.
+@pool mammals
+Without the impact, the dinosaurs might have continued for millions of years.
+Tyrannosaurus might have evolved into something even larger.
+And mammals, which were still small, might never have had their chance.
+@pool night_sky
+That is why this event matters so much, even for us.
+We are here because of it.
+@title NEXT | How we find the evidence
+@pool field
+And now, how do paleontologists actually dig up a king?

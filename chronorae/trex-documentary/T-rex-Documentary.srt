@@ -1,0 +1,8068 @@
+1
+00:00:00,000 --> 00:00:03,959
+The ground here is the colour of old bread and rust.
+
+2
+00:00:04,009 --> 00:00:07,313
+Wind moves across a dry, broken landscape of clay
+
+3
+00:00:07,363 --> 00:00:10,598
+and sandstone, and nothing in it is moving fast.
+
+4
+00:00:10,648 --> 00:00:13,682
+But sixty-six million years ago, this was a
+
+5
+00:00:13,732 --> 00:00:16,981
+river plain, warm, wet, and crowded with life.
+
+6
+00:00:21,375 --> 00:00:23,675
+There were ferns and palms, towering
+
+7
+00:00:23,725 --> 00:00:26,809
+conifers, and some of the first flowering trees.
+
+8
+00:00:26,859 --> 00:00:30,170
+Rivers wandered across a low coastal plain, and to
+
+9
+00:00:30,220 --> 00:00:33,934
+the east, a shallow inland sea was slowly draining away.
+
+10
+00:00:38,292 --> 00:00:41,659
+Herds of horned dinosaurs grazed along the banks.
+
+11
+00:00:41,709 --> 00:00:44,356
+Duck-billed dinosaurs waded in the shallows.
+
+12
+00:00:44,406 --> 00:00:48,708
+And somewhere in the trees, something very large was listening.
+
+13
+00:00:53,042 --> 00:00:56,335
+It weighed as much as a bull elephant, or more.
+
+14
+00:00:56,385 --> 00:00:59,513
+Its skull was about a metre and a half long.
+
+15
+00:00:59,563 --> 00:01:03,962
+Its jaws held teeth as thick as bananas, and its bite could crush bone.
+
+16
+00:01:14,292 --> 00:01:19,012
+We know it by a name that sounds like a legend: tyrant lizard king.
+
+17
+00:01:19,062 --> 00:01:22,123
+It is the most famous dinosaur that ever lived.
+
+18
+00:01:22,173 --> 00:01:24,893
+It has been on cinema screens, on lunchboxes,
+
+19
+00:01:24,943 --> 00:01:27,663
+in the playgrounds of every country on Earth.
+
+20
+00:01:27,713 --> 00:01:32,730
+Yet almost everything about it was unknown, until we dug it out of the ground.
+
+21
+00:01:37,083 --> 00:01:40,393
+This film is about how we know what we know.
+
+22
+00:01:40,443 --> 00:01:43,659
+Every claim you are about to hear began as a
+
+23
+00:01:43,709 --> 00:01:47,668
+fossil: a bone, a tooth, a footprint, a scrap of rock.
+
+24
+00:01:47,718 --> 00:01:50,085
+Then someone measured it, scanned it, argued
+
+25
+00:01:50,135 --> 00:01:52,722
+about it, and sometimes proved themselves wrong.
+
+26
+00:01:57,083 --> 00:02:00,697
+Over the next three hours, we will follow the evidence.
+
+27
+00:02:00,747 --> 00:02:03,877
+How a few bones in Montana became an icon.
+
+28
+00:02:03,927 --> 00:02:06,935
+Where tyrannosaurs came from, and how they grew.
+
+29
+00:02:06,985 --> 00:02:11,992
+How hard they could bite, what they could smell, how fast they could move.
+
+30
+00:02:12,042 --> 00:02:15,171
+And what happened on the day their world ended.
+
+31
+00:02:19,500 --> 00:02:24,209
+Along the way we will meet the scientists who disagree, because they do.
+
+32
+00:02:24,259 --> 00:02:27,078
+Was it a hunter, or a scavenger?
+
+33
+00:02:27,128 --> 00:02:28,496
+Did it run?
+
+34
+00:02:28,546 --> 00:02:30,545
+Did it hunt in groups?
+
+35
+00:02:30,595 --> 00:02:32,411
+Was the small tyrannosaur called
+
+36
+00:02:32,461 --> 00:02:35,619
+Nanotyrannus a different animal, or just a teenage rex?
+
+37
+00:02:39,958 --> 00:02:42,210
+Some of these questions have answers.
+
+38
+00:02:42,260 --> 00:02:44,818
+Some have answers that changed only recently.
+
+39
+00:02:44,868 --> 00:02:47,426
+And a few may never be settled.
+
+40
+00:02:47,476 --> 00:02:53,654
+Let us begin where the story began, with a man, a hammer, and a hillside in Montana.
+
+41
+00:03:06,000 --> 00:03:10,871
+Before there was a Tyrannosaurus, there was a fight over bones.
+
+42
+00:03:10,921 --> 00:03:15,222
+In the 1870s and 1880s, two American paleontologists, Othniel
+
+43
+00:03:15,272 --> 00:03:20,001
+Charles Marsh and Edward Drinker Cope, set out to outdo each other.
+
+44
+00:03:20,051 --> 00:03:23,945
+Each wanted to name more dinosaurs than the other.
+
+45
+00:03:27,792 --> 00:03:29,896
+They bribed rival work crews.
+
+46
+00:03:29,946 --> 00:03:32,381
+They spied on each other's quarries.
+
+47
+00:03:32,431 --> 00:03:37,717
+Legend says that they even smashed fossils, rather than let a competitor have them.
+
+48
+00:03:37,767 --> 00:03:41,399
+The feud, now called the Bone Wars, was ugly, and
+
+49
+00:03:41,449 --> 00:03:45,306
+it was expensive, and it ruined both men's finances.
+
+50
+00:03:49,125 --> 00:03:51,733
+But it also filled museums.
+
+51
+00:03:51,783 --> 00:03:55,699
+Between them, Marsh and Cope named well over a hundred new
+
+52
+00:03:55,749 --> 00:04:00,690
+dinosaurs, including Allosaurus, Stegosaurus, Diplodocus and Triceratops.
+
+53
+00:04:00,740 --> 00:04:06,293
+The American West, it turned out, was an enormous buried zoo.
+
+54
+00:04:10,083 --> 00:04:14,677
+And yet, in all that digging, nobody found the big one.
+
+55
+00:04:14,727 --> 00:04:15,863
+Not properly.
+
+56
+00:04:15,913 --> 00:04:18,992
+In 1874, a teacher named Arthur Lakes found a
+
+57
+00:04:19,042 --> 00:04:22,608
+large, curved, serrated tooth near Golden, Colorado.
+
+58
+00:04:22,658 --> 00:04:27,726
+Nobody could say what animal it came from, and it was filed away.
+
+59
+00:04:31,542 --> 00:04:36,384
+Then, in 1892, Cope described two enormous backbones from South Dakota.
+
+60
+00:04:36,434 --> 00:04:40,705
+He called the animal Manospondylus gigas, the giant porous vertebra.
+
+61
+00:04:40,755 --> 00:04:45,384
+He knew it was big and meat-eating, and not much more.
+
+62
+00:04:45,434 --> 00:04:51,085
+Only much later would anyone suspect that he had held a piece of the first
+
+63
+00:04:51,135 --> 00:04:57,633
+Tyrannosaurus ever found, a fact that, as we will see, nearly cost the king its name.
+
+64
+00:05:31,417 --> 00:05:36,522
+Before we go on, it helps to know how an animal gets its scientific name.
+
+65
+00:05:36,572 --> 00:05:38,563
+When a paleontologist describes a new
+
+66
+00:05:38,613 --> 00:05:41,376
+species, they choose one skeleton as the reference.
+
+67
+00:05:41,426 --> 00:05:45,837
+It is called the type specimen, or holotype, and it is kept in a
+
+68
+00:05:45,887 --> 00:05:50,994
+museum, under a catalogue number, so that anyone can go back and check it.
+
+69
+00:05:54,792 --> 00:05:57,243
+Every later discovery is compared with it.
+
+70
+00:05:57,293 --> 00:06:01,688
+If a new fossil matches the type, it belongs to the same species.
+
+71
+00:06:01,738 --> 00:06:04,955
+If it does not, it might be something new.
+
+72
+00:06:08,750 --> 00:06:14,242
+That is why the museum numbers we mention in this film, such as CM 9380, matter.
+
+73
+00:06:14,292 --> 00:06:17,947
+They are the anchors that the whole science is tied to.
+
+74
+00:06:17,997 --> 00:06:20,170
+A name is not an opinion.
+
+75
+00:06:20,220 --> 00:06:22,933
+It is a claim about a particular piece of
+
+76
+00:06:22,983 --> 00:06:25,831
+the Earth, which anyone is free to examine.
+
+77
+00:06:59,625 --> 00:07:03,603
+The man who would find the king was born in Kansas,
+
+78
+00:07:03,653 --> 00:07:07,946
+in 1873, in a town that sat on the edge of a coal seam.
+
+79
+00:07:07,996 --> 00:07:09,910
+His name was Barnum Brown.
+
+80
+00:07:09,960 --> 00:07:12,947
+As a boy he found fossils in the dirt of his
+
+81
+00:07:12,997 --> 00:07:15,985
+family's farm, and he never stopped looking.
+
+82
+00:07:16,035 --> 00:07:18,907
+He joined the American Museum of Natural History in
+
+83
+00:07:18,957 --> 00:07:22,059
+New York, and became its most successful fossil hunter.
+
+84
+00:07:25,875 --> 00:07:29,432
+Brown was a showman, a charmer and a restless traveller.
+
+85
+00:07:29,482 --> 00:07:34,531
+He wore a long fur coat in the field, and he was nicknamed Mr. Bones.
+
+86
+00:07:34,581 --> 00:07:39,076
+In his long career he collected fossils on several continents, and he also
+
+87
+00:07:39,126 --> 00:07:43,683
+worked as a scout for oil companies, a job that helped pay for his digging.
+
+88
+00:07:47,500 --> 00:07:51,256
+In 1900, he was working in eastern Wyoming, when he found
+
+89
+00:07:51,306 --> 00:07:54,995
+the bones of a huge flesh-eating dinosaur in a hillside.
+
+90
+00:07:55,045 --> 00:07:59,166
+It was a good find, though it was battered and incomplete.
+
+91
+00:07:59,216 --> 00:08:01,554
+He shipped it to New York.
+
+92
+00:08:01,604 --> 00:08:05,467
+And then, in the summer of 1902, he went north, into the
+
+93
+00:08:05,517 --> 00:08:09,800
+badlands of eastern Montana, along a stream called Hell Creek.
+
+94
+00:08:13,583 --> 00:08:16,893
+It is easy to see why people named it that.
+
+95
+00:08:16,943 --> 00:08:19,376
+In summer the sun bakes the clay.
+
+96
+00:08:19,426 --> 00:08:23,203
+There is almost no shade, and the wind does not stop.
+
+97
+00:08:23,253 --> 00:08:27,544
+The rocks of the Hell Creek Formation, which Brown himself would later name,
+
+98
+00:08:27,594 --> 00:08:32,172
+were laid down during roughly the last two million years of the age of dinosaurs.
+
+99
+00:08:35,958 --> 00:08:39,547
+Brown rode along the creek and began to turn over rocks.
+
+100
+00:08:39,597 --> 00:08:42,123
+In that first season he spotted a scatter of
+
+101
+00:08:42,173 --> 00:08:44,933
+fossil bone weathering out of a sandstone ledge.
+
+102
+00:08:44,983 --> 00:08:47,851
+He dug in, and found enormous teeth, and
+
+103
+00:08:47,901 --> 00:08:51,134
+part of a huge hip, and fragments of a skull.
+
+104
+00:08:51,184 --> 00:08:55,355
+It took him and his crew years to get most of it out.
+
+105
+00:08:55,405 --> 00:09:00,175
+The sandstone was as hard as concrete, and every large block had to be wrapped,
+
+106
+00:09:00,225 --> 00:09:04,933
+braced, and dragged by horse and wagon to the nearest railway, many days away.
+
+107
+00:09:08,750 --> 00:09:11,697
+In 1905, the museum's president, Henry
+
+108
+00:09:11,747 --> 00:09:15,876
+Fairfield Osborn, published the animal's description.
+
+109
+00:09:15,926 --> 00:09:22,771
+Osborn gave it a new name, from Greek and Latin: Tyrannosaurus rex.
+
+110
+00:09:22,821 --> 00:09:24,694
+Tyrannos, tyrant.
+
+111
+00:09:24,744 --> 00:09:26,617
+Sauros, lizard.
+
+112
+00:09:26,667 --> 00:09:28,540
+Rex, king.
+
+113
+00:09:32,333 --> 00:09:35,245
+He published the Wyoming dinosaur in the same
+
+114
+00:09:35,295 --> 00:09:38,864
+paper, under a different name: Dynamosaurus imperiosus.
+
+115
+00:09:38,914 --> 00:09:43,016
+Later scientists realised that both were the same species,
+
+116
+00:09:43,066 --> 00:09:47,526
+and that Tyrannosaurus rex, by order of the page, had priority.
+
+117
+00:09:47,576 --> 00:09:51,433
+It is a small piece of luck that we call it the
+
+118
+00:09:51,483 --> 00:09:56,337
+tyrant lizard king, and not the powerful, imperious lizard.
+
+119
+00:10:00,125 --> 00:10:02,817
+The reaction to the discovery was immediate.
+
+120
+00:10:02,867 --> 00:10:07,776
+Here was the largest meat-eating land animal that anyone had ever seen, found in
+
+121
+00:10:07,826 --> 00:10:13,044
+the American West, and described by one of the most famous scientists in the country.
+
+122
+00:10:13,094 --> 00:10:16,303
+Newspapers took notice, and so did the public.
+
+123
+00:10:20,083 --> 00:10:22,408
+Part of the appeal was the name.
+
+124
+00:10:22,458 --> 00:10:27,801
+A tyrant, a lizard and a king, in just three words, was perfect for a headline.
+
+125
+00:10:27,851 --> 00:10:30,456
+But part of it was the sheer scale.
+
+126
+00:10:30,506 --> 00:10:33,794
+A skull almost as long as a person is tall, and teeth
+
+127
+00:10:33,844 --> 00:10:37,636
+like daggers, made it an animal that people could not forget.
+
+128
+00:10:41,417 --> 00:10:46,108
+It also helped that Osborn, the museum president, was a gifted promoter.
+
+129
+00:10:46,158 --> 00:10:49,194
+He understood that a dramatic animal could bring in
+
+130
+00:10:49,244 --> 00:10:52,462
+visitors, and support, and money for more expeditions.
+
+131
+00:10:52,512 --> 00:10:58,299
+The tyrant lizard king became the museum's star, and it has been a star ever since.
+
+132
+00:11:32,083 --> 00:11:37,093
+In 1908, Brown went back to Hell Creek, and found something better.
+
+133
+00:11:37,143 --> 00:11:40,961
+It was a second Tyrannosaurus, much more complete,
+
+134
+00:11:41,011 --> 00:11:44,906
+with most of its skull and a good part of the body.
+
+135
+00:11:44,956 --> 00:11:50,310
+That specimen, catalogued as AMNH 5027, is still on display in New York.
+
+136
+00:11:50,360 --> 00:11:53,521
+It is the skeleton that, more than any other,
+
+137
+00:11:53,571 --> 00:11:57,090
+taught the world what a Tyrannosaurus looked like.
+
+138
+00:12:00,875 --> 00:12:05,107
+The first Hell Creek skeleton, the one from 1902, was
+
+139
+00:12:05,157 --> 00:12:10,196
+eventually sold, in 1941, to the Carnegie Museum in Pittsburgh.
+
+140
+00:12:10,246 --> 00:12:14,451
+It is the type specimen, the official reference that
+
+141
+00:12:14,501 --> 00:12:18,705
+defines the species, and it is still called CM 9380.
+
+142
+00:12:18,755 --> 00:12:21,768
+Scientists everywhere use these two animals as the
+
+143
+00:12:21,818 --> 00:12:25,567
+benchmark against which every other Tyrannosaurus is compared.
+
+144
+00:12:29,375 --> 00:12:32,490
+But what did it look like in life?
+
+145
+00:12:32,540 --> 00:12:35,204
+In 1906, the artist Charles Knight painted a
+
+146
+00:12:35,254 --> 00:12:38,720
+Tyrannosaurus for the museum, working with Osborn's team.
+
+147
+00:12:38,770 --> 00:12:44,284
+It stood upright, with its tail trailing on the ground, like a giant kangaroo.
+
+148
+00:12:44,334 --> 00:12:47,753
+That was the best guess that anyone could make at
+
+149
+00:12:47,803 --> 00:12:51,646
+the time, and it ruled the imagination for sixty years.
+
+150
+00:12:55,458 --> 00:12:58,317
+Skeletons were mounted in that pose, with the
+
+151
+00:12:58,367 --> 00:13:01,612
+body tilted at a steep angle and the tail dragging.
+
+152
+00:13:01,662 --> 00:13:04,915
+It appeared in books, in museums, in films.
+
+153
+00:13:04,965 --> 00:13:08,725
+It was wrong in a way that matters, because the real animal's
+
+154
+00:13:08,775 --> 00:13:12,848
+spine was nearly horizontal, balanced like a seesaw over its hips.
+
+155
+00:13:16,667 --> 00:13:19,097
+There is a lesson in that tail-dragging
+
+156
+00:13:19,147 --> 00:13:22,150
+pose, which has to do with how we study fossils.
+
+157
+00:13:22,200 --> 00:13:26,641
+A skeleton in a museum is never found in the pose that you see.
+
+158
+00:13:26,691 --> 00:13:32,058
+It is found as a jumble of bones, usually incomplete, spread across a layer of rock.
+
+159
+00:13:35,875 --> 00:13:39,505
+Someone has to decide how the bones fit together,
+
+160
+00:13:39,555 --> 00:13:43,411
+how the joints bend, and how the whole body is held.
+
+161
+00:13:43,461 --> 00:13:48,123
+That decision is a scientific hypothesis, built from comparison with living animals.
+
+162
+00:13:48,173 --> 00:13:52,367
+And like any hypothesis, it can be tested, and changed.
+
+163
+00:13:56,167 --> 00:14:00,296
+In the early twentieth century, the best comparison anyone had was a
+
+164
+00:14:00,346 --> 00:14:05,336
+kangaroo, or a bird standing on its toes, and so the dinosaurs were drawn upright.
+
+165
+00:14:05,386 --> 00:14:08,345
+Later, careful study of the joints in the hip
+
+166
+00:14:08,395 --> 00:14:11,756
+and the tail showed that this posture did not work.
+
+167
+00:14:11,806 --> 00:14:15,330
+And dinosaur trackways, which show lines of footprints but
+
+168
+00:14:15,380 --> 00:14:18,967
+almost never the drag mark of a tail, pointed the same way.
+
+169
+00:14:52,750 --> 00:14:56,582
+That change began in 1969, when the paleontologist John
+
+170
+00:14:56,632 --> 00:15:01,169
+Ostrom described Deinonychus, a small, agile, bird-like predator.
+
+171
+00:15:01,219 --> 00:15:06,072
+Ostrom argued that dinosaurs were active animals, not sluggish ones.
+
+172
+00:15:06,122 --> 00:15:09,415
+His student Robert Bakker pushed the idea
+
+173
+00:15:09,465 --> 00:15:13,002
+hard, and the field changed within a decade.
+
+174
+00:15:16,792 --> 00:15:19,043
+Museums remounted their skeletons.
+
+175
+00:15:19,093 --> 00:15:26,029
+The Tyrannosaurus came down from its tripod, lowered its head, and lifted its tail.
+
+176
+00:15:26,079 --> 00:15:29,016
+It became a horizontal, balanced, athletic
+
+177
+00:15:29,066 --> 00:15:32,430
+animal, and every later reconstruction followed.
+
+178
+00:15:36,250 --> 00:15:38,954
+And the bones kept coming.
+
+179
+00:15:39,004 --> 00:15:43,032
+Today, paleontologists have recovered roughly fifty partial
+
+180
+00:15:43,082 --> 00:15:48,146
+skeletons of Tyrannosaurus rex, a dozen or so of them reasonably complete.
+
+181
+00:15:48,196 --> 00:15:53,558
+They have come from Montana, South Dakota, North Dakota, Wyoming,
+
+182
+00:15:53,608 --> 00:16:00,135
+Colorado, Utah, New Mexico, Texas, and from Saskatchewan and Alberta in Canada.
+
+183
+00:16:03,917 --> 00:16:07,980
+For a dinosaur this famous, that is a very small number.
+
+184
+00:16:08,030 --> 00:16:09,393
+Fossilisation is rare.
+
+185
+00:16:09,443 --> 00:16:13,293
+Most animals leave no trace at all, and the few that do are
+
+186
+00:16:13,343 --> 00:16:17,589
+usually found only when erosion strips back the rock around them.
+
+187
+00:16:21,375 --> 00:16:26,472
+Remember Cope's Manospondylus, that giant porous vertebra from South Dakota?
+
+188
+00:16:26,522 --> 00:16:29,899
+In 1917, Osborn himself suggested that it
+
+189
+00:16:29,949 --> 00:16:33,745
+might be the same animal as his Tyrannosaurus.
+
+190
+00:16:33,795 --> 00:16:41,528
+If so, the rules of naming would say that the older name, Manospondylus, should win.
+
+191
+00:16:45,333 --> 00:16:48,207
+The two original bones were lost for decades.
+
+192
+00:16:48,257 --> 00:16:52,159
+In 2000, the Black Hills Institute went back to the site where
+
+193
+00:16:52,209 --> 00:16:56,238
+they had been found and recovered more bone from the same place.
+
+194
+00:16:56,288 --> 00:16:58,854
+It might well have been a Tyrannosaurus.
+
+195
+00:16:58,904 --> 00:17:03,316
+But there is no way to prove it from the scraps that remain.
+
+196
+00:17:07,125 --> 00:17:10,758
+And in any case, taxonomy has a rule for this.
+
+197
+00:17:10,808 --> 00:17:14,752
+When an old name has been ignored for fifty years, and the
+
+198
+00:17:14,802 --> 00:17:18,884
+newer name has been used widely, the newer name can be kept.
+
+199
+00:17:18,934 --> 00:17:22,871
+So the king remains the king, and Manospondylus is a footnote.
+
+200
+00:17:26,667 --> 00:17:31,036
+That is the first thing to understand about the Tyrannosaurus rex story.
+
+201
+00:17:31,086 --> 00:17:33,492
+It was never a single discovery.
+
+202
+00:17:33,542 --> 00:17:36,344
+It was a series of finds, of mistakes and
+
+203
+00:17:36,394 --> 00:17:39,614
+corrections, spread across more than a century.
+
+204
+00:17:39,664 --> 00:17:41,742
+And it is still going.
+
+205
+00:17:45,542 --> 00:17:48,420
+Because the king did not arrive out of nowhere.
+
+206
+00:17:48,470 --> 00:17:51,306
+It was the last, and largest, of a family that
+
+207
+00:17:51,356 --> 00:17:54,192
+had been evolving for a hundred million years.
+
+208
+00:18:06,000 --> 00:18:08,891
+Tyrannosaurus did not arrive fully formed.
+
+209
+00:18:08,941 --> 00:18:12,446
+It was the last member of a long family tree, a
+
+210
+00:18:12,496 --> 00:18:16,379
+group that paleontologists call the tyrannosauroids.
+
+211
+00:18:16,429 --> 00:18:19,569
+That family was already old when Tyrannosaurus
+
+212
+00:18:19,619 --> 00:18:23,868
+appeared, and its early members looked almost nothing like it.
+
+213
+00:18:53,417 --> 00:18:57,161
+The oldest known relatives lived in the Middle Jurassic.
+
+214
+00:18:57,211 --> 00:19:02,690
+One, called Proceratosaurus, was found in England, in a quarry in Gloucestershire.
+
+215
+00:19:02,740 --> 00:19:06,640
+It was about three metres long, with a thin snout,
+
+216
+00:19:06,690 --> 00:19:10,748
+a small crest on its nose, and three-fingered hands.
+
+217
+00:19:10,798 --> 00:19:16,638
+Dinosaurs of that kind were quick, small, and fragile, nothing like a tyrant.
+
+218
+00:19:20,208 --> 00:19:23,680
+A little later, around a hundred and sixty million years
+
+219
+00:19:23,730 --> 00:19:27,454
+ago, came Guanlong, from the deserts of north-western China.
+
+220
+00:19:27,504 --> 00:19:31,066
+It was about three metres long, lightly built, with
+
+221
+00:19:31,116 --> 00:19:34,749
+a delicate, hollow crest along the top of its skull.
+
+222
+00:19:34,799 --> 00:19:36,548
+Guanlong means crowned dragon.
+
+223
+00:19:36,598 --> 00:19:39,771
+That crest was probably for display, a signal
+
+224
+00:19:39,821 --> 00:19:42,993
+to rivals and to mates, and not for fighting.
+
+225
+00:19:46,542 --> 00:19:48,724
+In 2004, a find in China's Liaoning
+
+226
+00:19:48,774 --> 00:19:51,849
+province changed how we picture the whole family.
+
+227
+00:19:51,899 --> 00:19:54,884
+It was a small tyrannosauroid called Dilong,
+
+228
+00:19:54,934 --> 00:19:58,334
+about one and a half metres long, most of it tail.
+
+229
+00:19:58,384 --> 00:20:01,698
+Along its jaw and tail, the rock had preserved a
+
+230
+00:20:01,748 --> 00:20:05,132
+fuzz of thin filaments, an early kind of feather.
+
+231
+00:20:08,667 --> 00:20:13,310
+Then, in 2012, researchers announced Yutyrannus, which means feathered tyrant.
+
+232
+00:20:13,360 --> 00:20:15,251
+It was much larger.
+
+233
+00:20:15,301 --> 00:20:19,394
+At around nine metres long, and a little over a tonne,
+
+234
+00:20:19,444 --> 00:20:23,614
+it was one of the biggest feathered animals ever found.
+
+235
+00:20:23,664 --> 00:20:26,823
+Fossils of three individuals were preserved together,
+
+236
+00:20:26,873 --> 00:20:30,213
+with streaks of long, simple feathers over their bodies.
+
+237
+00:20:33,750 --> 00:20:36,952
+It does not mean that Tyrannosaurus rex was feathered.
+
+238
+00:20:37,002 --> 00:20:41,133
+We will look at that argument in detail later in this film.
+
+239
+00:20:41,183 --> 00:20:43,903
+But it does show that feathers were part of
+
+240
+00:20:43,953 --> 00:20:46,738
+the tyrannosaur story, long before the king.
+
+241
+00:20:50,292 --> 00:20:52,474
+Here is the striking thing.
+
+242
+00:20:52,524 --> 00:20:55,944
+For most of their history, tyrannosaurs stayed small.
+
+243
+00:20:55,994 --> 00:20:59,911
+For roughly a hundred million years, they were the size of
+
+244
+00:20:59,961 --> 00:21:04,085
+people or ponies, hunting in the shadows of bigger predators.
+
+245
+00:21:04,135 --> 00:21:07,802
+In North America, those bigger predators were allosaurs, and later
+
+246
+00:21:07,852 --> 00:21:11,744
+the carcharodontosaurs, meat-eaters twice the size of any tyrannosaur.
+
+247
+00:21:15,292 --> 00:21:19,966
+In 2019, a team led by Lindsay Zanno described a new species from the
+
+248
+00:21:20,016 --> 00:21:24,690
+Cedar Mountain Formation in Utah, about ninety-six million years old.
+
+249
+00:21:24,740 --> 00:21:28,618
+They named it Moros intrepidus, the harbinger of doom.
+
+250
+00:21:28,668 --> 00:21:33,555
+Moros stood about a metre and a quarter at the hip, weighed perhaps
+
+251
+00:21:33,605 --> 00:21:38,492
+eighty kilograms, and was built for speed, with long, slender legs.
+
+252
+00:21:42,042 --> 00:21:45,964
+Moros matters because of where it sits on the family tree.
+
+253
+00:21:46,014 --> 00:21:49,402
+It looks like an early member of the group that
+
+254
+00:21:49,452 --> 00:21:52,987
+led to the giants, and it lived in North America.
+
+255
+00:21:53,037 --> 00:21:55,985
+That implies the ancestors of Tyrannosaurus had already
+
+256
+00:21:56,035 --> 00:21:59,692
+crossed over from Asia, millions of years before the giants arrived.
+
+257
+00:22:29,250 --> 00:22:32,525
+A few years earlier, in the Kyzylkum Desert of Uzbekistan,
+
+258
+00:22:32,575 --> 00:22:36,423
+Stephen Brusatte and colleagues studied another animal, Timurlengia.
+
+259
+00:22:36,473 --> 00:22:42,899
+It lived about ninety million years ago, and it was only about the size of a horse.
+
+260
+00:22:42,949 --> 00:22:47,008
+But CT scans of its skull revealed an inner ear built for hearing
+
+261
+00:22:47,058 --> 00:22:51,750
+low-frequency sounds, and a brain that already looked like a tyrannosaur's.
+
+262
+00:22:55,292 --> 00:22:57,200
+The conclusion was striking.
+
+263
+00:22:57,250 --> 00:23:01,866
+The tyrannosaurs' sharp senses evolved first, while they were still small.
+
+264
+00:23:01,916 --> 00:23:06,531
+Their huge size came afterwards, when the world changed around them.
+
+265
+00:23:10,083 --> 00:23:13,337
+It is worth asking how scientists work out a family tree
+
+266
+00:23:13,387 --> 00:23:16,994
+for animals that have been dead for tens of millions of years.
+
+267
+00:23:17,044 --> 00:23:20,134
+The method is to list hundreds of features of the
+
+268
+00:23:20,184 --> 00:23:23,659
+skeleton, in many species, such as the number of teeth,
+
+269
+00:23:23,709 --> 00:23:27,761
+the shape of a bone, or the position of an opening in the skull.
+
+270
+00:23:27,811 --> 00:23:30,404
+Then a computer looks for the arrangement of species
+
+271
+00:23:30,454 --> 00:23:33,301
+that explains the pattern of shared features most simply.
+
+272
+00:23:36,833 --> 00:23:40,619
+The result is a hypothesis, and not a fact.
+
+273
+00:23:40,669 --> 00:23:43,557
+Every new fossil can shift a branch.
+
+274
+00:23:43,607 --> 00:23:47,188
+A good example is a small tyrannosaur from Mongolia called
+
+275
+00:23:47,238 --> 00:23:50,882
+Raptorex, announced in 2009, which was claimed to show that
+
+276
+00:23:50,932 --> 00:23:55,203
+tyrannosaurs had their typical body plan long before they became big.
+
+277
+00:23:58,708 --> 00:24:01,728
+In 2011, a reanalysis argued that Raptorex
+
+278
+00:24:01,778 --> 00:24:05,089
+was not an adult of a separate species at all.
+
+279
+00:24:05,139 --> 00:24:08,549
+It was probably a young Tarbosaurus, and the features
+
+280
+00:24:08,599 --> 00:24:12,530
+that had seemed so primitive were simply those of a juvenile.
+
+281
+00:24:12,580 --> 00:24:15,769
+It is a reminder to treat any single new fossil
+
+282
+00:24:15,819 --> 00:24:19,971
+carefully, and a good example of how science corrects itself.
+
+283
+00:24:23,500 --> 00:24:26,374
+That change came about eighty million years ago.
+
+284
+00:24:26,424 --> 00:24:29,735
+By then, the big allosaur-like predators were fading from the
+
+285
+00:24:29,785 --> 00:24:33,977
+northern continents, and tyrannosaurs began to move into the space they left.
+
+286
+00:24:34,027 --> 00:24:37,260
+Within perhaps fifteen million years, they went
+
+287
+00:24:37,310 --> 00:24:40,472
+from the size of a horse to the size of a bus.
+
+288
+00:24:44,000 --> 00:24:47,977
+We can read this growth in the fossils.
+
+289
+00:24:48,027 --> 00:24:53,000
+Lythronax, from Utah, lived about eighty million years ago,
+
+290
+00:24:53,050 --> 00:24:58,108
+with a wide, short skull that gave it good binocular vision.
+
+291
+00:24:58,158 --> 00:25:02,559
+Gorgosaurus and Daspletosaurus came a few million years later.
+
+292
+00:25:02,609 --> 00:25:06,818
+Albertosaurus, from Alberta, was nine metres long,
+
+293
+00:25:06,868 --> 00:25:11,418
+but lightly built, with thin legs and a narrower head.
+
+294
+00:25:14,917 --> 00:25:22,342
+On the other side of the world, in the Gobi Desert of Mongolia, lived Tarbosaurus.
+
+295
+00:25:22,392 --> 00:25:26,354
+It is the closest known relative of Tyrannosaurus.
+
+296
+00:25:26,404 --> 00:25:30,686
+In 2016, a new analysis placed Tyrannosaurus together with
+
+297
+00:25:30,736 --> 00:25:34,869
+Tarbosaurus, and with a recently found animal from China
+
+298
+00:25:34,919 --> 00:25:39,574
+called Zhuchengtyrannus, in a single branch of the family tree.
+
+299
+00:25:43,083 --> 00:25:47,503
+It suggests that the ancestors of Tyrannosaurus came across the Bering
+
+300
+00:25:47,553 --> 00:25:52,420
+land bridge, from Asia to North America, in the last stage of the Cretaceous.
+
+301
+00:25:52,470 --> 00:25:56,860
+Not everyone agrees, and the fossil record is full of gaps.
+
+302
+00:25:56,910 --> 00:26:00,079
+But the idea fits the evidence we have.
+
+303
+00:26:29,583 --> 00:26:34,265
+Not every late tyrannosaur had the deep, powerful skull of Tyrannosaurus.
+
+304
+00:26:34,315 --> 00:26:38,614
+In Mongolia lived Alioramus, a tyrannosaur with a long,
+
+305
+00:26:38,664 --> 00:26:43,042
+low snout, and a row of small bony bumps along its nose.
+
+306
+00:26:43,092 --> 00:26:48,857
+It was lightly built, and it probably hunted smaller prey than its heavier cousins.
+
+307
+00:26:52,375 --> 00:26:57,403
+In 2014, researchers described another, from southern China, called Qianzhousaurus.
+
+308
+00:26:57,453 --> 00:27:04,542
+It also had a long, narrow snout, and it was nicknamed Pinocchio rex by the press.
+
+309
+00:27:04,592 --> 00:27:09,609
+In Mongolia, Alioramus lived in the same rocks as Tarbosaurus, so two
+
+310
+00:27:09,659 --> 00:27:15,117
+very different kinds of tyrannosaur could share the same part of the world.
+
+311
+00:27:18,625 --> 00:27:20,884
+That is an important point.
+
+312
+00:27:20,934 --> 00:27:24,273
+It suggests that the tyrannosaur body plan was flexible,
+
+313
+00:27:24,323 --> 00:27:28,025
+and that different species could specialise on different prey.
+
+314
+00:27:28,075 --> 00:27:30,436
+The deep-skulled giants and the slender,
+
+315
+00:27:30,486 --> 00:27:33,390
+long-snouted ones may not have competed directly.
+
+316
+00:27:36,917 --> 00:27:39,821
+By the late Cretaceous, the tyrannosaurs shared
+
+317
+00:27:39,871 --> 00:27:42,713
+a set of features that no other dinosaurs had.
+
+318
+00:27:42,763 --> 00:27:47,913
+Their skulls were deep and strong, with the bones fused together in the roof.
+
+319
+00:27:47,963 --> 00:27:51,202
+Their front teeth were D-shaped in cross-section, like thick
+
+320
+00:27:51,252 --> 00:27:54,600
+pegs, while other meat-eaters' teeth were thin and blade-like.
+
+321
+00:27:58,125 --> 00:28:02,718
+Their arms were short, and their hands had just two fingers.
+
+322
+00:28:02,768 --> 00:28:05,631
+Their hind legs were long and powerful,
+
+323
+00:28:05,681 --> 00:28:08,991
+and their tail was heavy, balancing the head.
+
+324
+00:28:09,041 --> 00:28:12,291
+The same plan was built on a small scale for
+
+325
+00:28:12,341 --> 00:28:16,116
+Albertosaurus, and on a vast one for Tyrannosaurus.
+
+326
+00:28:19,625 --> 00:28:23,352
+There is one more trend that the family tree reveals.
+
+327
+00:28:23,402 --> 00:28:26,750
+The earliest tyrannosauroids, such as Guanlong, had
+
+328
+00:28:26,800 --> 00:28:30,347
+three fingers on each hand, and arms of a good length.
+
+329
+00:28:30,397 --> 00:28:35,306
+Later tyrannosaurs lost the third finger, and their arms became shorter and shorter.
+
+330
+00:28:38,833 --> 00:28:42,431
+At the same time, the skull was getting bigger and stronger.
+
+331
+00:28:42,481 --> 00:28:47,303
+It is as if the head had taken over the job that the hands once did.
+
+332
+00:28:47,353 --> 00:28:50,672
+Rather than grabbing prey, the animal killed with its jaws.
+
+333
+00:28:54,167 --> 00:28:56,441
+In the end, the arms of Tarbosaurus were
+
+334
+00:28:56,491 --> 00:28:59,695
+proportionally even smaller than those of Tyrannosaurus.
+
+335
+00:28:59,745 --> 00:29:06,251
+So it was not a trait unique to the king, but a long-term trend in the whole family.
+
+336
+00:29:06,301 --> 00:29:09,136
+It was an evolutionary trade, with the arms
+
+337
+00:29:09,186 --> 00:29:12,155
+being given up while the skull was perfected.
+
+338
+00:29:15,667 --> 00:29:17,714
+Tyrannosaurus rex first appears in the
+
+339
+00:29:17,764 --> 00:29:20,473
+fossil record about sixty-eight million years ago.
+
+340
+00:29:20,523 --> 00:29:23,873
+By then, the family had been evolving, in one
+
+341
+00:29:23,923 --> 00:29:27,273
+form or another, for a hundred million years.
+
+342
+00:29:27,323 --> 00:29:31,176
+It was larger than any tyrannosaur before it, and larger
+
+343
+00:29:31,226 --> 00:29:35,010
+than any predator on land in North America at the time.
+
+344
+00:29:38,500 --> 00:29:41,972
+Its reign was brief, in geological terms.
+
+345
+00:29:42,022 --> 00:29:45,650
+Tyrannosaurus rex lived for perhaps two million years.
+
+346
+00:29:45,700 --> 00:29:49,791
+Then, sixty-six million years ago, its world ended.
+
+347
+00:29:49,841 --> 00:29:54,475
+But first, let us walk through the world it ruled.
+
+348
+00:30:06,000 --> 00:30:10,251
+If you want to understand an animal, you have to understand its home.
+
+349
+00:30:10,301 --> 00:30:13,191
+A predator is shaped by what it eats, by
+
+350
+00:30:13,241 --> 00:30:16,718
+where it lives, and by what is trying to eat it.
+
+351
+00:30:16,768 --> 00:30:18,758
+So before we look at the bones of
+
+352
+00:30:18,808 --> 00:30:22,159
+Tyrannosaurus, let us rebuild the place where it lived.
+
+353
+00:30:26,083 --> 00:30:31,285
+The Hell Creek Formation is a thick stack of sandstone, mudstone and clay.
+
+354
+00:30:31,335 --> 00:30:35,493
+It is exposed across eastern Montana, the Dakotas and Wyoming.
+
+355
+00:30:35,543 --> 00:30:39,684
+Most of it was laid down between about sixty-eight and sixty-six
+
+356
+00:30:39,734 --> 00:30:43,874
+million years ago, in the last stretch of the Cretaceous Period.
+
+357
+00:30:47,792 --> 00:30:50,938
+At that time, North America looked very different.
+
+358
+00:30:50,988 --> 00:30:54,407
+For tens of millions of years, a shallow arm of the
+
+359
+00:30:54,457 --> 00:30:57,740
+ocean, the Western Interior Seaway, had split the
+
+360
+00:30:57,790 --> 00:31:02,298
+continent into two landmasses, one in the west and one in the east.
+
+361
+00:31:02,348 --> 00:31:05,081
+By the time of Tyrannosaurus, that sea was
+
+362
+00:31:05,131 --> 00:31:08,658
+shrinking and draining away to the east and the north.
+
+363
+00:31:12,583 --> 00:31:16,000
+To the west, the young Rocky Mountains were rising.
+
+364
+00:31:16,050 --> 00:31:18,650
+Rivers carried sand and mud down from the
+
+365
+00:31:18,700 --> 00:31:22,464
+highlands, and spread it across a broad, low coastal plain.
+
+366
+00:31:22,514 --> 00:31:27,991
+That plain, layer upon layer, became the Hell Creek rocks that we dig into today.
+
+367
+00:31:31,917 --> 00:31:34,492
+Volcanoes in the west were also active.
+
+368
+00:31:34,542 --> 00:31:37,593
+They threw ash across the plain, and some of that
+
+369
+00:31:37,643 --> 00:31:41,010
+ash settled in thin layers between the river deposits.
+
+370
+00:31:41,060 --> 00:31:43,945
+Those ash layers are a gift to scientists.
+
+371
+00:31:43,995 --> 00:31:47,508
+They contain minerals that can be dated with radioactive
+
+372
+00:31:47,558 --> 00:31:51,389
+decay, so we can put real ages on the rocks around the bones.
+
+373
+00:32:20,333 --> 00:32:23,695
+The rocks themselves are a record of the landscape.
+
+374
+00:32:23,745 --> 00:32:26,216
+Geologists read the shapes of sandstone
+
+375
+00:32:26,266 --> 00:32:29,577
+bodies, and can tell where a river channel once ran.
+
+376
+00:32:29,627 --> 00:32:32,944
+Curved layers show where a river bent, and mud-filled
+
+377
+00:32:32,994 --> 00:32:36,629
+hollows mark old lakes, and abandoned loops of the stream.
+
+378
+00:32:40,542 --> 00:32:43,508
+Between the channels, the mudstones contain fossil soils.
+
+379
+00:32:43,558 --> 00:32:47,598
+You can see roots preserved in them, and the colours of ancient
+
+380
+00:32:47,648 --> 00:32:52,078
+soil layers, from the grey of swampy ground to the red of drier land.
+
+381
+00:32:52,128 --> 00:32:56,886
+They show that the plain flooded in some seasons, and dried out in others.
+
+382
+00:33:00,792 --> 00:33:06,085
+It means that the world of Tyrannosaurus was not a single, uniform forest.
+
+383
+00:33:06,135 --> 00:33:11,852
+It was a patchwork of river banks, swamps, drier forest, and open clearings.
+
+384
+00:33:11,902 --> 00:33:16,133
+Each one had its own plants, and its own animals.
+
+385
+00:33:20,000 --> 00:33:22,244
+So what was the weather like?
+
+386
+00:33:22,294 --> 00:33:24,844
+There was no ice at the poles.
+
+387
+00:33:24,894 --> 00:33:28,471
+The climate was warm and humid, probably something like the modern
+
+388
+00:33:28,521 --> 00:33:32,704
+coasts of the southern United States, though with differences in the seasons.
+
+389
+00:33:32,754 --> 00:33:35,302
+Fossil crocodile relatives and turtles in the
+
+390
+00:33:35,352 --> 00:33:38,362
+Hell Creek rocks tell us that hard freezes were rare.
+
+391
+00:33:42,250 --> 00:33:45,050
+The plants tell us the same story.
+
+392
+00:33:45,100 --> 00:33:49,094
+Fossil leaves show a forest of broad-leaved flowering trees, with
+
+393
+00:33:49,144 --> 00:33:53,199
+conifers related to the modern dawn redwood, and ferns, and palms.
+
+394
+00:33:53,249 --> 00:33:56,385
+Grasslands had not yet spread across the world.
+
+395
+00:33:56,435 --> 00:33:59,555
+Flowering plants were a fairly new group, and they
+
+396
+00:33:59,605 --> 00:34:02,790
+were already the dominant plants in this ecosystem.
+
+397
+00:34:06,667 --> 00:34:09,814
+The ground under the trees was thick with ferns.
+
+398
+00:34:09,864 --> 00:34:13,803
+Rivers meandered across the plain, and swamps filled the low places.
+
+399
+00:34:13,853 --> 00:34:18,096
+When the rivers flooded, they buried the bodies of animals in mud.
+
+400
+00:34:18,146 --> 00:34:21,293
+That is why we find so many fossils here.
+
+401
+00:34:25,167 --> 00:34:28,969
+The most common large dinosaur in Hell Creek was Triceratops.
+
+402
+00:34:29,019 --> 00:34:32,577
+It was about eight or nine metres long, with a
+
+403
+00:34:32,627 --> 00:34:36,105
+massive skull, three horns, and a bony frill.
+
+404
+00:34:36,155 --> 00:34:40,585
+Counts of fossils in the formation suggest that Triceratops made up a
+
+405
+00:34:40,635 --> 00:34:45,519
+large share of all the big dinosaur bones, so it was probably very abundant.
+
+406
+00:34:49,417 --> 00:34:53,087
+Its relative Torosaurus lived here too, with an
+
+407
+00:34:53,137 --> 00:34:56,965
+even longer frill, and with large openings in it.
+
+408
+00:34:57,015 --> 00:35:01,142
+Whether Torosaurus was a separate species, or just an older
+
+409
+00:35:01,192 --> 00:35:06,877
+Triceratops whose frill had grown and changed, is another argument in this field.
+
+410
+00:35:06,927 --> 00:35:10,156
+Both ideas have been defended in print.
+
+411
+00:35:14,042 --> 00:35:18,468
+Then there was Edmontosaurus, a duck-billed dinosaur around twelve metres long.
+
+412
+00:35:18,518 --> 00:35:21,892
+It had a broad, toothless beak at the front of
+
+413
+00:35:21,942 --> 00:35:25,540
+its mouth, and hundreds of grinding teeth behind.
+
+414
+00:35:25,590 --> 00:35:31,383
+It was a herd animal, and probably an important source of food for the tyrannosaurs.
+
+415
+00:35:35,250 --> 00:35:37,764
+Armoured dinosaurs also lived here.
+
+416
+00:35:37,814 --> 00:35:40,872
+Ankylosaurus was a low, wide animal,
+
+417
+00:35:40,922 --> 00:35:45,534
+protected by bony plates and a heavy club on its tail.
+
+418
+00:35:45,584 --> 00:35:50,734
+Pachycephalosaurus had a dome of thick bone on top of its skull, and its
+
+419
+00:35:50,784 --> 00:35:56,223
+relatives Dracorex and Stygimoloch were once thought to be separate species.
+
+420
+00:35:56,273 --> 00:36:01,530
+Some paleontologists argue that they were younger stages of Pachycephalosaurus,
+
+421
+00:36:01,580 --> 00:36:07,306
+which would be a growth story much like the one we will meet later with Tyrannosaurus.
+
+422
+00:36:11,208 --> 00:36:16,161
+Beneath the giants lived a bustling cast of small animals.
+
+423
+00:36:16,211 --> 00:36:19,405
+Thescelosaurus, a stocky plant-eater, about
+
+424
+00:36:19,455 --> 00:36:23,253
+three or four metres long, browsed the undergrowth.
+
+425
+00:36:23,303 --> 00:36:27,908
+Ostrich-like dinosaurs, the ornithomimids, ran across open ground.
+
+426
+00:36:31,792 --> 00:36:35,043
+Small, feathered predators hunted lizards and mammals.
+
+427
+00:36:35,093 --> 00:36:39,197
+One of them, Anzu, was an oviraptorosaur about three and a
+
+428
+00:36:39,247 --> 00:36:43,495
+half metres long, sometimes nicknamed the chicken from hell.
+
+429
+00:36:43,545 --> 00:36:47,159
+Birds were here too, along with pterosaurs overhead.
+
+430
+00:36:51,042 --> 00:36:56,218
+The rivers and swamps held crocodile relatives, turtles, salamanders, and fish.
+
+431
+00:36:56,268 --> 00:37:00,650
+The ancestors of today's alligators and crocodiles had changed very
+
+432
+00:37:00,700 --> 00:37:05,610
+little, and they hunted at the water's edge, as their descendants still do.
+
+433
+00:37:09,500 --> 00:37:13,199
+And there were mammals, though none of them was big.
+
+434
+00:37:13,249 --> 00:37:16,142
+Most were the size of mice or rats.
+
+435
+00:37:16,192 --> 00:37:20,496
+One, Didelphodon, was a marsupial about the size of a cat, with strong,
+
+436
+00:37:20,546 --> 00:37:25,157
+crushing teeth, and may have hunted small animals, including young reptiles.
+
+437
+00:37:25,207 --> 00:37:28,345
+For mammals, this was a long wait, because their
+
+438
+00:37:28,395 --> 00:37:32,065
+time would come, but only after the dinosaurs were gone.
+
+439
+00:37:35,958 --> 00:37:40,042
+The horns of Triceratops were not just for defence against predators.
+
+440
+00:37:40,092 --> 00:37:44,085
+In 2009, Andrew Farke and colleagues studied the skulls of
+
+441
+00:37:44,135 --> 00:37:47,781
+many Triceratops, and found that a number of them had
+
+442
+00:37:47,831 --> 00:37:52,243
+wounds on the bones of the frill, the cheek, and the skull roof.
+
+443
+00:37:56,125 --> 00:38:00,655
+They compared those wounds with the pattern of injuries in other horned animals,
+
+444
+00:38:00,705 --> 00:38:05,578
+and concluded that many of them look like the marks of horns from another Triceratops.
+
+445
+00:38:05,628 --> 00:38:09,132
+In other words, they fought each other, probably over
+
+446
+00:38:09,182 --> 00:38:12,618
+mates or status, much as deer and antelope do today.
+
+447
+00:38:16,500 --> 00:38:19,594
+So the horns served at least two purposes.
+
+448
+00:38:19,644 --> 00:38:24,129
+They were weapons against rivals, and against predators, and also signals.
+
+449
+00:38:24,179 --> 00:38:27,434
+It is a reminder that the animals of Hell Creek had
+
+450
+00:38:27,484 --> 00:38:31,775
+complicated social lives, which we are only starting to understand.
+
+451
+00:38:35,667 --> 00:38:39,517
+Not all the meat-eaters in Hell Creek were giants.
+
+452
+00:38:39,567 --> 00:38:41,443
+Small, feathered predators called
+
+453
+00:38:41,493 --> 00:38:44,828
+dromaeosaurs, relatives of Velociraptor, also lived there.
+
+454
+00:38:44,878 --> 00:38:49,816
+One of them, Acheroraptor, was named in 2013, from Montana, and
+
+455
+00:38:49,866 --> 00:38:55,042
+was about two metres long, with a sickle-shaped claw on each foot.
+
+456
+00:38:58,917 --> 00:39:01,389
+These animals probably hunted small prey,
+
+457
+00:39:01,439 --> 00:39:04,219
+such as lizards, mammals, and young dinosaurs.
+
+458
+00:39:04,269 --> 00:39:07,018
+They lived beneath the notice of the great
+
+459
+00:39:07,068 --> 00:39:11,017
+tyrannosaur, and their own world was a smaller, quicker one.
+
+460
+00:39:11,067 --> 00:39:15,975
+But they were hunters, and so they matter for understanding the food web.
+
+461
+00:39:19,875 --> 00:39:23,338
+At the top of this food chain stood Tyrannosaurus.
+
+462
+00:39:23,388 --> 00:39:27,721
+In the Hell Creek ecosystem, it was the only large predator.
+
+463
+00:39:27,771 --> 00:39:32,773
+There were smaller meat-eaters, but none of them was anywhere near its size.
+
+464
+00:39:36,667 --> 00:39:37,754
+That matters.
+
+465
+00:39:37,804 --> 00:39:40,509
+In modern African grasslands, there are many
+
+466
+00:39:40,559 --> 00:39:43,828
+large carnivores, and they compete for the same food.
+
+467
+00:39:43,878 --> 00:39:48,651
+In Hell Creek, there was probably only one species of big predator, and
+
+468
+00:39:48,701 --> 00:39:53,542
+so a rex could, in principle, take almost any prey in the neighbourhood.
+
+469
+00:39:57,417 --> 00:40:01,488
+For young Triceratops, a hunting rex was a constant threat.
+
+470
+00:40:01,538 --> 00:40:05,609
+For adult ones, the story may have been more complicated.
+
+471
+00:40:05,659 --> 00:40:08,717
+We will see, in a later chapter, what the
+
+472
+00:40:08,767 --> 00:40:11,977
+fossils reveal about how these animals met.
+
+473
+00:40:15,875 --> 00:40:19,690
+It was a rich world, and a stable one.
+
+474
+00:40:19,740 --> 00:40:23,068
+Plants grew, herbivores fed, and carnivores followed.
+
+475
+00:40:23,118 --> 00:40:26,951
+Nothing in the rocks suggests that anyone, any rex,
+
+476
+00:40:27,001 --> 00:40:30,834
+any Triceratops, knew that it was close to the end.
+
+477
+00:40:34,708 --> 00:40:38,954
+But at the very end of this world, something else was on its way.
+
+478
+00:40:39,004 --> 00:40:41,635
+Far above the plain, in the cold dark of the
+
+479
+00:40:41,685 --> 00:40:44,743
+solar system, a rock was falling towards the Earth.
+
+480
+00:40:48,625 --> 00:40:50,860
+But first, the animal itself.
+
+481
+00:40:50,910 --> 00:40:54,110
+Let us take it apart, bone by bone.
+
+482
+00:41:06,000 --> 00:41:08,803
+Stand in front of a Tyrannosaurus skeleton,
+
+483
+00:41:08,853 --> 00:41:11,656
+and the first thing you notice is the size.
+
+484
+00:41:11,706 --> 00:41:13,705
+The second is the shape.
+
+485
+00:41:13,755 --> 00:41:17,835
+It is not a lizard, and it is not a crocodile.
+
+486
+00:41:17,885 --> 00:41:21,652
+It is a two-legged animal built around a huge head, a
+
+487
+00:41:21,702 --> 00:41:26,189
+short, powerful neck, a deep chest, and a thick, tapering tail.
+
+488
+00:41:31,042 --> 00:41:34,065
+Let us start with the biggest question: how big?
+
+489
+00:41:38,917 --> 00:41:43,805
+The most complete large skeleton in the world is a Tyrannosaurus nicknamed Sue.
+
+490
+00:41:43,855 --> 00:41:49,970
+It is catalogued as FMNH PR 2081, and it lives at the Field Museum in Chicago.
+
+491
+00:41:50,020 --> 00:41:54,858
+Sue is about twelve and a third metres long, from snout to tail
+
+492
+00:41:54,908 --> 00:41:59,746
+tip, and stands about three and a half metres tall at the hips.
+
+493
+00:42:04,583 --> 00:42:09,562
+Another giant, called Scotty, was found in Saskatchewan in Canada.
+
+494
+00:42:09,612 --> 00:42:13,558
+It is a little longer, about thirteen metres by some
+
+495
+00:42:13,608 --> 00:42:18,552
+measures, and it has been called the largest Tyrannosaurus known.
+
+496
+00:42:18,602 --> 00:42:21,363
+These are exceptional animals, though.
+
+497
+00:42:21,413 --> 00:42:23,937
+Most adult Tyrannosaurus were smaller.
+
+498
+00:42:51,792 --> 00:42:54,908
+Length is easy to measure from a skeleton.
+
+499
+00:42:54,958 --> 00:42:56,408
+Weight is not.
+
+500
+00:42:56,458 --> 00:43:02,308
+Bones do not tell you how much muscle, fat, skin and air an animal carried.
+
+501
+00:43:02,358 --> 00:43:04,141
+So scientists use models.
+
+502
+00:43:09,000 --> 00:43:11,930
+One method is to build a digital model of the
+
+503
+00:43:11,980 --> 00:43:15,505
+skeleton, wrap it in a body, and calculate the volume.
+
+504
+00:43:15,555 --> 00:43:19,131
+Another is to measure the thickness of the leg bones, which have
+
+505
+00:43:19,181 --> 00:43:22,926
+to carry the animal's weight, and compare them with living animals.
+
+506
+00:43:22,976 --> 00:43:25,092
+The two methods give different answers.
+
+507
+00:43:29,917 --> 00:43:33,272
+A well-known 2011 study put Sue at about nine
+
+508
+00:43:33,322 --> 00:43:36,829
+and a half tonnes, with a wide margin of error.
+
+509
+00:43:36,879 --> 00:43:40,293
+A 2019 study of Scotty estimated almost nine tonnes.
+
+510
+00:43:40,343 --> 00:43:43,380
+So the commonly quoted range is roughly eight to
+
+511
+00:43:43,430 --> 00:43:46,595
+nine tonnes, with real uncertainty on either side.
+
+512
+00:43:46,645 --> 00:43:50,060
+That is more than a large bull African elephant.
+
+513
+00:43:54,917 --> 00:43:56,273
+Now the head.
+
+514
+00:43:56,323 --> 00:44:00,492
+A big Tyrannosaurus skull is about one and a half metres long.
+
+515
+00:44:00,542 --> 00:44:03,461
+It is not a solid block of bone.
+
+516
+00:44:03,511 --> 00:44:06,754
+It is full of large openings, windows that lighten
+
+517
+00:44:06,804 --> 00:44:10,244
+the structure, and let the muscles of the jaw attach.
+
+518
+00:44:15,083 --> 00:44:19,377
+The skull is also wide at the back, and narrower at the front.
+
+519
+00:44:19,427 --> 00:44:24,583
+That shape gave the animal good forward vision, as we will see in a later chapter.
+
+520
+00:44:24,633 --> 00:44:28,178
+It also gave a very strong platform for the jaw muscles.
+
+521
+00:44:28,228 --> 00:44:31,555
+And the bones of the skull roof were fused and braced, so
+
+522
+00:44:31,605 --> 00:44:35,110
+the whole skull could take huge forces without coming apart.
+
+523
+00:44:39,958 --> 00:44:42,381
+The teeth are the best-known feature.
+
+524
+00:44:42,431 --> 00:44:45,183
+A mature Tyrannosaurus had around sixty teeth.
+
+525
+00:44:45,233 --> 00:44:49,467
+The longest, in a very large animal, could be around thirty
+
+526
+00:44:49,517 --> 00:44:54,841
+centimetres from tip to root, and about half of that stuck out of the gum.
+
+527
+00:44:59,667 --> 00:45:03,691
+They were not flat blades, like the teeth of most meat-eaters.
+
+528
+00:45:03,741 --> 00:45:06,551
+In cross-section, the big teeth were thick
+
+529
+00:45:06,601 --> 00:45:09,819
+and oval, closer to a banana than a steak knife.
+
+530
+00:45:09,869 --> 00:45:14,018
+That shape made them strong enough to bite into bone without snapping.
+
+531
+00:45:14,068 --> 00:45:18,404
+The edges carried small serrations, which helped to hold on to flesh.
+
+532
+00:45:23,208 --> 00:45:25,427
+And they were replaced, continually.
+
+533
+00:45:25,477 --> 00:45:29,113
+Growth lines in tyrannosaur teeth suggest that a tooth
+
+534
+00:45:29,163 --> 00:45:32,936
+lasted for a year or two before a new one pushed it out.
+
+535
+00:45:32,986 --> 00:45:36,611
+A Tyrannosaurus went through hundreds of teeth in its life.
+
+536
+00:46:04,417 --> 00:46:09,245
+One question about the body is not about its shape at all.
+
+537
+00:46:09,295 --> 00:46:14,412
+Was Tyrannosaurus warm-blooded, like a mammal, or cold-blooded, like a lizard?
+
+538
+00:46:19,208 --> 00:46:23,561
+The old answer was cold-blooded, because dinosaurs were thought of as reptiles.
+
+539
+00:46:23,611 --> 00:46:28,275
+The modern answer is more subtle, because the terms themselves are too simple.
+
+540
+00:46:28,325 --> 00:46:31,325
+Some animals make their own body heat, and
+
+541
+00:46:31,375 --> 00:46:34,738
+some rely on the sun, and many fall in between.
+
+542
+00:46:39,542 --> 00:46:43,002
+In 2014, John Grady and colleagues compared the growth
+
+543
+00:46:43,052 --> 00:46:46,447
+rates of dinosaurs, worked out from their bone rings,
+
+544
+00:46:46,497 --> 00:46:50,347
+with the growth rates and metabolic rates of living animals.
+
+545
+00:46:50,397 --> 00:46:55,193
+Their results suggested that many dinosaurs, including large tyrannosaurs, had a
+
+546
+00:46:55,243 --> 00:47:00,161
+metabolism somewhere in the middle, between that of a modern reptile and a mammal.
+
+547
+00:47:00,211 --> 00:47:02,069
+They called it mesothermy.
+
+548
+00:47:06,875 --> 00:47:08,508
+That fits other evidence.
+
+549
+00:47:08,558 --> 00:47:12,640
+The fast growth in the teenage years needs a lot of energy.
+
+550
+00:47:12,690 --> 00:47:16,160
+The bird-like air sacs suggest an efficient way of breathing.
+
+551
+00:47:20,958 --> 00:47:23,504
+There is another factor, which is size.
+
+552
+00:47:23,554 --> 00:47:28,666
+A huge animal loses heat very slowly, because it has so little surface for its bulk.
+
+553
+00:47:28,716 --> 00:47:33,191
+So an eight-tonne rex, even with a modest metabolism, would have stayed
+
+554
+00:47:33,241 --> 00:47:38,163
+warm for a very long time, and would have had to work hard to get rid of heat.
+
+555
+00:47:42,958 --> 00:47:45,532
+It is not a settled question.
+
+556
+00:47:45,582 --> 00:47:48,399
+Different methods give different answers, and some
+
+557
+00:47:48,449 --> 00:47:51,724
+studies point towards a faster, more bird-like metabolism.
+
+558
+00:47:51,774 --> 00:47:54,562
+But the idea that a rex was a sluggish,
+
+559
+00:47:54,612 --> 00:47:58,055
+sun-warmed reptile is no longer taken seriously.
+
+560
+00:48:02,875 --> 00:48:05,005
+Behind the head came the neck.
+
+561
+00:48:05,055 --> 00:48:08,522
+It was short and S-shaped, and supported by strong muscles.
+
+562
+00:48:08,572 --> 00:48:12,078
+Behind that came a deep rib cage, a long back, and a
+
+563
+00:48:12,128 --> 00:48:15,701
+tail that made up almost half of the animal's length.
+
+564
+00:48:20,500 --> 00:48:23,115
+Many of its bones were hollow.
+
+565
+00:48:23,165 --> 00:48:26,726
+Tyrannosaurus, like birds, had air sacs that invaded
+
+566
+00:48:26,776 --> 00:48:30,685
+the vertebrae, and left pockets and openings in the bone.
+
+567
+00:48:30,735 --> 00:48:33,706
+This lightened the skeleton without weakening it.
+
+568
+00:48:38,500 --> 00:48:40,297
+The hind legs were massive.
+
+569
+00:48:40,347 --> 00:48:43,564
+A thigh bone could be well over a metre long.
+
+570
+00:48:43,614 --> 00:48:46,756
+The three-toed foot was built with a pinched middle bone
+
+571
+00:48:46,806 --> 00:48:49,947
+in the arch, a feature shared by the tyrannosaurs and by
+
+572
+00:48:49,997 --> 00:48:53,423
+some other fast dinosaurs, that spread the load of each step.
+
+573
+00:48:58,208 --> 00:49:01,197
+The tail was a big part of the story.
+
+574
+00:49:01,247 --> 00:49:03,861
+It worked as a counterweight, balancing the
+
+575
+00:49:03,911 --> 00:49:06,898
+heavy head and body over the hips, like a seesaw.
+
+576
+00:49:06,948 --> 00:49:11,383
+It also carried the main muscle that pulled the thigh backwards with each stride.
+
+577
+00:49:11,433 --> 00:49:14,885
+Without that heavy tail, the animal could not have walked.
+
+578
+00:49:19,667 --> 00:49:23,031
+It helps to know what a skeleton is made of.
+
+579
+00:49:23,081 --> 00:49:26,454
+A Tyrannosaurus had about ten vertebrae in its neck, and
+
+580
+00:49:26,504 --> 00:49:30,366
+about thirteen in its back, and five fused together at the hips.
+
+581
+00:49:30,416 --> 00:49:35,741
+Then came a tail of around forty bones, and it shrank in size towards the tip.
+
+582
+00:49:40,542 --> 00:49:44,812
+Each rib was long and curved, forming a deep, barrel-shaped chest.
+
+583
+00:49:44,862 --> 00:49:48,065
+Beneath the ribs, in the belly, was a set of thin,
+
+584
+00:49:48,115 --> 00:49:52,033
+rod-like bones called gastralia, sometimes called belly ribs.
+
+585
+00:49:52,083 --> 00:49:55,824
+They were not attached to the spine, and they supported
+
+586
+00:49:55,874 --> 00:49:59,822
+the underside of the body, much as they do in a crocodile.
+
+587
+00:50:04,625 --> 00:50:08,509
+Sue's skeleton also revealed something that surprised many people.
+
+588
+00:50:08,559 --> 00:50:14,615
+It had a wishbone, the furcula, a thin, boomerang-shaped bone in the chest.
+
+589
+00:50:14,665 --> 00:50:18,090
+Wishbones are well known in birds, and finding one in
+
+590
+00:50:18,140 --> 00:50:23,269
+Tyrannosaurus was one more link between dinosaurs and their living descendants.
+
+591
+00:50:28,083 --> 00:50:30,926
+The skull itself was made of dozens of separate
+
+592
+00:50:30,976 --> 00:50:34,065
+bones, fitted together like the pieces of a puzzle.
+
+593
+00:50:34,115 --> 00:50:37,875
+In life, they were covered with skin, muscle and horn.
+
+594
+00:50:37,925 --> 00:50:40,887
+The huge windows in the bone were not empty, and
+
+595
+00:50:40,937 --> 00:50:44,087
+were filled with muscle, fat and air-filled spaces.
+
+596
+00:50:48,875 --> 00:50:52,823
+This kind of detail only comes from long, careful study.
+
+597
+00:50:52,873 --> 00:50:55,288
+Each bone has been measured, compared with
+
+598
+00:50:55,338 --> 00:50:58,340
+other specimens, and checked against living animals.
+
+599
+00:50:58,390 --> 00:51:01,925
+It is what gives us confidence that when we say what a
+
+600
+00:51:01,975 --> 00:51:05,642
+Tyrannosaurus looked like, we are working from evidence.
+
+601
+00:51:33,458 --> 00:51:35,643
+And then, the arms.
+
+602
+00:51:35,693 --> 00:51:39,124
+They are the most famous joke about Tyrannosaurus.
+
+603
+00:51:39,174 --> 00:51:44,510
+Tiny arms, absurd arms, arms that could not even reach its mouth.
+
+604
+00:51:44,560 --> 00:51:46,159
+But look closely.
+
+605
+00:51:50,958 --> 00:51:54,488
+A big Tyrannosaurus arm was about a metre long.
+
+606
+00:51:54,538 --> 00:51:59,976
+That is longer than a human arm, attached to an animal weighing several tonnes.
+
+607
+00:52:00,026 --> 00:52:04,101
+The bones are thick, with big attachment points for muscle.
+
+608
+00:52:04,151 --> 00:52:07,886
+Each hand had just two fingers, with strong claws.
+
+609
+00:52:12,667 --> 00:52:17,053
+Calculations of the muscle power suggest that a Tyrannosaurus could lift a
+
+610
+00:52:17,103 --> 00:52:21,788
+very large weight with each arm, on the order of a couple of hundred kilograms.
+
+611
+00:52:21,838 --> 00:52:25,602
+So the arms were short, but they were not weak.
+
+612
+00:52:25,652 --> 00:52:28,974
+What they were used for, though, nobody knows.
+
+613
+00:52:33,792 --> 00:52:37,426
+One idea is that they helped to hold struggling prey close.
+
+614
+00:52:37,476 --> 00:52:41,405
+Another is that they helped the animal to rise from lying down.
+
+615
+00:52:41,455 --> 00:52:45,605
+A third is that they had once been useful in smaller ancestors, and had
+
+616
+00:52:45,655 --> 00:52:49,864
+been getting smaller ever since, with no pressure to lose them entirely.
+
+617
+00:52:49,914 --> 00:52:54,727
+The honest answer is that we do not have strong evidence for any of these.
+
+618
+00:52:59,542 --> 00:53:03,541
+If bigger is better, why did Tyrannosaurus stop where it did?
+
+619
+00:53:03,591 --> 00:53:06,168
+Part of the answer is simple physics.
+
+620
+00:53:06,218 --> 00:53:10,299
+If you double an animal's length, its weight goes up by about
+
+621
+00:53:10,349 --> 00:53:15,040
+eight times, but the strength of its bones only goes up by about four.
+
+622
+00:53:19,833 --> 00:53:22,814
+So bigger animals need proportionally thicker bones, and
+
+623
+00:53:22,864 --> 00:53:26,439
+stronger muscles, and at some point the legs cannot carry the load.
+
+624
+00:53:26,489 --> 00:53:30,691
+The leg bones of a rex are already very thick for their length.
+
+625
+00:53:30,741 --> 00:53:34,943
+There was a limit to how much further a two-legged body could go.
+
+626
+00:53:39,750 --> 00:53:41,417
+Food was another limit.
+
+627
+00:53:41,467 --> 00:53:44,180
+A bigger predator needs more prey, and a
+
+628
+00:53:44,230 --> 00:53:47,565
+larger range, and it eventually runs out of both.
+
+629
+00:53:47,615 --> 00:53:50,118
+The rex may simply have reached the size at
+
+630
+00:53:50,168 --> 00:53:53,027
+which the benefits stopped outweighing the costs.
+
+631
+00:53:57,833 --> 00:54:01,285
+Every one of these descriptions was built up from fossils.
+
+632
+00:54:01,335 --> 00:54:04,360
+Each bone is measured, and compared with others.
+
+633
+00:54:04,410 --> 00:54:09,567
+Each muscle scar tells us where a muscle was attached, and how big it was.
+
+634
+00:54:14,375 --> 00:54:16,628
+The picture will keep changing.
+
+635
+00:54:16,678 --> 00:54:20,418
+Every new skeleton, every new scan, adds something.
+
+636
+00:54:20,468 --> 00:54:24,865
+Sue, in her glass hall in Chicago, has been studied for decades,
+
+637
+00:54:24,915 --> 00:54:29,381
+and researchers are still publishing new findings from her bones.
+
+638
+00:54:34,167 --> 00:54:36,315
+That body was built for a purpose.
+
+639
+00:54:36,365 --> 00:54:39,858
+It had to find food, to catch it, and to kill.
+
+640
+00:54:39,908 --> 00:54:43,183
+And the most important tool for that job was a bite that was
+
+641
+00:54:43,233 --> 00:54:46,452
+among the most powerful of any land animal that ever lived.
+
+642
+00:54:51,250 --> 00:54:53,220
+How strong was it, really?
+
+643
+00:55:06,000 --> 00:55:11,520
+If you had to choose one thing that made Tyrannosaurus famous, it would be its jaws.
+
+644
+00:55:11,570 --> 00:55:15,120
+Not the arms, not the roar, not the size.
+
+645
+00:55:15,170 --> 00:55:16,198
+The bite.
+
+646
+00:55:16,248 --> 00:55:19,099
+But how do you measure the bite of an animal
+
+647
+00:55:19,149 --> 00:55:22,198
+that has been dead for sixty-six million years?
+
+648
+00:55:55,208 --> 00:55:57,234
+There are three main approaches.
+
+649
+00:55:57,284 --> 00:55:58,990
+The first is anatomical.
+
+650
+00:55:59,040 --> 00:56:03,541
+You study the skull, work out where the jaw muscles attached, estimate
+
+651
+00:56:03,591 --> 00:56:08,027
+how big they were, and calculate how much force they could pull with.
+
+652
+00:56:13,042 --> 00:56:14,848
+The second is physical.
+
+653
+00:56:14,898 --> 00:56:20,821
+You build a computer model of the skull, apply forces, and see how it copes.
+
+654
+00:56:20,871 --> 00:56:23,797
+This is called finite element analysis, the same
+
+655
+00:56:23,847 --> 00:56:27,268
+method engineers use to test bridges and aircraft parts.
+
+656
+00:56:32,292 --> 00:56:33,714
+The third is forensic.
+
+657
+00:56:33,764 --> 00:56:37,720
+You look for the marks that the teeth left on the bones of other
+
+658
+00:56:37,770 --> 00:56:42,039
+animals, and work out how hard a bite would have to be to leave them.
+
+659
+00:56:42,089 --> 00:56:44,315
+Each method has its own weak spots.
+
+660
+00:56:44,365 --> 00:56:47,019
+Used together, they point in the same direction.
+
+661
+00:56:52,042 --> 00:56:55,319
+In 2012, Karl Bates and Peter Falkingham built a
+
+662
+00:56:55,369 --> 00:56:58,854
+detailed model of the jaw muscles of Tyrannosaurus.
+
+663
+00:56:58,904 --> 00:57:03,317
+They estimated that, at the back of the jaw, a bite could produce a
+
+664
+00:57:03,367 --> 00:57:08,446
+force of between about thirty-five thousand and fifty-seven thousand newtons.
+
+665
+00:57:13,458 --> 00:57:17,085
+To give those numbers some meaning, a human bite, on
+
+666
+00:57:17,135 --> 00:57:20,691
+the back molars, is around several hundred newtons.
+
+667
+00:57:20,741 --> 00:57:23,255
+A lion is around four thousand.
+
+668
+00:57:23,305 --> 00:57:25,787
+A saltwater crocodile, the strongest bite
+
+669
+00:57:25,837 --> 00:57:29,306
+measured in any living animal, is about sixteen thousand.
+
+670
+00:57:34,333 --> 00:57:38,825
+So Tyrannosaurus, by these estimates, bit with at least twice the force
+
+671
+00:57:38,875 --> 00:57:43,622
+of the biggest living crocodile, and perhaps more than three times as much.
+
+672
+00:57:43,672 --> 00:57:46,313
+It is also several times stronger than any
+
+673
+00:57:46,363 --> 00:57:49,067
+other land predator that has been measured.
+
+674
+00:57:54,083 --> 00:57:58,308
+In 2017, Paul Gignac and Gregory Erickson took a different approach.
+
+675
+00:57:58,358 --> 00:58:01,361
+They studied the marks of teeth in the bones of
+
+676
+00:58:01,411 --> 00:58:05,519
+Tyrannosaurus's prey, and measured how large and deep they were.
+
+677
+00:58:05,569 --> 00:58:08,647
+They tested how hard a tooth had to be
+
+678
+00:58:08,697 --> 00:58:12,926
+pushed, to leave a mark of that kind, in fresh bone.
+
+679
+00:58:17,917 --> 00:58:20,646
+Their result was a bite force of up to about
+
+680
+00:58:20,696 --> 00:58:23,678
+thirty-five thousand newtons, at the back teeth.
+
+681
+00:58:23,728 --> 00:58:26,568
+That matches the bottom of the first range.
+
+682
+00:58:26,618 --> 00:58:29,142
+So the real number is probably somewhere in
+
+683
+00:58:29,192 --> 00:58:32,075
+that zone, and bigger than any living predator's.
+
+684
+00:58:37,083 --> 00:58:39,346
+Where does the force come from?
+
+685
+00:58:39,396 --> 00:58:43,000
+It comes from the muscles that close the jaw, which
+
+686
+00:58:43,050 --> 00:58:46,654
+attach to the back of the skull, and the lower jaw.
+
+687
+00:58:46,704 --> 00:58:49,786
+In Tyrannosaurus, those muscles were large, and the
+
+688
+00:58:49,836 --> 00:58:53,716
+openings in the skull roof, through which they passed, were big.
+
+689
+00:58:58,708 --> 00:59:03,812
+The back of the skull was wide, and the lower jaw was deep and strongly built.
+
+690
+00:59:03,862 --> 00:59:06,866
+The muscles ran from the roof of the skull,
+
+691
+00:59:06,916 --> 00:59:09,991
+down to the jaw, like a pair of thick ropes.
+
+692
+00:59:10,041 --> 00:59:13,436
+When they contracted, the whole system closed with enormous force.
+
+693
+00:59:18,458 --> 00:59:21,719
+There is also a curious detail in the lower jaw.
+
+694
+00:59:21,769 --> 00:59:25,099
+It had a flexible joint, in the middle, which allowed a
+
+695
+00:59:25,149 --> 00:59:28,540
+small amount of movement between the front and the back.
+
+696
+00:59:28,590 --> 00:59:30,862
+Some researchers have suggested that this
+
+697
+00:59:30,912 --> 00:59:33,750
+helped to absorb shocks, when the teeth hit a bone.
+
+698
+01:00:06,750 --> 01:00:09,282
+But force is only half the story.
+
+699
+01:00:09,332 --> 01:00:12,472
+The other half is how that force is applied.
+
+700
+01:00:12,522 --> 01:00:15,404
+A Tyrannosaurus tooth is thick, and the force is
+
+701
+01:00:15,454 --> 01:00:18,274
+concentrated through the small area of its tip.
+
+702
+01:00:18,324 --> 01:00:21,877
+Gignac and Erickson calculated that the pressure at the tip of
+
+703
+01:00:21,927 --> 01:00:25,595
+a tooth was enormous, higher than the crushing strength of bone.
+
+704
+01:00:30,583 --> 01:00:32,943
+That is what we mean by bone-crushing.
+
+705
+01:00:32,993 --> 01:00:36,770
+It is not that the jaw squeezed a bone like a nutcracker.
+
+706
+01:00:36,820 --> 01:00:39,974
+It is that the teeth were so thick, and the force so
+
+707
+01:00:40,024 --> 01:00:44,225
+concentrated, that they could punch through bone, and break it apart.
+
+708
+01:00:49,250 --> 01:00:50,900
+There is another ingredient.
+
+709
+01:00:50,950 --> 01:00:53,219
+Tyrannosaurus had a very strong neck.
+
+710
+01:00:53,269 --> 01:00:56,446
+The big muscles of the neck and back could pull
+
+711
+01:00:56,496 --> 01:00:59,742
+the head backwards, after the teeth had gone in.
+
+712
+01:00:59,792 --> 01:01:04,596
+So the bite worked in two steps: a deep puncture, then a pull.
+
+713
+01:01:09,625 --> 01:01:12,333
+We have actual fossils that show this.
+
+714
+01:01:12,383 --> 01:01:16,100
+Triceratops bones from the Hell Creek Formation carry deep grooves
+
+715
+01:01:16,150 --> 01:01:20,152
+and punctures, in patterns that match the teeth of a large tyrannosaur.
+
+716
+01:01:20,202 --> 01:01:23,234
+Some of the marks are on the pelvis.
+
+717
+01:01:23,284 --> 01:01:26,836
+Some are on the ribs, and the shoulder blades.
+
+718
+01:01:31,833 --> 01:01:35,157
+In one Triceratops, a brow horn was bitten.
+
+719
+01:01:35,207 --> 01:01:38,964
+The bone around the bite shows signs of healing, so the
+
+720
+01:01:39,014 --> 01:01:43,741
+Triceratops survived, and carried the marks for the rest of its life.
+
+721
+01:01:48,750 --> 01:01:51,782
+And in a duck-billed dinosaur, Edmontosaurus,
+
+722
+01:01:51,832 --> 01:01:55,411
+researchers found a tail with a bite taken out of it.
+
+723
+01:01:55,461 --> 01:01:57,625
+The wound had healed over.
+
+724
+01:01:57,675 --> 01:02:03,451
+Even more remarkably, a tooth tip from a Tyrannosaurus was still stuck in the bone.
+
+725
+01:02:03,501 --> 01:02:06,346
+We will come back to this one.
+
+726
+01:02:11,375 --> 01:02:12,858
+There is more.
+
+727
+01:02:12,908 --> 01:02:16,823
+In 1998, a team in Saskatchewan described a coprolite, a
+
+728
+01:02:16,873 --> 01:02:21,000
+fossil dropping, that was very large, and almost half bone.
+
+729
+01:02:21,050 --> 01:02:25,105
+Researchers attributed it to a Tyrannosaurus, because it came
+
+730
+01:02:25,155 --> 01:02:29,210
+from the same rocks and the size is right for a big predator.
+
+731
+01:02:29,260 --> 01:02:34,354
+It tells us that rexes did not just bite bones, they swallowed them.
+
+732
+01:02:39,375 --> 01:02:41,413
+What happened after the bite?
+
+733
+01:02:41,463 --> 01:02:43,823
+Fossil bones give us some clues.
+
+734
+01:02:43,873 --> 01:02:46,826
+Many of them show long, parallel grooves, where
+
+735
+01:02:46,876 --> 01:02:49,830
+the teeth have been dragged across the surface.
+
+736
+01:02:54,833 --> 01:02:58,571
+The pattern suggests that tyrannosaurs fed by pulling flesh off a
+
+737
+01:02:58,621 --> 01:03:02,650
+bone, with the front teeth, which were small, and shaped like chisels.
+
+738
+01:03:02,700 --> 01:03:05,470
+They would grip the meat, and then pull
+
+739
+01:03:05,520 --> 01:03:08,723
+back, using the neck muscles, to tear it off.
+
+740
+01:03:13,750 --> 01:03:16,626
+The big back teeth did the heavy work.
+
+741
+01:03:16,676 --> 01:03:22,386
+They could crush a rib, or break a limb bone, to get to the marrow inside.
+
+742
+01:03:22,436 --> 01:03:25,833
+In this way, a Tyrannosaurus could eat a carcass much more
+
+743
+01:03:25,883 --> 01:03:29,994
+completely than other predators, which tend to leave the bones behind.
+
+744
+01:04:03,000 --> 01:04:06,091
+Not everything about the mouth is settled.
+
+745
+01:04:06,141 --> 01:04:11,523
+For years, artists drew Tyrannosaurus with its teeth bare, like a crocodile.
+
+746
+01:04:11,573 --> 01:04:17,103
+In 2023, a team led by Thomas Cullen argued that this was wrong.
+
+747
+01:04:22,125 --> 01:04:25,972
+They compared the teeth of large theropods with those of living reptiles.
+
+748
+01:04:26,022 --> 01:04:29,007
+They found that the teeth of big theropods are not
+
+749
+01:04:29,057 --> 01:04:32,467
+worn in the way that the exposed teeth of crocodiles are.
+
+750
+01:04:32,517 --> 01:04:34,813
+Their conclusion was that the teeth were
+
+751
+01:04:34,863 --> 01:04:37,981
+covered by scaly lips, like those of a monitor lizard.
+
+752
+01:04:43,000 --> 01:04:47,299
+The idea is persuasive, and it is now widely used in reconstructions.
+
+753
+01:04:47,349 --> 01:04:50,466
+But other scientists, who had studied the same bones,
+
+754
+01:04:50,516 --> 01:04:53,992
+still argue that the evidence does not settle the question.
+
+755
+01:04:54,042 --> 01:04:56,872
+It is a good reminder of how new data can
+
+756
+01:04:56,922 --> 01:05:00,315
+change even the face of the most famous dinosaur.
+
+757
+01:05:05,333 --> 01:05:08,547
+Teeth break, and Tyrannosaurus teeth did break.
+
+758
+01:05:08,597 --> 01:05:11,236
+Fossil teeth show chips and wear.
+
+759
+01:05:11,286 --> 01:05:17,369
+Because they were replaced every year or two, a broken tooth was never a disaster.
+
+760
+01:05:22,375 --> 01:05:25,257
+Remember that Edmontosaurus tail, with a tooth
+
+761
+01:05:25,307 --> 01:05:28,125
+tip still stuck in the bone, and healed over.
+
+762
+01:05:28,175 --> 01:05:34,048
+That tells us that the tooth broke off in a living animal, and the animal got away.
+
+763
+01:05:39,042 --> 01:05:41,668
+So a rex was not a perfect killer.
+
+764
+01:05:41,718 --> 01:05:46,374
+It missed, it bit down wrong, and it paid for mistakes with its teeth.
+
+765
+01:05:46,424 --> 01:05:51,474
+Like every predator, it lived in a world where food was not always easy to get.
+
+766
+01:05:56,500 --> 01:05:59,966
+A skull that can do all this needs a lot of support.
+
+767
+01:06:00,016 --> 01:06:04,940
+That is why the head is so deep and so heavily braced, and the neck so thick.
+
+768
+01:06:04,990 --> 01:06:09,237
+The bite also needed a very strong anchor for the muscles that closed the jaw.
+
+769
+01:06:14,250 --> 01:06:16,072
+The cost was weight.
+
+770
+01:06:16,122 --> 01:06:19,306
+A Tyrannosaurus head could weigh several hundred kilograms.
+
+771
+01:06:19,356 --> 01:06:22,591
+Carrying it, balancing it, and swinging it,
+
+772
+01:06:22,641 --> 01:06:25,876
+was a huge part of the animal's daily work.
+
+773
+01:06:30,875 --> 01:06:32,557
+But the payoff was real.
+
+774
+01:06:32,607 --> 01:06:35,621
+It could do something that almost no other animal could.
+
+775
+01:06:35,671 --> 01:06:39,112
+It could eat the whole of its prey, bones and all.
+
+776
+01:06:44,083 --> 01:06:49,860
+Because the strongest bite is no use to a hunter that cannot find anything to bite.
+
+777
+01:06:49,910 --> 01:06:53,022
+So how did a Tyrannosaurus find its prey?
+
+778
+01:07:06,000 --> 01:07:09,035
+A predator is only as good as its senses.
+
+779
+01:07:09,085 --> 01:07:12,259
+It has to know where the prey is, where it is
+
+780
+01:07:12,309 --> 01:07:15,411
+going, and whether it is injured or healthy.
+
+781
+01:07:15,461 --> 01:07:20,318
+It has to do this in forest, or in fog, or in the dark.
+
+782
+01:07:20,368 --> 01:07:23,580
+So what could a Tyrannosaurus see, smell and hear?
+
+783
+01:07:51,417 --> 01:07:53,759
+The answer is hidden inside the skull.
+
+784
+01:07:53,809 --> 01:07:58,009
+A living brain does not fossilise, but the space that held it does.
+
+785
+01:07:58,059 --> 01:08:01,275
+If you fill that space with a model, you get an
+
+786
+01:08:01,325 --> 01:08:04,680
+endocast, a rough copy of the shape of the brain.
+
+787
+01:08:09,542 --> 01:08:13,870
+In the 2000s, Lawrence Witmer and Ryan Ridgely scanned the skull of a
+
+788
+01:08:13,920 --> 01:08:18,947
+Tyrannosaurus with a medical CT scanner, and mapped the inside of the braincase.
+
+789
+01:08:18,997 --> 01:08:22,678
+They could trace the shape of the brain, the nerves,
+
+790
+01:08:22,728 --> 01:08:26,623
+the blood vessels, and the structures of the inner ear.
+
+791
+01:08:26,673 --> 01:08:29,221
+It gave a far more detailed look inside a
+
+792
+01:08:29,271 --> 01:08:32,389
+Tyrannosaurus head than anyone had managed before.
+
+793
+01:08:37,250 --> 01:08:40,335
+The first surprise was the front of the brain.
+
+794
+01:08:40,385 --> 01:08:44,725
+The two olfactory bulbs, the parts that process smells, were very large.
+
+795
+01:08:44,775 --> 01:08:50,129
+In proportion to the rest of the brain, they were among the biggest of any dinosaur.
+
+796
+01:08:54,958 --> 01:08:57,456
+Another team, led by Darla Zelenitsky,
+
+797
+01:08:57,506 --> 01:09:00,742
+compared the bulbs of many meat-eating dinosaurs.
+
+798
+01:09:00,792 --> 01:09:05,272
+They found that tyrannosaurs had unusually large ones, similar to
+
+799
+01:09:05,322 --> 01:09:10,291
+those of animals that rely heavily on smell, such as the turkey vulture.
+
+800
+01:09:10,341 --> 01:09:13,872
+The nasal passages of Tyrannosaurus were also large and
+
+801
+01:09:13,922 --> 01:09:17,387
+complex, with plenty of room for smell-sensing tissue.
+
+802
+01:09:22,208 --> 01:09:26,388
+It suggests that a rex could pick up scents from a long way off.
+
+803
+01:09:26,438 --> 01:09:28,798
+That is useful for finding a carcass, and
+
+804
+01:09:28,848 --> 01:09:31,326
+also for tracking living prey by its trail.
+
+805
+01:09:31,376 --> 01:09:33,776
+It does not tell us how well it could do
+
+806
+01:09:33,826 --> 01:09:37,084
+either, but the evidence points in the same direction.
+
+807
+01:09:41,917 --> 01:09:43,408
+Now the eyes.
+
+808
+01:09:43,458 --> 01:09:47,364
+In 2006, Kent Stevens built a computer model of the skull
+
+809
+01:09:47,414 --> 01:09:51,529
+of Tyrannosaurus, and studied what its eyes would have seen.
+
+810
+01:09:51,579 --> 01:09:55,126
+The key was where the eye sockets were placed.
+
+811
+01:09:59,958 --> 01:10:03,425
+In many predatory dinosaurs, the eyes look sideways.
+
+812
+01:10:03,475 --> 01:10:07,202
+In Tyrannosaurus, the snout was narrow and the back
+
+813
+01:10:07,252 --> 01:10:10,979
+of the skull was wide, so the eyes pointed forward.
+
+814
+01:10:11,029 --> 01:10:16,932
+The fields of view of the two eyes overlapped in front, by around fifty degrees.
+
+815
+01:10:21,792 --> 01:10:25,220
+That overlap is what gives an animal depth perception.
+
+816
+01:10:25,270 --> 01:10:30,023
+It is the same trick that hawks and cats use to judge distance.
+
+817
+01:10:30,073 --> 01:10:32,675
+Stevens found that the binocular overlap of
+
+818
+01:10:32,725 --> 01:10:35,820
+Tyrannosaurus was wider than that of a modern hawk.
+
+819
+01:10:40,667 --> 01:10:44,686
+He also estimated how sharp its vision was, from the size of the
+
+820
+01:10:44,736 --> 01:10:49,073
+eyeballs, and the number of nerve cells that could fit in the retina.
+
+821
+01:10:49,123 --> 01:10:51,767
+His model suggested that the eyesight was better
+
+822
+01:10:51,817 --> 01:10:54,406
+than ours, in some estimates many times better.
+
+823
+01:10:54,456 --> 01:10:59,326
+That last number is a model result, though, and it cannot be checked directly.
+
+824
+01:11:04,167 --> 01:11:06,095
+We know less about colour.
+
+825
+01:11:06,145 --> 01:11:09,400
+Many dinosaurs probably saw colour, as birds do, and their
+
+826
+01:11:09,450 --> 01:11:12,762
+living relatives, the crocodilians, have colour vision too.
+
+827
+01:11:12,812 --> 01:11:16,627
+But there is no way to tell what the retina of a rex
+
+828
+01:11:16,677 --> 01:11:21,012
+contained, and so no way to know what colours it could see.
+
+829
+01:11:25,833 --> 01:11:30,471
+It helps to see how large the nose of a Tyrannosaurus really was.
+
+830
+01:11:30,521 --> 01:11:33,351
+The nasal passage ran along the snout, and
+
+831
+01:11:33,401 --> 01:11:36,711
+into the skull, through a wide, branching cavity.
+
+832
+01:11:36,761 --> 01:11:40,522
+That cavity was lined with tissue that detects smells, and its
+
+833
+01:11:40,572 --> 01:11:44,826
+surface was much larger than the opening of the nostril would suggest.
+
+834
+01:11:49,667 --> 01:11:53,472
+Animals with a good sense of smell, like vultures and
+
+835
+01:11:53,522 --> 01:11:57,838
+bears, have large nasal cavities, and large olfactory bulbs.
+
+836
+01:11:57,888 --> 01:11:59,496
+Tyrannosaurus had both.
+
+837
+01:11:59,546 --> 01:12:02,535
+It could probably follow a scent trail, and
+
+838
+01:12:02,585 --> 01:12:07,128
+distinguish the smell of different animals, even from a distance.
+
+839
+01:12:11,958 --> 01:12:16,291
+That ability would also help it to find a mate, or a rival.
+
+840
+01:12:16,341 --> 01:12:19,513
+In many animals, smell is the language of territory.
+
+841
+01:12:19,563 --> 01:12:24,185
+We cannot know whether a rex marked its range, but the equipment was there.
+
+842
+01:12:29,042 --> 01:12:31,025
+The first detailed look inside a
+
+843
+01:12:31,075 --> 01:12:34,648
+Tyrannosaurus skull came with the arrival of CT scanning.
+
+844
+01:12:34,698 --> 01:12:38,023
+In the late 1990s, Christopher Brochu scanned the
+
+845
+01:12:38,073 --> 01:12:42,430
+braincase of Sue, and built a digital model of the space inside.
+
+846
+01:12:42,480 --> 01:12:47,058
+It was one of the earliest such studies of a large dinosaur.
+
+847
+01:12:51,917 --> 01:12:56,728
+The model showed a brain that was long and narrow, with its parts arranged in
+
+848
+01:12:56,778 --> 01:13:01,652
+a line, as in reptiles and birds, rather than being stacked up, as in mammals.
+
+849
+01:13:01,702 --> 01:13:06,299
+It also showed the pathways of the nerves, and the passages for blood vessels.
+
+850
+01:13:11,125 --> 01:13:13,715
+Since then, scans of other skulls, and of other
+
+851
+01:13:13,765 --> 01:13:16,748
+tyrannosaurs, have confirmed and extended the picture.
+
+852
+01:13:16,798 --> 01:13:21,514
+Each one is a new view of a mind that last worked sixty-six million years
+
+853
+01:13:21,564 --> 01:13:26,477
+ago, and it is hard to think of a more remarkable use for a medical scanner.
+
+854
+01:13:31,333 --> 01:13:35,368
+The inner ear is a coiled structure called the cochlea.
+
+855
+01:13:35,418 --> 01:13:39,879
+In Tyrannosaurus, it was long, longer than in most reptiles.
+
+856
+01:13:39,929 --> 01:13:45,030
+Studies of its length suggest that the animal was tuned to low-frequency sounds.
+
+857
+01:13:49,875 --> 01:13:53,988
+That kind of hearing is best for deep rumbles, and for the sounds of
+
+858
+01:13:54,038 --> 01:13:58,213
+large animals moving, and also for communication over long distances.
+
+859
+01:13:58,263 --> 01:14:01,198
+Its relatives may have had a similar range.
+
+860
+01:14:01,248 --> 01:14:05,727
+The earlier tyrannosaur Timurlengia, which we met in chapter two, had
+
+861
+01:14:05,777 --> 01:14:10,716
+this kind of inner ear while still small, so the trait is old in the family.
+
+862
+01:14:15,542 --> 01:14:18,189
+The balance organs tell a similar story.
+
+863
+01:14:18,239 --> 01:14:21,617
+The semicircular canals of Tyrannosaurus were large, as in
+
+864
+01:14:21,667 --> 01:14:25,518
+animals that need to keep their heads steady while the body moves.
+
+865
+01:14:25,568 --> 01:14:28,603
+For an animal with a head of several hundred
+
+866
+01:14:28,653 --> 01:14:32,530
+kilograms on a short neck, that was a very useful skill.
+
+867
+01:14:37,375 --> 01:14:38,684
+And touch.
+
+868
+01:14:38,734 --> 01:14:43,495
+The bones of the snout and jaw in tyrannosaurs are covered with tiny
+
+869
+01:14:43,545 --> 01:14:48,661
+openings, called foramina, where nerves and blood vessels passed through.
+
+870
+01:14:48,711 --> 01:14:52,876
+In 2017, Thomas Carr and colleagues, studying a relative called
+
+871
+01:14:52,926 --> 01:14:58,095
+Daspletosaurus, argued that this pattern looks like that of modern crocodiles.
+
+872
+01:15:02,917 --> 01:15:05,642
+A crocodile's face is packed with pressure sensors.
+
+873
+01:15:05,692 --> 01:15:09,468
+They detect tiny ripples in the water, and the slightest touch.
+
+874
+01:15:09,518 --> 01:15:13,677
+If tyrannosaurs had faces like that, they may have been very
+
+875
+01:15:13,727 --> 01:15:19,078
+sensitive to the feel of prey, and to the feel of a mate, a rival, or a nest.
+
+876
+01:15:23,917 --> 01:15:25,752
+How smart was it?
+
+877
+01:15:25,802 --> 01:15:31,270
+That is a harder question, because brain size does not map neatly onto intelligence.
+
+878
+01:15:31,320 --> 01:15:34,544
+The braincase of a big Tyrannosaurus held a brain
+
+879
+01:15:34,594 --> 01:15:37,953
+that was a few hundred cubic centimetres in volume.
+
+880
+01:15:42,750 --> 01:15:46,407
+In proportion to its body, it was bigger than that
+
+881
+01:15:46,457 --> 01:15:50,411
+of most reptiles, and smaller than that of most birds.
+
+882
+01:15:50,461 --> 01:15:54,317
+Researchers compare brains using a measure called the encephalisation quotient.
+
+883
+01:15:54,367 --> 01:15:58,070
+Estimates for Tyrannosaurus put it somewhere between the
+
+884
+01:15:58,120 --> 01:16:01,824
+two groups, in the range of a crocodile to a large bird.
+
+885
+01:16:06,625 --> 01:16:10,053
+In 2023, a study by Suzana Herculano-Houzel suggested that
+
+886
+01:16:10,103 --> 01:16:13,472
+large dinosaurs might have had many more brain cells than
+
+887
+01:16:13,522 --> 01:16:17,190
+that, perhaps more than three billion, comparable to a baboon.
+
+888
+01:16:17,240 --> 01:16:21,824
+It was a bold claim, and it got a lot of attention.
+
+889
+01:16:26,625 --> 01:16:30,894
+In 2024, a team led by Kai Caspar argued the opposite.
+
+890
+01:16:30,944 --> 01:16:35,855
+They pointed out that in many living reptiles, the brain fills only part of
+
+891
+01:16:35,905 --> 01:16:40,883
+the braincase, with the rest taken up by fluid, membranes and blood vessels.
+
+892
+01:16:40,933 --> 01:16:45,380
+If that was true of dinosaurs too, then the endocasts overestimate
+
+893
+01:16:45,430 --> 01:16:50,014
+the real size of the brain, and the neuron counts would be too high.
+
+894
+01:16:54,833 --> 01:16:56,634
+The question is open.
+
+895
+01:16:56,684 --> 01:17:00,906
+The truth, as usual, is probably somewhere in the middle.
+
+896
+01:17:00,956 --> 01:17:05,313
+Tyrannosaurus was clearly not stupid, and its senses were well developed.
+
+897
+01:17:05,363 --> 01:17:11,604
+But whether it was clever like a crow, or like a crocodile, is not yet settled.
+
+898
+01:17:16,417 --> 01:17:19,257
+So the picture is of a predator with a powerful
+
+899
+01:17:19,307 --> 01:17:22,700
+nose, forward-facing eyes, and ears tuned to low sounds.
+
+900
+01:17:22,750 --> 01:17:26,338
+It could smell a carcass from far away, track a moving
+
+901
+01:17:26,388 --> 01:17:29,908
+animal in the dusk, and judge the distance of a leap.
+
+902
+01:17:29,958 --> 01:17:34,315
+It had a face sensitive to touch, and a body with excellent balance.
+
+903
+01:17:39,125 --> 01:17:41,277
+These are the tools of a hunter.
+
+904
+01:17:41,327 --> 01:17:43,739
+But did it actually use them to hunt?
+
+905
+01:17:43,789 --> 01:17:46,615
+For that, we need to know how it moved.
+
+906
+01:17:51,417 --> 01:17:53,187
+Could it run?
+
+907
+01:18:06,000 --> 01:18:09,472
+In the film that made Tyrannosaurus a household name,
+
+908
+01:18:09,522 --> 01:18:12,927
+it chased a jeep across a paddock, at highway speed.
+
+909
+01:18:12,977 --> 01:18:15,017
+It was a wonderful scene.
+
+910
+01:18:15,067 --> 01:18:16,785
+But was it real?
+
+911
+01:18:16,835 --> 01:18:20,804
+Could a nine-tonne animal on two legs have run that fast?
+
+912
+01:18:57,167 --> 01:19:00,286
+Scientists have been trying to answer it for more than
+
+913
+01:19:00,336 --> 01:19:03,749
+twenty years, and they have used some very different tools.
+
+914
+01:19:03,799 --> 01:19:06,300
+The basic problem is easy to state.
+
+915
+01:19:06,350 --> 01:19:09,166
+A big animal has heavy legs, and legs need
+
+916
+01:19:09,216 --> 01:19:12,032
+strong bones and big muscles to move fast.
+
+917
+01:19:17,375 --> 01:19:21,743
+The more an animal weighs, the harder it is to speed up.
+
+918
+01:19:21,793 --> 01:19:25,367
+Modern elephants can move at about twenty-five kilometres an
+
+919
+01:19:25,417 --> 01:19:29,293
+hour, but they never leave the ground with all four feet at once.
+
+920
+01:19:29,343 --> 01:19:32,896
+The question is whether a Tyrannosaurus could do any better.
+
+921
+01:19:38,250 --> 01:19:43,319
+In 2002, John Hutchinson and Mariano Garcia published a study in Nature.
+
+922
+01:19:43,369 --> 01:19:47,725
+They built a mathematical model of Tyrannosaurus, and asked
+
+923
+01:19:47,775 --> 01:19:52,431
+how much muscle it would need in its legs to run at high speed.
+
+924
+01:19:57,792 --> 01:20:00,656
+Their answer was that it would need a lot.
+
+925
+01:20:00,706 --> 01:20:03,473
+To run fast, a big rex would need leg muscles
+
+926
+01:20:03,523 --> 01:20:06,791
+making up an impossibly large share of its body mass.
+
+927
+01:20:06,841 --> 01:20:10,816
+They concluded that an animal that size would struggle to run at all.
+
+928
+01:20:16,167 --> 01:20:18,310
+Later studies supported the idea.
+
+929
+01:20:18,360 --> 01:20:22,476
+In 2017, William Sellers and colleagues built a full computer
+
+930
+01:20:22,526 --> 01:20:26,983
+model of the rex's skeleton and muscles, and tried to make it run.
+
+931
+01:20:27,033 --> 01:20:29,708
+They found that, at running speed, the
+
+932
+01:20:29,758 --> 01:20:33,293
+forces on its leg bones would be dangerously high.
+
+933
+01:20:38,625 --> 01:20:40,552
+That is the key point.
+
+934
+01:20:40,602 --> 01:20:42,529
+Legs are not infinitely strong.
+
+935
+01:20:42,579 --> 01:20:45,637
+If the load on a bone, on each step, exceeds
+
+936
+01:20:45,687 --> 01:20:49,310
+what the bone can take, the animal breaks something.
+
+937
+01:20:49,360 --> 01:20:53,599
+And for a rex, a broken leg was probably a death sentence.
+
+938
+01:20:58,958 --> 01:21:01,255
+So how fast could it go?
+
+939
+01:21:01,305 --> 01:21:05,355
+There is no simple answer, and the studies do not agree.
+
+940
+01:21:05,405 --> 01:21:09,892
+Different methods give top speeds between about ten and thirty kilometres an hour.
+
+941
+01:21:15,250 --> 01:21:18,137
+The more conservative estimates describe a very
+
+942
+01:21:18,187 --> 01:21:21,012
+fast walk, with one foot always on the ground.
+
+943
+01:21:21,062 --> 01:21:24,685
+The more generous ones suggest a slow, heavy-footed run,
+
+944
+01:21:24,735 --> 01:21:28,621
+in which the animal might briefly have both feet in the air.
+
+945
+01:21:28,671 --> 01:21:32,314
+Most of the recent evidence leans towards the conservative end.
+
+946
+01:21:37,667 --> 01:21:40,660
+And how fast did it walk, day to day?
+
+947
+01:21:40,710 --> 01:21:44,142
+Studies of its leg length, and of the way big animals move,
+
+948
+01:21:44,192 --> 01:21:47,979
+suggest a walking speed of about four to five kilometres an hour.
+
+949
+01:21:48,029 --> 01:21:51,737
+That is like a brisk human walk, and it would have taken the
+
+950
+01:21:51,787 --> 01:21:55,682
+animal a long way across a plain without using a lot of energy.
+
+951
+01:22:32,042 --> 01:22:34,890
+There is a well-established rule in biomechanics.
+
+952
+01:22:34,940 --> 01:22:38,455
+An animal with longer legs takes fewer steps to cover
+
+953
+01:22:38,505 --> 01:22:42,425
+the same ground, and spends less energy for each kilometre.
+
+954
+01:22:42,475 --> 01:22:45,845
+Tyrannosaurus had very long legs for its size, so
+
+955
+01:22:45,895 --> 01:22:49,823
+walking was probably cheap, for an animal of that weight.
+
+956
+01:22:55,167 --> 01:22:58,407
+It tells us something important about how it lived.
+
+957
+01:22:58,457 --> 01:23:01,432
+A big predator that cannot sprint, but can travel
+
+958
+01:23:01,482 --> 01:23:04,581
+cheaply, is well suited to cover large territories.
+
+959
+01:23:04,631 --> 01:23:10,316
+It could search for a carcass, follow a herd, and wait, without wasting its energy.
+
+960
+01:23:15,667 --> 01:23:19,464
+It helps to compare the numbers with animals that we know.
+
+961
+01:23:19,514 --> 01:23:22,150
+A fast human sprinter can reach more than
+
+962
+01:23:22,200 --> 01:23:25,034
+forty kilometres an hour, for a few seconds.
+
+963
+01:23:25,084 --> 01:23:27,342
+A racehorse can reach about seventy.
+
+964
+01:23:32,667 --> 01:23:37,562
+An ostrich, which is a two-legged, bird-like runner that weighs about a hundred and
+
+965
+01:23:37,612 --> 01:23:42,567
+thirty kilograms, can sustain fifty or sixty kilometres an hour for several minutes.
+
+966
+01:23:42,617 --> 01:23:46,026
+It is the best living example of a big, two-legged
+
+967
+01:23:46,076 --> 01:23:49,693
+runner, and it is tiny compared with a Tyrannosaurus.
+
+968
+01:23:49,743 --> 01:23:52,690
+The difference in weight, about sixty times,
+
+969
+01:23:52,740 --> 01:23:56,163
+makes all the difference in what the legs can bear.
+
+970
+01:24:01,500 --> 01:24:04,151
+So the more cautious estimates for Tyrannosaurus
+
+971
+01:24:04,201 --> 01:24:07,190
+put its top speed below that of a good human sprinter.
+
+972
+01:24:07,240 --> 01:24:11,340
+That would make a rex surprisingly slow, for such a fearsome animal.
+
+973
+01:24:11,390 --> 01:24:15,477
+But it was not meant to be a sprinter, it was meant to be a
+
+974
+01:24:15,527 --> 01:24:19,964
+heavy, powerful ambusher, that could keep going for a long time.
+
+975
+01:24:25,292 --> 01:24:27,713
+There is another side to this.
+
+976
+01:24:27,763 --> 01:24:30,754
+A tyrannosaur might not have been fast in a
+
+977
+01:24:30,804 --> 01:24:34,007
+straight line, and still have been very agile.
+
+978
+01:24:34,057 --> 01:24:38,982
+In 2019, Eric Snively and colleagues studied how quickly big theropods could turn.
+
+979
+01:24:44,333 --> 01:24:47,101
+They looked at the weight distribution of
+
+980
+01:24:47,151 --> 01:24:50,193
+the body, and at the size of the leg muscles.
+
+981
+01:24:50,243 --> 01:24:54,432
+In tyrannosaurs, the body was compact, and the legs were strong.
+
+982
+01:24:54,482 --> 01:24:57,891
+Compared with other big meat-eaters, whose bodies were longer and
+
+983
+01:24:57,941 --> 01:25:01,456
+heavier at the ends, tyrannosaurs could probably turn more quickly.
+
+984
+01:25:06,792 --> 01:25:09,735
+That is a useful skill for an ambush predator.
+
+985
+01:25:09,785 --> 01:25:12,918
+If you cannot out-run your prey, you can wait,
+
+986
+01:25:12,968 --> 01:25:16,378
+get close, and then pivot to meet it as it dodges.
+
+987
+01:25:16,428 --> 01:25:20,512
+Speed in a straight line is only one piece of a predator's toolkit.
+
+988
+01:25:56,833 --> 01:25:58,657
+There is a twist.
+
+989
+01:25:58,707 --> 01:26:03,256
+Younger tyrannosaurs had longer legs in proportion to their bodies than adults.
+
+990
+01:26:03,306 --> 01:26:07,361
+A study led by Scott Persons and Philip Currie found that teenagers
+
+991
+01:26:07,411 --> 01:26:11,466
+and young adults probably moved faster than older, heavier animals.
+
+992
+01:26:16,792 --> 01:26:19,643
+That matters for how we imagine the ecosystem.
+
+993
+01:26:19,693 --> 01:26:23,538
+If young rexes were quick, and adults slow but huge, then they
+
+994
+01:26:23,588 --> 01:26:27,370
+may have hunted in different ways, and chased different prey.
+
+995
+01:26:27,420 --> 01:26:30,577
+We will return to that when we discuss growth.
+
+996
+01:26:35,917 --> 01:26:38,519
+There is also direct evidence of movement.
+
+997
+01:26:38,569 --> 01:26:41,934
+In the Raton Basin of New Mexico, a huge three-toed
+
+998
+01:26:41,984 --> 01:26:45,415
+footprint was found in rocks of about the right age.
+
+999
+01:26:45,465 --> 01:26:48,602
+It is about eighty centimetres long, and it was named
+
+1000
+01:26:48,652 --> 01:26:52,811
+Tyrannosauripus, because it is thought to belong to a big tyrannosaur.
+
+1001
+01:26:58,167 --> 01:27:02,056
+A single footprint cannot tell you how fast an animal moved.
+
+1002
+01:27:02,106 --> 01:27:05,744
+But a trackway, a whole line of steps, can.
+
+1003
+01:27:05,794 --> 01:27:10,692
+The spacing between the prints, together with the leg length, gives the speed.
+
+1004
+01:27:16,000 --> 01:27:19,312
+So far, trackways of large tyrannosaurs are very rare.
+
+1005
+01:27:19,362 --> 01:27:23,810
+A few have been reported from North America and from Asia, and they
+
+1006
+01:27:23,860 --> 01:27:28,308
+show a slow walking pace, in the range of a few kilometres an hour.
+
+1007
+01:27:28,358 --> 01:27:32,882
+They fit the idea that these animals mostly walked, and did not run.
+
+1008
+01:27:38,167 --> 01:27:40,338
+One last question, the posture.
+
+1009
+01:27:40,388 --> 01:27:44,438
+Early reconstructions showed it upright, with its tail on the ground.
+
+1010
+01:27:44,488 --> 01:27:47,258
+We now know that the body was held more or
+
+1011
+01:27:47,308 --> 01:27:50,414
+less horizontally, with the legs underneath it.
+
+1012
+01:27:55,708 --> 01:28:00,261
+The big thigh muscles pulled the leg back with each step, through the tail's muscle.
+
+1013
+01:28:00,311 --> 01:28:03,619
+The foot landed under the body, and the weight was carried
+
+1014
+01:28:03,669 --> 01:28:07,555
+through the long bones of the leg and the pinched bones of the foot.
+
+1015
+01:28:07,605 --> 01:28:11,351
+It was a walking machine, built for long days and long distances.
+
+1016
+01:28:16,667 --> 01:28:19,403
+So the real animal was not a sprinter.
+
+1017
+01:28:19,453 --> 01:28:22,820
+It was a powerful, heavy walker, with the ability to
+
+1018
+01:28:22,870 --> 01:28:26,237
+turn quickly, and the stamina to cover a large area.
+
+1019
+01:28:31,542 --> 01:28:34,888
+Which brings us back to the paddock, and the jeep.
+
+1020
+01:28:34,938 --> 01:28:38,284
+At best, a rex would have struggled to catch it.
+
+1021
+01:28:38,334 --> 01:28:41,680
+Cinema was kind, but science is kinder to the jeep.
+
+1022
+01:28:47,000 --> 01:28:48,942
+Because that is the real question.
+
+1023
+01:28:48,992 --> 01:28:52,688
+If it could not run down its prey, how did it feed?
+
+1024
+01:29:06,000 --> 01:29:09,736
+Here is one of the longest-running arguments in paleontology.
+
+1025
+01:29:09,786 --> 01:29:13,737
+Was Tyrannosaurus a hunter, killing live animals for food?
+
+1026
+01:29:13,787 --> 01:29:18,821
+Or was it a scavenger, feeding on animals that were already dead?
+
+1027
+01:29:22,833 --> 01:29:25,375
+It sounds like a simple question.
+
+1028
+01:29:25,425 --> 01:29:29,901
+In a way, it is a question about an entire personality.
+
+1029
+01:29:29,951 --> 01:29:33,045
+A hunter is bold, dangerous and active.
+
+1030
+01:29:33,095 --> 01:29:35,636
+A scavenger is cautious and opportunistic.
+
+1031
+01:29:35,686 --> 01:29:38,918
+The two images could hardly be more different.
+
+1032
+01:30:09,917 --> 01:30:12,463
+The idea that big meat-eating dinosaurs
+
+1033
+01:30:12,513 --> 01:30:15,593
+might have been scavengers is surprisingly old.
+
+1034
+01:30:15,643 --> 01:30:19,749
+In 1917, the Canadian paleontologist Lawrence Lambe described the
+
+1035
+01:30:19,799 --> 01:30:24,162
+tyrannosaur Gorgosaurus, and noted that its teeth showed little wear.
+
+1036
+01:30:24,212 --> 01:30:30,914
+He suggested that it might have fed mainly on carcasses, and not on struggling prey.
+
+1037
+01:30:34,917 --> 01:30:38,672
+For decades, few people took the idea seriously.
+
+1038
+01:30:38,722 --> 01:30:42,101
+Tyrannosaurus was the king, and kings hunt.
+
+1039
+01:30:42,151 --> 01:30:45,542
+Then, in the 1990s, one of the most famous
+
+1040
+01:30:45,592 --> 01:30:49,147
+dinosaur scientists in the world revived it.
+
+1041
+01:30:53,167 --> 01:30:56,077
+Jack Horner, of the Museum of the Rockies in
+
+1042
+01:30:56,127 --> 01:30:58,969
+Montana, wrote a provocative paper in 1994.
+
+1043
+01:30:59,019 --> 01:31:02,569
+He and others pointed to several features of the animal.
+
+1044
+01:31:02,619 --> 01:31:08,609
+The arms were small, which, he said, would be of little use in grappling with prey.
+
+1045
+01:31:12,625 --> 01:31:18,143
+The sense of smell was very strong, as we have seen, and that fitted a scavenger.
+
+1046
+01:31:18,193 --> 01:31:21,168
+The teeth were thick and bone-crushing, which suited
+
+1047
+01:31:21,218 --> 01:31:24,425
+an animal that wanted to eat the leftovers of a carcass.
+
+1048
+01:31:24,475 --> 01:31:29,695
+And the animal was, he argued, too slow and heavy to run down anything fast.
+
+1049
+01:31:33,708 --> 01:31:37,819
+He went further, and suggested that Tyrannosaurus may have
+
+1050
+01:31:37,869 --> 01:31:42,553
+been an obligate scavenger, one that relied entirely on dead meat.
+
+1051
+01:31:42,603 --> 01:31:48,078
+It was an extreme position, and it was controversial from the start.
+
+1052
+01:31:48,128 --> 01:31:51,483
+Other paleontologists, notably Gregory Paul and Robert
+
+1053
+01:31:51,533 --> 01:31:55,014
+Bakker, argued firmly that Tyrannosaurus was a predator.
+
+1054
+01:31:59,042 --> 01:32:01,949
+It helps to look at living animals.
+
+1055
+01:32:01,999 --> 01:32:04,957
+Lions, hyenas, wolves and wild dogs are all
+
+1056
+01:32:05,007 --> 01:32:09,013
+considered predators, and all will scavenge when they can.
+
+1057
+01:32:09,063 --> 01:32:14,128
+Hyenas, often described as scavengers, actually kill most of what they eat.
+
+1058
+01:32:18,125 --> 01:32:21,768
+Truly obligate scavengers are very rare among land animals.
+
+1059
+01:32:21,818 --> 01:32:25,509
+The only ones are vultures, which can soar for hours
+
+1060
+01:32:25,559 --> 01:32:29,753
+using almost no energy, and find carcasses over huge areas.
+
+1061
+01:32:29,803 --> 01:32:33,869
+A big, heavy, ground-bound animal could not do that.
+
+1062
+01:32:37,875 --> 01:32:42,329
+In 2011, Chris Carbone and colleagues studied this using energy budgets.
+
+1063
+01:32:42,379 --> 01:32:46,990
+They looked at the African savannah, and worked out how many carcasses
+
+1064
+01:32:47,040 --> 01:32:51,716
+there were, how often, and how many other scavengers competed for them.
+
+1065
+01:32:51,766 --> 01:32:55,933
+They concluded that a large, non-flying carnivore could not survive on
+
+1066
+01:32:55,983 --> 01:33:00,209
+scavenging alone, because there is simply not enough food lying around.
+
+1067
+01:33:04,208 --> 01:33:07,499
+That does not prove the case, but it weakens it.
+
+1068
+01:33:07,549 --> 01:33:10,453
+A big animal needs a lot of food, and the only
+
+1069
+01:33:10,503 --> 01:33:13,600
+reliable source of that food is the living herds.
+
+1070
+01:33:17,625 --> 01:33:20,589
+The strongest evidence comes from the fossils themselves.
+
+1071
+01:33:20,639 --> 01:33:24,428
+If an animal survives an attack, its bones can heal.
+
+1072
+01:33:24,478 --> 01:33:29,219
+Healed bone is proof that the animal was alive, when the bite happened.
+
+1073
+01:33:33,208 --> 01:33:36,299
+We have already met two examples.
+
+1074
+01:33:36,349 --> 01:33:40,528
+One was a Triceratops horn, bitten and healed.
+
+1075
+01:33:40,578 --> 01:33:43,669
+The other was an Edmontosaurus tail.
+
+1076
+01:33:47,667 --> 01:33:50,265
+The Edmontosaurus is the better case.
+
+1077
+01:33:50,315 --> 01:33:54,134
+In 2013, a team led by Robert DePalma reported it, in
+
+1078
+01:33:54,184 --> 01:33:57,929
+the Proceedings of the National Academy of Sciences.
+
+1079
+01:33:57,979 --> 01:34:01,087
+Two of its tail vertebrae had been bitten,
+
+1080
+01:34:01,137 --> 01:34:04,321
+and the bone had regrown around the wounds.
+
+1081
+01:34:08,333 --> 01:34:12,981
+In the damaged bone, there was still a broken-off tooth tip.
+
+1082
+01:34:13,031 --> 01:34:15,671
+Its shape and size matched Tyrannosaurus.
+
+1083
+01:34:15,721 --> 01:34:19,837
+The best interpretation is that a rex attacked a living
+
+1084
+01:34:19,887 --> 01:34:25,820
+Edmontosaurus, bit its tail, lost part of a tooth, and failed to bring it down.
+
+1085
+01:34:29,833 --> 01:34:32,714
+That is a direct record of a rex hunting.
+
+1086
+01:34:32,764 --> 01:34:35,644
+The prey did not stay alive for long afterwards.
+
+1087
+01:34:35,694 --> 01:34:39,133
+But it survived long enough for the bone to knit together.
+
+1088
+01:34:43,125 --> 01:34:46,482
+Many other fossils show bites with no healing at all.
+
+1089
+01:34:46,532 --> 01:34:50,658
+These could be from a kill, or from feeding on a carcass.
+
+1090
+01:34:50,708 --> 01:34:53,176
+The bones alone cannot tell the difference.
+
+1091
+01:34:57,167 --> 01:35:00,252
+Triceratops pelvises show deep gouges and punctures.
+
+1092
+01:35:00,302 --> 01:35:04,715
+Duck-billed dinosaur bones show tooth marks, and some are crushed.
+
+1093
+01:35:04,765 --> 01:35:07,757
+Whether the animal was alive or dead when
+
+1094
+01:35:07,807 --> 01:35:11,170
+each bite occurred is often impossible to say.
+
+1095
+01:35:15,167 --> 01:35:19,442
+So the evidence supports the idea that tyrannosaurs fed on both.
+
+1096
+01:35:19,492 --> 01:35:23,283
+They attacked living prey, and they also ate carcasses.
+
+1097
+01:35:23,333 --> 01:35:25,186
+That is hardly surprising.
+
+1098
+01:35:56,208 --> 01:35:59,071
+Most paleontologists now regard Tyrannosaurus as a
+
+1099
+01:35:59,121 --> 01:36:02,159
+predator that also scavenged, like a lion or a hyena.
+
+1100
+01:36:02,209 --> 01:36:07,029
+There is little support left for the idea that it only ate dead meat.
+
+1101
+01:36:07,079 --> 01:36:10,150
+But there is also no evidence that it was a
+
+1102
+01:36:10,200 --> 01:36:13,344
+perfect killer, or that it killed every day.
+
+1103
+01:36:17,333 --> 01:36:20,648
+It probably killed when it could, scavenged
+
+1104
+01:36:20,698 --> 01:36:24,403
+when it could not, and fed on whatever it found.
+
+1105
+01:36:24,453 --> 01:36:26,738
+In a rich ecosystem with plenty of
+
+1106
+01:36:26,788 --> 01:36:30,583
+Triceratops and Edmontosaurus, there was plenty of both.
+
+1107
+01:36:30,633 --> 01:36:33,655
+That is how most large carnivores live.
+
+1108
+01:36:37,667 --> 01:36:40,771
+We can only guess at the details.
+
+1109
+01:36:40,821 --> 01:36:45,632
+The most likely targets were the common herbivores, Edmontosaurus and Triceratops.
+
+1110
+01:36:45,682 --> 01:36:49,529
+They were large, but not fast, and a rex only
+
+1111
+01:36:49,579 --> 01:36:53,685
+had to be able to stay within striking distance.
+
+1112
+01:36:57,667 --> 01:37:00,086
+Its strategy may well have been ambush.
+
+1113
+01:37:00,136 --> 01:37:03,144
+Moving quietly through the trees along a river, an
+
+1114
+01:37:03,194 --> 01:37:06,508
+animal with such good senses could get close to a herd.
+
+1115
+01:37:06,558 --> 01:37:11,825
+Then, a short rush, a bite into the hips or tail, and a heavy pull.
+
+1116
+01:37:15,792 --> 01:37:18,265
+Adult Triceratops were not easy targets.
+
+1117
+01:37:18,315 --> 01:37:21,669
+They had horns half a metre to a metre long,
+
+1118
+01:37:21,719 --> 01:37:25,228
+and thick skulls, and they could turn quickly.
+
+1119
+01:37:25,278 --> 01:37:30,644
+But juveniles were much more vulnerable, and sick or old animals were easier still.
+
+1120
+01:37:34,625 --> 01:37:38,101
+The bite itself was probably a puncture and a pull.
+
+1121
+01:37:38,151 --> 01:37:42,302
+A big wound, deep blood loss, and the prey slowing down.
+
+1122
+01:37:42,352 --> 01:37:47,300
+After that, it was a matter of waiting, or following, until it fell.
+
+1123
+01:37:51,250 --> 01:37:56,745
+The most direct evidence of what an animal ate is what is found in its stomach.
+
+1124
+01:37:56,795 --> 01:37:59,208
+Very few tyrannosaur skeletons have preserved
+
+1125
+01:37:59,258 --> 01:38:02,163
+stomach contents, but those that do are very valuable.
+
+1126
+01:38:06,125 --> 01:38:10,868
+In 2023, researchers reported two skeletons of the tyrannosaur Gorgosaurus,
+
+1127
+01:38:10,918 --> 01:38:16,173
+from Alberta, that had the bones of their last meals preserved inside their bodies.
+
+1128
+01:38:16,223 --> 01:38:20,927
+A young animal had eaten the legs of two baby dinosaurs, while an
+
+1129
+01:38:20,977 --> 01:38:25,827
+older animal had eaten the remains of a young duck-billed dinosaur.
+
+1130
+01:38:29,792 --> 01:38:33,902
+The pattern suggests that as tyrannosaurs grew, they changed what they ate.
+
+1131
+01:38:33,952 --> 01:38:36,681
+A young one took small, fast prey, and an
+
+1132
+01:38:36,731 --> 01:38:39,596
+older one went for larger, heavier animals.
+
+1133
+01:38:39,646 --> 01:38:42,709
+It matches what we see in the shape of the
+
+1134
+01:38:42,759 --> 01:38:45,822
+teeth and the legs, as the animal grew up.
+
+1135
+01:38:49,792 --> 01:38:52,913
+Nobody has found anything like this for Tyrannosaurus itself.
+
+1136
+01:38:52,963 --> 01:38:57,901
+But if the pattern held, then a growing rex would have eaten a wide variety
+
+1137
+01:38:57,951 --> 01:39:03,089
+of food, and the young and the old would not have competed for the same meals.
+
+1138
+01:39:07,042 --> 01:39:09,993
+There is one more kind of evidence.
+
+1139
+01:39:10,043 --> 01:39:13,529
+In 2010, Nicholas Longrich and colleagues described the
+
+1140
+01:39:13,579 --> 01:39:17,516
+bones of a Tyrannosaurus, from Wyoming, with deep tooth marks.
+
+1141
+01:39:17,566 --> 01:39:22,010
+The marks were on the foot, the arm bones, and the ribs, and
+
+1142
+01:39:22,060 --> 01:39:26,803
+the teeth that made them matched those of another Tyrannosaurus.
+
+1143
+01:39:30,750 --> 01:39:34,124
+The simplest explanation is that one rex fed on another.
+
+1144
+01:39:34,174 --> 01:39:38,024
+We cannot tell whether it killed it, or found it dead.
+
+1145
+01:39:38,074 --> 01:39:40,900
+But cannibalism, as a habit, is common among
+
+1146
+01:39:40,950 --> 01:39:44,365
+large predators, and it would not be a surprise here.
+
+1147
+01:39:48,333 --> 01:39:51,622
+It is easy to see a predator as the star of the
+
+1148
+01:39:51,672 --> 01:39:55,103
+story, and forget that its prey were not passive.
+
+1149
+01:39:55,153 --> 01:39:58,499
+Every animal in Hell Creek was the descendant of survivors.
+
+1150
+01:39:58,549 --> 01:40:01,894
+They had been shaped by thousands of generations of attacks.
+
+1151
+01:40:05,875 --> 01:40:12,241
+Triceratops had horns up to a metre long, and a skull that could ward off a bite.
+
+1152
+01:40:12,291 --> 01:40:16,694
+Edmontosaurus lived in herds, which gave many eyes and ears to
+
+1153
+01:40:16,744 --> 01:40:21,075
+spot danger, and it could probably run on all fours, to flee.
+
+1154
+01:40:21,125 --> 01:40:24,451
+Ankylosaurus had armour on its back and a club
+
+1155
+01:40:24,501 --> 01:40:27,826
+on its tail, that could probably break a bone.
+
+1156
+01:40:31,792 --> 01:40:36,500
+A rex that attacked a healthy adult Triceratops, head-on, took a real risk.
+
+1157
+01:40:36,550 --> 01:40:40,370
+It is likely that the usual strategy was to come from
+
+1158
+01:40:40,420 --> 01:40:44,168
+behind, and to bite the hips, the legs, or the tail.
+
+1159
+01:40:44,218 --> 01:40:48,744
+That is where we find many of the marks, and it makes sense.
+
+1160
+01:40:52,708 --> 01:40:56,112
+Why does it matter whether a rex hunted or scavenged?
+
+1161
+01:40:56,162 --> 01:41:00,167
+Because it changes how we see the whole world it lived in.
+
+1162
+01:41:00,217 --> 01:41:03,209
+If it was a hunter, then Triceratops had to evolve
+
+1163
+01:41:03,259 --> 01:41:07,286
+defences, and tyrannosaurs had to evolve ways of getting past them.
+
+1164
+01:41:11,250 --> 01:41:13,940
+That seems to be what happened.
+
+1165
+01:41:13,990 --> 01:41:18,861
+The horns and frills of Triceratops, the tail club of Ankylosaurus, and
+
+1166
+01:41:18,911 --> 01:41:24,060
+the heavy skulls of Pachycephalosaurus all look like parts of an arms race.
+
+1167
+01:41:24,110 --> 01:41:31,111
+And the rex, with its senses, its bite and its stamina, was one side of it.
+
+1168
+01:41:35,083 --> 01:41:37,873
+It does not mean the rex always won.
+
+1169
+01:41:37,923 --> 01:41:39,996
+Often, the prey got away.
+
+1170
+01:41:40,046 --> 01:41:45,587
+And sometimes, the prey fought back, and left the wounds that we find in the bones.
+
+1171
+01:41:49,542 --> 01:41:52,200
+But if a rex hunted, did it hunt alone?
+
+1172
+01:41:52,250 --> 01:41:54,030
+Or did it hunt with others?
+
+1173
+01:42:06,000 --> 01:42:09,921
+Picture a pack of Tyrannosaurus, moving together across a plain.
+
+1174
+01:42:09,971 --> 01:42:13,284
+Hunting in groups, sharing the work, bringing down
+
+1175
+01:42:13,334 --> 01:42:16,715
+prey much larger than any one of them could manage.
+
+1176
+01:42:16,765 --> 01:42:21,999
+It is a thrilling image, and it has appeared in many films and documentaries.
+
+1177
+01:42:22,049 --> 01:42:23,804
+But is it true?
+
+1178
+01:42:28,917 --> 01:42:34,655
+The best evidence comes not from Tyrannosaurus itself, but from its relatives.
+
+1179
+01:42:34,705 --> 01:42:38,451
+In 1910, Barnum Brown, the man who found the first
+
+1180
+01:42:38,501 --> 01:42:43,234
+Tyrannosaurus, discovered something strange in Alberta, Canada.
+
+1181
+01:42:43,284 --> 01:42:47,420
+In a hillside on the Red Deer River, he found a
+
+1182
+01:42:47,470 --> 01:42:52,142
+mass of bones of a tyrannosaur, called Albertosaurus.
+
+1183
+01:42:57,292 --> 01:43:00,128
+He took a small sample, and left.
+
+1184
+01:43:00,178 --> 01:43:05,870
+It was only in the 1990s that Philip Currie went back, and dug the site properly.
+
+1185
+01:43:05,920 --> 01:43:10,850
+They found at least twenty-two individuals, all of the same kind, buried together.
+
+1186
+01:43:16,000 --> 01:43:18,105
+The animals were of different ages.
+
+1187
+01:43:18,155 --> 01:43:21,008
+Some were young, only a few years old.
+
+1188
+01:43:21,058 --> 01:43:24,608
+Some were fully grown adults, and they had all died
+
+1189
+01:43:24,658 --> 01:43:28,279
+in the same place, at the same time, or close to it.
+
+1190
+01:43:33,417 --> 01:43:39,166
+A similar site was found in Montana, in rocks about seventy-five million years old.
+
+1191
+01:43:39,216 --> 01:43:41,909
+It held several skeletons of Daspletosaurus,
+
+1192
+01:43:41,959 --> 01:43:44,964
+along with the remains of a duck-billed dinosaur.
+
+1193
+01:43:45,014 --> 01:43:48,584
+Currie and others have argued that these animals lived
+
+1194
+01:43:48,634 --> 01:43:52,204
+and travelled in groups, and may have hunted together.
+
+1195
+01:43:57,333 --> 01:44:00,249
+But there is another way to read these sites.
+
+1196
+01:44:00,299 --> 01:44:03,215
+Bonebeds can build up in all kinds of ways.
+
+1197
+01:44:03,265 --> 01:44:06,639
+A flood, a drought, or a river crossing can kill many
+
+1198
+01:44:06,689 --> 01:44:10,644
+animals in the same place, even if they did not live together.
+
+1199
+01:44:15,792 --> 01:44:17,686
+Think of Komodo dragons today.
+
+1200
+01:44:17,736 --> 01:44:21,006
+They are solitary hunters, and they fight each other.
+
+1201
+01:44:21,056 --> 01:44:25,443
+Yet when a large carcass turns up, many of them gather round, of
+
+1202
+01:44:25,493 --> 01:44:29,949
+all sizes, and feed together, in the same place at the same time.
+
+1203
+01:44:35,083 --> 01:44:38,806
+If some tyrannosaurs gathered at a carcass, or at a dwindling
+
+1204
+01:44:38,856 --> 01:44:43,259
+waterhole in a drought, a later flood could have buried them in a group.
+
+1205
+01:44:43,309 --> 01:44:47,328
+That would produce a bonebed, without any pack, or any cooperation.
+
+1206
+01:44:47,378 --> 01:44:51,337
+It is hard to tell the two stories apart from the bones.
+
+1207
+01:44:56,458 --> 01:44:59,867
+There is also evidence that tyrannosaurs fought each other.
+
+1208
+01:44:59,917 --> 01:45:02,315
+In 1998, Darren Tanke and Philip Currie
+
+1209
+01:45:02,365 --> 01:45:05,830
+described bite marks on the skulls of many tyrannosaurs.
+
+1210
+01:45:05,880 --> 01:45:12,188
+They appear on the faces, in the jaws, and around the eyes, and some are healed.
+
+1211
+01:45:17,333 --> 01:45:20,070
+Those wounds look like the kind of bites an
+
+1212
+01:45:20,120 --> 01:45:23,181
+animal would give to a rival of its own species.
+
+1213
+01:45:23,231 --> 01:45:28,100
+Sue herself has a healed injury on its face, which may be from a fight.
+
+1214
+01:45:28,150 --> 01:45:31,581
+Fighting does not fit well with a peaceful, cooperative group.
+
+1215
+01:45:36,708 --> 01:45:38,808
+But even social animals fight.
+
+1216
+01:45:38,858 --> 01:45:42,478
+Wolves quarrel over rank, and lions fight over mates.
+
+1217
+01:45:42,528 --> 01:45:46,479
+So the evidence does not rule out a group, either.
+
+1218
+01:45:51,625 --> 01:45:53,476
+What about Tyrannosaurus itself?
+
+1219
+01:45:53,526 --> 01:45:55,723
+Here the evidence is thin.
+
+1220
+01:45:55,773 --> 01:45:59,232
+A few sites have yielded more than one individual,
+
+1221
+01:45:59,282 --> 01:46:02,671
+and it has been suggested that these were groups.
+
+1222
+01:46:07,792 --> 01:46:12,279
+But they are not nearly as convincing as the Albertosaurus bonebed.
+
+1223
+01:46:12,329 --> 01:46:17,525
+There is no site with ten or twenty rexes, no clear sign of ages mixed
+
+1224
+01:46:17,575 --> 01:46:22,696
+together, and no trackway of several animals travelling side by side.
+
+1225
+01:46:22,746 --> 01:46:27,233
+Most of the Tyrannosaurus skeletons that we know were found alone.
+
+1226
+01:46:32,375 --> 01:46:37,335
+It is also worth noting that the largest, oldest rexes had less need of company.
+
+1227
+01:46:37,385 --> 01:46:42,345
+An adult that weighed eight tonnes had few enemies, and could take most prey alone.
+
+1228
+01:46:42,395 --> 01:46:46,476
+For a young animal, a group might have been much more useful.
+
+1229
+01:46:51,625 --> 01:46:53,922
+What evidence would settle the question?
+
+1230
+01:46:53,972 --> 01:46:57,306
+The strongest would be a trackway, showing several large
+
+1231
+01:46:57,356 --> 01:47:01,839
+tyrannosaurs walking side by side, at the same pace, in the same direction.
+
+1232
+01:47:01,889 --> 01:47:05,438
+That would be hard to explain in any other way.
+
+1233
+01:47:10,583 --> 01:47:12,936
+A few such trackways have been proposed for
+
+1234
+01:47:12,986 --> 01:47:16,736
+tyrannosaurs, but none of them is accepted for Tyrannosaurus itself.
+
+1235
+01:47:16,786 --> 01:47:20,343
+The prints are hard to date, and it is hard to be
+
+1236
+01:47:20,393 --> 01:47:24,172
+sure that the animals were walking at the same time.
+
+1237
+01:47:29,292 --> 01:47:32,836
+Another approach is to look at the geology of the bonebeds.
+
+1238
+01:47:32,886 --> 01:47:36,963
+If the animals died in a flood, then the bones should be spread in
+
+1239
+01:47:37,013 --> 01:47:41,089
+a particular way, and the rocks should show signs of rapid burial.
+
+1240
+01:47:41,139 --> 01:47:45,589
+Studies of such sites suggest that, in some cases, the animals died together
+
+1241
+01:47:45,639 --> 01:47:50,090
+in a flood or a drought, which does not tell us whether they lived together.
+
+1242
+01:47:55,167 --> 01:47:57,588
+So where does that leave us?
+
+1243
+01:47:57,638 --> 01:48:01,575
+For Tyrannosaurus, the honest answer is that no one knows.
+
+1244
+01:48:01,625 --> 01:48:07,077
+It might have been a loner, a loose family group, or something in between.
+
+1245
+01:48:12,167 --> 01:48:15,292
+Pack hunting, in the sense of coordinated attacks by
+
+1246
+01:48:15,342 --> 01:48:19,200
+wolves or lions, requires intelligence, communication and trust.
+
+1247
+01:48:19,250 --> 01:48:23,213
+We have no evidence that tyrannosaurs had any of that.
+
+1248
+01:48:23,263 --> 01:48:26,877
+We also have no evidence that they did not.
+
+1249
+01:48:31,958 --> 01:48:36,521
+If you want to bet, the current balance of opinion is cautious.
+
+1250
+01:48:36,571 --> 01:48:39,350
+Group living may have been possible, and for
+
+1251
+01:48:39,400 --> 01:48:42,115
+some tyrannosaurs there is evidence for it.
+
+1252
+01:48:42,165 --> 01:48:45,747
+But for Tyrannosaurus, the lone hunter remains the default.
+
+1253
+01:48:50,833 --> 01:48:55,646
+There is one more social question, and it is about parents and young.
+
+1254
+01:48:55,696 --> 01:48:59,865
+Crocodiles guard their nests, and help their hatchlings into the water.
+
+1255
+01:48:59,915 --> 01:49:03,890
+Many birds feed and protect their chicks for weeks or months.
+
+1256
+01:49:09,000 --> 01:49:11,964
+Some dinosaurs, such as the duck-billed Maiasaura,
+
+1257
+01:49:12,014 --> 01:49:14,918
+appear to have cared for their young at the nest.
+
+1258
+01:49:14,968 --> 01:49:17,978
+For tyrannosaurs, there is no evidence either way.
+
+1259
+01:49:18,028 --> 01:49:20,557
+No nest has been found, and no young
+
+1260
+01:49:20,607 --> 01:49:24,067
+animals have been found in a group with an adult.
+
+1261
+01:49:29,167 --> 01:49:32,408
+It is possible that adults ignored their eggs, as many
+
+1262
+01:49:32,458 --> 01:49:36,371
+reptiles do, and that the young were on their own from the start.
+
+1263
+01:49:36,421 --> 01:49:39,052
+It is also possible that they were guarded.
+
+1264
+01:49:39,102 --> 01:49:43,427
+It is yet another case where a single lucky discovery could change the story.
+
+1265
+01:49:48,500 --> 01:49:51,014
+And how did a rex get to be a rex?
+
+1266
+01:49:51,064 --> 01:49:52,909
+Let us follow it from the egg.
+
+1267
+01:50:06,000 --> 01:50:09,231
+Every Tyrannosaurus started life as an egg.
+
+1268
+01:50:09,281 --> 01:50:11,740
+We have never found one.
+
+1269
+01:50:11,790 --> 01:50:16,187
+No egg, no nest, and no embryo of Tyrannosaurus has been
+
+1270
+01:50:16,237 --> 01:50:21,507
+identified, so everything we say about its first days is inference.
+
+1271
+01:50:25,208 --> 01:50:29,307
+We can say that tyrannosaurs, like all dinosaurs, laid eggs.
+
+1272
+01:50:29,357 --> 01:50:33,783
+Their closest living relatives, the birds and the crocodilians, all do.
+
+1273
+01:50:33,833 --> 01:50:37,857
+The eggs were probably hard-shelled and laid in a nest,
+
+1274
+01:50:37,907 --> 01:50:42,375
+though how many, and how they were cared for, we do not know.
+
+1275
+01:50:46,083 --> 01:50:49,209
+What we do have are the bones of young animals.
+
+1276
+01:50:49,259 --> 01:50:53,103
+And they are fascinating, because they do not look like small adults.
+
+1277
+01:50:56,833 --> 01:50:59,740
+How do you find out the age of a dinosaur?
+
+1278
+01:50:59,790 --> 01:51:04,651
+The answer is in the bones, and it works in a similar way to counting tree rings.
+
+1279
+01:51:08,375 --> 01:51:11,171
+In many animals, bone grows in layers.
+
+1280
+01:51:11,221 --> 01:51:14,018
+In good seasons, the layers are thick.
+
+1281
+01:51:14,068 --> 01:51:17,678
+In hard seasons, growth slows or stops, and leaves a
+
+1282
+01:51:17,728 --> 01:51:21,619
+thin line in the bone, called a line of arrested growth.
+
+1283
+01:51:25,333 --> 01:51:28,201
+To read them, you cut a very thin slice of
+
+1284
+01:51:28,251 --> 01:51:31,467
+fossil bone, and look at it under a microscope.
+
+1285
+01:51:31,517 --> 01:51:34,305
+A leg bone, such as the fibula, is often used
+
+1286
+01:51:34,355 --> 01:51:37,080
+because removing a slice does little damage.
+
+1287
+01:51:37,130 --> 01:51:41,839
+Count the lines, and you have an estimate of the animal's age, in years.
+
+1288
+01:51:45,542 --> 01:51:48,522
+In 2004, Gregory Erickson and colleagues did
+
+1289
+01:51:48,572 --> 01:51:51,621
+this for a series of Tyrannosaurus skeletons.
+
+1290
+01:51:51,671 --> 01:51:58,360
+They measured the age of each, and its weight, and plotted them against each other.
+
+1291
+01:51:58,410 --> 01:52:02,357
+It was the first detailed growth curve for Tyrannosaurus.
+
+1292
+01:52:06,083 --> 01:52:08,001
+The result was striking.
+
+1293
+01:52:08,051 --> 01:52:13,619
+For its first decade or so, a Tyrannosaurus grew steadily, but not quickly.
+
+1294
+01:52:13,669 --> 01:52:17,090
+Then, in its teens, it took off.
+
+1295
+01:52:20,792 --> 01:52:23,499
+Between about fourteen and eighteen years old, a
+
+1296
+01:52:23,549 --> 01:52:26,830
+young Tyrannosaurus gained around two kilograms every day.
+
+1297
+01:52:26,880 --> 01:52:30,362
+That is more than seven hundred kilograms a year.
+
+1298
+01:52:30,412 --> 01:52:36,115
+By the end of this growth spurt, it was close to its full adult size.
+
+1299
+01:52:39,833 --> 01:52:42,754
+After that, growth slowed to a crawl.
+
+1300
+01:52:42,804 --> 01:52:46,834
+The oldest individuals in the study were about twenty-eight years old.
+
+1301
+01:52:46,884 --> 01:52:49,282
+Sue was twenty-eight when she died.
+
+1302
+01:52:49,332 --> 01:52:54,080
+Another large specimen, Trix, may have lived a couple of years longer.
+
+1303
+01:52:57,792 --> 01:53:00,244
+Later work has refined the picture.
+
+1304
+01:53:00,294 --> 01:53:03,582
+Some studies suggest that growth may have continued for
+
+1305
+01:53:03,632 --> 01:53:07,285
+longer than first thought, and that individuals varied a lot.
+
+1306
+01:53:07,335 --> 01:53:13,057
+But the basic shape, a long slow start, then a rapid rise, still stands.
+
+1307
+01:53:16,792 --> 01:53:18,948
+What did the teenager look like?
+
+1308
+01:53:18,998 --> 01:53:20,861
+Not like a small adult.
+
+1309
+01:53:20,911 --> 01:53:23,199
+The bones tell us that it was slim and
+
+1310
+01:53:23,249 --> 01:53:26,952
+long-legged, with a narrow skull and sharp, blade-like teeth.
+
+1311
+01:53:30,667 --> 01:53:34,508
+Adult teeth were thick and strong, and built to crush bone.
+
+1312
+01:53:34,558 --> 01:53:38,696
+Young teeth were thin and sharp, more like those of a knife.
+
+1313
+01:53:38,746 --> 01:53:41,326
+That suggests that the two stages of life had
+
+1314
+01:53:41,376 --> 01:53:44,073
+different diets, and different ways of killing.
+
+1315
+01:53:47,792 --> 01:53:53,331
+A young rex may have been a quick, light predator, chasing smaller dinosaurs.
+
+1316
+01:53:53,381 --> 01:53:58,207
+An adult was a heavy, slow-moving bone-crusher, tackling the largest prey.
+
+1317
+01:53:58,257 --> 01:54:03,796
+In effect, a single species filled two ecological roles, one after the other.
+
+1318
+01:54:07,500 --> 01:54:09,879
+It matters for the whole ecosystem.
+
+1319
+01:54:09,929 --> 01:54:14,335
+If young rexes hunted small and medium-sized animals, then there was no
+
+1320
+01:54:14,385 --> 01:54:18,979
+big gap in the food chain between the small predators and the adult rexes.
+
+1321
+01:54:19,029 --> 01:54:20,760
+The young filled it.
+
+1322
+01:54:24,458 --> 01:54:30,434
+The teeth tell the story of growing up as clearly as any other part of the body.
+
+1323
+01:54:30,484 --> 01:54:33,316
+In a young tyrannosaur, the teeth were thin,
+
+1324
+01:54:33,366 --> 01:54:36,264
+curved, and blade-like, with fine serrations.
+
+1325
+01:54:36,314 --> 01:54:40,596
+As the animal grew, they became thicker, rounder, and stronger.
+
+1326
+01:54:44,333 --> 01:54:48,552
+Scientists call this a change in the shape of the tooth with age.
+
+1327
+01:54:48,602 --> 01:54:53,291
+It is very unusual in dinosaurs, and it matches a change in the skull.
+
+1328
+01:54:53,341 --> 01:54:58,031
+The young skull was narrow and shallow, and the adult one deep and wide.
+
+1329
+01:55:01,750 --> 01:55:06,047
+It is a clue to a change in diet, and in hunting technique.
+
+1330
+01:55:06,097 --> 01:55:09,933
+A narrow skull and blade-like teeth are good for cutting through flesh.
+
+1331
+01:55:09,983 --> 01:55:13,820
+A deep skull and thick teeth are good for breaking through bone.
+
+1332
+01:55:17,542 --> 01:55:21,405
+Now to one of the great arguments of the field.
+
+1333
+01:55:21,455 --> 01:55:25,523
+In 1942, a small tyrannosaur skull was found in Montana.
+
+1334
+01:55:25,573 --> 01:55:31,002
+It was about sixty centimetres long, with a narrow snout and many sharp teeth.
+
+1335
+01:55:34,708 --> 01:55:41,262
+In 1988, it was given its own name, Nanotyrannus, the tiny tyrant.
+
+1336
+01:55:41,312 --> 01:55:44,722
+Some paleontologists argued that it was a small,
+
+1337
+01:55:44,772 --> 01:55:48,902
+adult species of predator, living alongside Tyrannosaurus.
+
+1338
+01:55:48,952 --> 01:55:54,988
+Others argued that it was simply a juvenile Tyrannosaurus, a teenage rex.
+
+1339
+01:55:58,708 --> 01:56:00,786
+The evidence was not clear.
+
+1340
+01:56:00,836 --> 01:56:05,729
+Small tyrannosaurs from Hell Creek were rare, and each one had odd features.
+
+1341
+01:56:05,779 --> 01:56:08,461
+Whether those features reflected a different
+
+1342
+01:56:08,511 --> 01:56:11,131
+species or a different age was hard to say.
+
+1343
+01:56:14,833 --> 01:56:20,757
+In 2001, a very complete small skeleton was found in Montana, nicknamed Jane.
+
+1344
+01:56:20,807 --> 01:56:24,870
+It was studied in detail, and many paleontologists, led by
+
+1345
+01:56:24,920 --> 01:56:29,622
+Thomas Carr, argued that its features fitted a young Tyrannosaurus.
+
+1346
+01:56:29,672 --> 01:56:34,260
+Other experts, including Peter Larson, argued that the number of
+
+1347
+01:56:34,310 --> 01:56:39,477
+teeth, and several skull features, still marked it as a separate animal.
+
+1348
+01:56:43,208 --> 01:56:46,613
+For years, the argument went back and forth.
+
+1349
+01:56:46,663 --> 01:56:49,725
+In 2025, it took a new turn.
+
+1350
+01:56:49,775 --> 01:56:52,727
+A team led by Lindsay Zanno studied another small
+
+1351
+01:56:52,777 --> 01:56:56,218
+tyrannosaur from Montana, a skeleton known as the Dueling
+
+1352
+01:56:56,268 --> 01:57:00,567
+Dinosaurs, because it was found locked together with a horned dinosaur.
+
+1353
+01:57:04,292 --> 01:57:08,434
+They cut into its bones, and counted the growth lines.
+
+1354
+01:57:08,484 --> 01:57:11,882
+Their conclusion, published in Nature, was that the
+
+1355
+01:57:11,932 --> 01:57:15,466
+animal was already an adult, and had stopped growing.
+
+1356
+01:57:15,516 --> 01:57:19,269
+It was fully grown, and far too small to be a teenage
+
+1357
+01:57:19,319 --> 01:57:24,578
+Tyrannosaurus, so they argued that Nanotyrannus is a real, separate genus.
+
+1358
+01:57:28,292 --> 01:57:29,900
+Not everyone is convinced.
+
+1359
+01:57:29,950 --> 01:57:32,943
+Some researchers who study tyrannosaur growth think that
+
+1360
+01:57:32,993 --> 01:57:35,931
+the bone evidence can be read in other ways, and that a
+
+1361
+01:57:35,981 --> 01:57:38,974
+stunted or slow-growing individual could look like this.
+
+1362
+01:57:39,024 --> 01:57:43,225
+The paper has changed the debate, but it has not ended it.
+
+1363
+01:57:46,958 --> 01:57:50,869
+It is worth pausing to think about what is at stake.
+
+1364
+01:57:50,919 --> 01:57:54,435
+If Nanotyrannus is real, then Hell Creek held at least two
+
+1365
+01:57:54,485 --> 01:57:58,062
+tyrannosaurs, and the ecosystem was richer than we thought.
+
+1366
+01:57:58,112 --> 01:58:01,682
+If it is not, then the Tyrannosaurus growth story is
+
+1367
+01:58:01,732 --> 01:58:06,206
+simpler, and the teenage rex is a real animal that we have found.
+
+1368
+01:58:09,917 --> 01:58:12,867
+The Nanotyrannus debate is not just about a name.
+
+1369
+01:58:12,917 --> 01:58:16,122
+It is about how we read the growth of an extinct
+
+1370
+01:58:16,172 --> 01:58:20,325
+animal, and how confident we can be in what the bones tell us.
+
+1371
+01:58:20,375 --> 01:58:23,326
+Every side agrees that the animal was a tyrannosaur.
+
+1372
+01:58:27,042 --> 01:58:30,427
+What they disagree about is the relationship between small and
+
+1373
+01:58:30,477 --> 01:58:34,084
+large animals, and whether they should be put in the same species.
+
+1374
+01:58:34,134 --> 01:58:39,705
+It depends on how much of an animal's shape changes with age, and how much is fixed.
+
+1375
+01:58:39,755 --> 01:58:44,737
+That is difficult to judge when the sample is a handful of rare, precious skeletons.
+
+1376
+01:58:48,458 --> 01:58:51,521
+The way to settle it is to find more.
+
+1377
+01:58:51,571 --> 01:58:54,413
+More small skeletons, from different layers, with
+
+1378
+01:58:54,463 --> 01:58:57,540
+different ages, and with the bone slices to prove it.
+
+1379
+01:58:57,590 --> 01:59:00,479
+Every season, people go back to the Hell Creek
+
+1380
+01:59:00,529 --> 01:59:04,567
+badlands, in the hope of finding the one that tips the argument.
+
+1381
+01:59:08,250 --> 01:59:12,374
+Growth rings also let scientists build something like a
+
+1382
+01:59:12,424 --> 01:59:16,776
+life table, a record of how many animals died at each age.
+
+1383
+01:59:16,826 --> 01:59:20,724
+Gregory Erickson and colleagues did this for the tyrannosaur
+
+1384
+01:59:20,774 --> 01:59:26,316
+Albertosaurus, in 2006, using the bones from the Alberta bonebed that we met earlier.
+
+1385
+01:59:30,000 --> 01:59:31,683
+The pattern was clear.
+
+1386
+01:59:31,733 --> 01:59:37,073
+Many animals died when they were very young, in the first few years of life.
+
+1387
+01:59:37,123 --> 01:59:40,432
+Then fewer died through the teenage years, and a larger
+
+1388
+01:59:40,482 --> 01:59:43,912
+number died after reaching adult size, in their twenties.
+
+1389
+01:59:47,583 --> 01:59:52,024
+It looks much like the pattern seen in many large animals alive today.
+
+1390
+01:59:52,074 --> 01:59:57,815
+Early life is dangerous, the middle years are safer, and old age brings a new risk.
+
+1391
+01:59:57,865 --> 02:00:01,203
+For a young rex, the great challenge was to reach
+
+1392
+02:00:01,253 --> 02:00:05,836
+adulthood, and once it did, it had few enemies, except other rexes.
+
+1393
+02:00:09,500 --> 02:00:12,638
+Growth tells us how long an animal lived, how
+
+1394
+02:00:12,688 --> 02:00:16,109
+fast it developed, and how it fit into its world.
+
+1395
+02:00:16,159 --> 02:00:20,742
+For Tyrannosaurus, it tells us that the king was not born a king.
+
+1396
+02:00:20,792 --> 02:00:24,663
+It spent its early life as a smaller, lighter animal, and
+
+1397
+02:00:24,713 --> 02:00:28,997
+then, in a few years, became the largest predator in its world.
+
+1398
+02:00:32,667 --> 02:00:35,988
+And it did not have long to enjoy it.
+
+1399
+02:00:36,038 --> 02:00:38,074
+Few individuals lived beyond thirty.
+
+1400
+02:00:38,124 --> 02:00:43,628
+Most, we think, died young, in the dangerous years of childhood and the teens.
+
+1401
+02:00:47,292 --> 02:00:50,345
+Because what does a rex look like on the outside?
+
+1402
+02:00:50,395 --> 02:00:54,312
+Does the skeleton tell us the colour, the skin, or the feathers?
+
+1403
+02:01:06,000 --> 02:01:09,513
+Open almost any book about dinosaurs, and you
+
+1404
+02:01:09,563 --> 02:01:13,313
+will see Tyrannosaurus drawn in one of two ways.
+
+1405
+02:01:13,363 --> 02:01:19,211
+Either as a big, scaly, crocodile-like animal, in dull greens and browns.
+
+1406
+02:01:19,261 --> 02:01:24,955
+Or, more recently, wrapped in feathers, like a gigantic, terrifying bird.
+
+1407
+02:01:29,083 --> 02:01:31,943
+Both pictures have been in print, both have been
+
+1408
+02:01:31,993 --> 02:01:35,034
+defended by experts, and they cannot both be right.
+
+1409
+02:01:35,084 --> 02:01:37,498
+So what does the evidence actually say?
+
+1410
+02:01:37,548 --> 02:01:41,875
+Let us start with what we know for certain, which is surprisingly little.
+
+1411
+02:02:10,000 --> 02:02:14,396
+The idea of a feathered Tyrannosaurus comes from its relatives.
+
+1412
+02:02:14,446 --> 02:02:18,272
+In 2004, as we saw earlier, the small tyrannosaur
+
+1413
+02:02:18,322 --> 02:02:23,018
+Dilong was found with a coat of simple, hair-like filaments.
+
+1414
+02:02:23,068 --> 02:02:29,474
+In 2012, the much larger Yutyrannus was announced, with long feathers over its body.
+
+1415
+02:02:33,625 --> 02:02:37,858
+Those finds showed that feathers were present in the tyrannosaur family.
+
+1416
+02:02:37,908 --> 02:02:41,380
+And beyond tyrannosaurs, feathers are known from many other
+
+1417
+02:02:41,430 --> 02:02:45,499
+dinosaurs, in particular small predators, and the ancestors of birds.
+
+1418
+02:02:45,549 --> 02:02:48,454
+Some have simple filaments, and some have
+
+1419
+02:02:48,504 --> 02:02:51,769
+complex, vaned feathers, like those of a bird.
+
+1420
+02:02:55,917 --> 02:03:01,132
+So it was a reasonable guess that Tyrannosaurus, too, might have been feathered.
+
+1421
+02:03:01,182 --> 02:03:05,440
+A reasonable guess, but still only a guess, because nobody had
+
+1422
+02:03:05,490 --> 02:03:09,818
+found feathers, or the marks of feathers, on a big tyrannosaur.
+
+1423
+02:03:13,958 --> 02:03:16,148
+What we do have is skin.
+
+1424
+02:03:16,198 --> 02:03:19,463
+Not much of it, but enough to be interesting.
+
+1425
+02:03:19,513 --> 02:03:23,432
+Over the years, small patches of fossil skin have been found with a few
+
+1426
+02:03:23,482 --> 02:03:27,736
+tyrannosaur skeletons, preserved as impressions in the rock around the bones.
+
+1427
+02:03:31,875 --> 02:03:38,991
+In 2017, a team led by Phil Bell described the best of these.
+
+1428
+02:03:39,041 --> 02:03:42,375
+They studied skin from several big tyrannosaurs,
+
+1429
+02:03:42,425 --> 02:03:46,111
+including Tarbosaurus, Albertosaurus, Daspletosaurus,
+
+1430
+02:03:46,161 --> 02:03:50,904
+and, most importantly, a Tyrannosaurus from Wyoming nicknamed Wyrex.
+
+1431
+02:03:50,954 --> 02:03:57,406
+The patches came from the neck, the hip, and the tail.
+
+1432
+02:04:01,542 --> 02:04:04,190
+All of them showed the same thing.
+
+1433
+02:04:04,240 --> 02:04:07,688
+The skin was covered in small, pebbly scales, mostly
+
+1434
+02:04:07,738 --> 02:04:11,588
+one to a few millimetres across, with no sign of feathers.
+
+1435
+02:04:11,638 --> 02:04:16,573
+There were no quill bumps, no filaments, no feathery impressions of any kind.
+
+1436
+02:04:20,708 --> 02:04:23,556
+Bell and colleagues concluded that, at least on
+
+1437
+02:04:23,606 --> 02:04:26,947
+these parts of the body, large tyrannosaurs were scaly.
+
+1438
+02:04:26,997 --> 02:04:30,636
+Their idea is that feathers may have been present in small,
+
+1439
+02:04:30,686 --> 02:04:34,512
+young tyrannosaurs, and then lost as the animals became large.
+
+1440
+02:04:34,562 --> 02:04:37,545
+That is not at all unusual in nature.
+
+1441
+02:04:41,667 --> 02:04:43,483
+Look at living animals.
+
+1442
+02:04:43,533 --> 02:04:46,909
+Elephants, rhinos and hippos are all nearly bare.
+
+1443
+02:04:46,959 --> 02:04:51,693
+Small mammals tend to be furry, but large ones lose their hair.
+
+1444
+02:04:55,833 --> 02:04:57,427
+The reason is heat.
+
+1445
+02:04:57,477 --> 02:05:01,284
+A big animal has a small surface area compared with its
+
+1446
+02:05:01,334 --> 02:05:05,703
+volume, so it holds on to heat, and finds it hard to cool down.
+
+1447
+02:05:05,753 --> 02:05:08,975
+Hair or feathers would trap the heat, and make things
+
+1448
+02:05:09,025 --> 02:05:12,186
+worse, especially in a warm climate like Hell Creek.
+
+1449
+02:05:16,333 --> 02:05:20,502
+So a bare, scaly rex would make a lot of sense.
+
+1450
+02:05:20,552 --> 02:05:22,273
+But there are complications.
+
+1451
+02:05:22,323 --> 02:05:24,840
+Yutyrannus was nine metres long and a
+
+1452
+02:05:24,890 --> 02:05:28,102
+little over a tonne, and it still had feathers.
+
+1453
+02:05:32,250 --> 02:05:35,739
+It lived in a cooler climate, which may explain it.
+
+1454
+02:05:35,789 --> 02:05:37,932
+The feathers could have been insulation.
+
+1455
+02:05:37,982 --> 02:05:42,231
+A rex, in a warmer world, may have needed less of it.
+
+1456
+02:06:10,375 --> 02:06:15,011
+We should be careful, though, because the skin we have is a small sample.
+
+1457
+02:06:15,061 --> 02:06:18,855
+A few patches, from a few places, on a few animals.
+
+1458
+02:06:18,905 --> 02:06:22,059
+There could have been feathers elsewhere, such as
+
+1459
+02:06:22,109 --> 02:06:25,393
+along the back, or on the tail tip, or on the head.
+
+1460
+02:06:29,542 --> 02:06:31,707
+Fossil skin is also easily lost.
+
+1461
+02:06:31,757 --> 02:06:35,882
+If a feathered rex died and was buried, the feathers would have to be
+
+1462
+02:06:35,932 --> 02:06:40,481
+preserved in exactly the right conditions, such as fine mud or volcanic ash.
+
+1463
+02:06:40,531 --> 02:06:43,646
+Those are rare in Hell Creek, and so the lack of
+
+1464
+02:06:43,696 --> 02:06:47,010
+feathers there is not a strong argument either way.
+
+1465
+02:06:51,125 --> 02:06:55,199
+Some scientists therefore suggest that Tyrannosaurus may have had a mix.
+
+1466
+02:06:55,249 --> 02:06:58,146
+Scales on most of the body, and perhaps
+
+1467
+02:06:58,196 --> 02:07:01,698
+some feathers on the back, or on the juveniles.
+
+1468
+02:07:01,748 --> 02:07:04,672
+The most honest answer is that the skin we
+
+1469
+02:07:04,722 --> 02:07:08,000
+have supports scales, but cannot rule out more.
+
+1470
+02:07:12,125 --> 02:07:14,833
+The head, as we saw in an earlier chapter,
+
+1471
+02:07:14,883 --> 02:07:17,920
+was a sensitive and complex part of the animal.
+
+1472
+02:07:17,970 --> 02:07:20,038
+It also had bumps and ridges.
+
+1473
+02:07:20,088 --> 02:07:22,827
+There was a small horn-like crest above each
+
+1474
+02:07:22,877 --> 02:07:25,996
+eye, and a rough texture on the bones of the face.
+
+1475
+02:07:30,125 --> 02:07:33,656
+In life, those were probably covered with thick, horny skin.
+
+1476
+02:07:33,706 --> 02:07:37,725
+They could have been used for display, in the way that the casque
+
+1477
+02:07:37,775 --> 02:07:41,919
+of a cassowary, or the wattles of a rooster, signal age and health.
+
+1478
+02:07:41,969 --> 02:07:44,598
+We cannot be sure what colour they were.
+
+1479
+02:07:48,708 --> 02:07:49,869
+And colour?
+
+1480
+02:07:49,919 --> 02:07:53,015
+Here, we run into a real wall.
+
+1481
+02:07:53,065 --> 02:07:57,338
+There is no direct evidence of the colour of any Tyrannosaurus.
+
+1482
+02:08:01,417 --> 02:08:04,490
+For some other dinosaurs, there is.
+
+1483
+02:08:04,540 --> 02:08:08,080
+The small, feathered dinosaur Sinosauropteryx had a tail with
+
+1484
+02:08:08,130 --> 02:08:12,199
+alternating dark and light bands, which scientists identified from the
+
+1485
+02:08:12,249 --> 02:08:16,790
+tiny pigment-carrying structures, called melanosomes, preserved in the fossil.
+
+1486
+02:08:16,840 --> 02:08:20,937
+Another, Psittacosaurus, was shown to be darker on the back and
+
+1487
+02:08:20,987 --> 02:08:26,005
+lighter underneath, a pattern called counter-shading, which helps camouflage.
+
+1488
+02:08:30,083 --> 02:08:32,795
+But those studies needed exceptionally preserved fossils.
+
+1489
+02:08:32,845 --> 02:08:38,675
+We do not have that for a tyrannosaur, so we cannot say what colour it was.
+
+1490
+02:08:38,725 --> 02:08:44,945
+Every colourful picture of a rex, bright or dull, is an artist's idea, and not data.
+
+1491
+02:08:49,042 --> 02:08:51,721
+There are some clues from living animals.
+
+1492
+02:08:51,771 --> 02:08:56,249
+Most big land reptiles and big birds are brown, grey or green.
+
+1493
+02:08:56,299 --> 02:09:02,447
+Display colours, such as reds and blues, tend to be on the head, throat or crest.
+
+1494
+02:09:06,542 --> 02:09:10,597
+So a reasonable reconstruction would have a mostly dull body, perhaps
+
+1495
+02:09:10,647 --> 02:09:14,703
+with darker back and paler belly, and some bright colour on the head.
+
+1496
+02:09:14,753 --> 02:09:17,809
+It is an educated guess, and nothing more.
+
+1497
+02:09:21,917 --> 02:09:25,508
+The honest answer to "what did Tyrannosaurus look like" is
+
+1498
+02:09:25,558 --> 02:09:29,149
+that we know the shape, the size and the face, and we know
+
+1499
+02:09:29,199 --> 02:09:33,041
+that large tyrannosaurs had scaly skin on parts of their body.
+
+1500
+02:09:33,091 --> 02:09:37,943
+But we do not know the colours, and we are not sure about feathers.
+
+1501
+02:09:37,993 --> 02:09:40,785
+It is an area where careful scientists disagree, and
+
+1502
+02:09:40,835 --> 02:09:44,064
+where the next discovery could change the picture overnight.
+
+1503
+02:09:48,167 --> 02:09:50,981
+And what was it like to live as a rex?
+
+1504
+02:09:51,031 --> 02:09:53,895
+How long, how hard, and how did it end?
+
+1505
+02:10:06,000 --> 02:10:08,521
+A skeleton is more than a shape.
+
+1506
+02:10:08,571 --> 02:10:10,790
+It is also a medical record.
+
+1507
+02:10:10,840 --> 02:10:14,839
+Every break, every infection, every bite, leaves a mark in the
+
+1508
+02:10:14,889 --> 02:10:19,411
+bone, and the marks can be read, centuries or millions of years later.
+
+1509
+02:10:24,792 --> 02:10:28,712
+Tyrannosaurus skeletons, it turns out, are full of such marks.
+
+1510
+02:10:28,762 --> 02:10:33,246
+Together they tell us that the life of a rex was not easy.
+
+1511
+02:10:33,296 --> 02:10:37,029
+It was long for a dinosaur, but it was hard.
+
+1512
+02:11:02,417 --> 02:11:04,496
+Sue is the best-studied example.
+
+1513
+02:11:04,546 --> 02:11:07,799
+When the skeleton was prepared at the Field Museum, the
+
+1514
+02:11:07,849 --> 02:11:12,062
+researchers found that the bones carried a whole catalogue of injuries.
+
+1515
+02:11:17,458 --> 02:11:21,053
+Several of the ribs on one side had broken, and healed.
+
+1516
+02:11:21,103 --> 02:11:23,959
+Tail vertebrae showed damage, and one of the bones
+
+1517
+02:11:24,009 --> 02:11:26,923
+of the lower leg had been fractured and had mended.
+
+1518
+02:11:26,973 --> 02:11:30,290
+There was damage to the face, and to an arm.
+
+1519
+02:11:35,667 --> 02:11:38,347
+Some of those injuries may have come from fights
+
+1520
+02:11:38,397 --> 02:11:41,419
+with other rexes, and some from prey that fought back.
+
+1521
+02:11:41,469 --> 02:11:45,846
+Others may have come from a fall, or from a collision with another animal.
+
+1522
+02:11:45,896 --> 02:11:49,284
+The healed bone tells us that Sue survived each of them.
+
+1523
+02:11:54,667 --> 02:11:57,501
+The skull also shows holes in the lower jaw,
+
+1524
+02:11:57,551 --> 02:12:00,582
+with smooth edges, which suggests an infection.
+
+1525
+02:12:00,632 --> 02:12:04,469
+In 2009, a team led by Ewan Wolff compared such holes in a group
+
+1526
+02:12:04,519 --> 02:12:08,356
+of tyrannosaur skulls with the lesions caused by a parasite that
+
+1527
+02:12:08,406 --> 02:12:12,608
+infects modern birds, which gives them a disease called trichomonosis.
+
+1528
+02:12:12,658 --> 02:12:15,648
+They proposed that Sue and many others may have
+
+1529
+02:12:15,698 --> 02:12:19,658
+suffered from a similar illness, which made it painful to eat.
+
+1530
+02:12:25,042 --> 02:12:29,252
+It is an interesting idea, and it is not accepted by everyone.
+
+1531
+02:12:29,302 --> 02:12:32,170
+Other researchers think that the holes could have
+
+1532
+02:12:32,220 --> 02:12:35,326
+been caused by bites, or by other kinds of infection.
+
+1533
+02:12:35,376 --> 02:12:40,251
+Still, the damage was real, and whatever caused it, it would have hurt.
+
+1534
+02:12:45,625 --> 02:12:49,592
+Another famous skeleton, called Stan, tells a similar story.
+
+1535
+02:12:49,642 --> 02:12:52,973
+Stan is one of the best-preserved specimens, found
+
+1536
+02:12:53,023 --> 02:12:56,355
+in South Dakota, and excavated in the early 1990s.
+
+1537
+02:12:56,405 --> 02:13:00,004
+It has a long list of injuries, including broken
+
+1538
+02:13:00,054 --> 02:13:03,804
+ribs, and a neck that had been damaged and healed.
+
+1539
+02:13:09,208 --> 02:13:14,078
+One of the most remarkable features is a hole in the back of Stan's skull.
+
+1540
+02:13:14,128 --> 02:13:18,402
+The hole is about the same size and shape as a Tyrannosaurus tooth.
+
+1541
+02:13:18,452 --> 02:13:22,949
+A study of the damage suggested that Stan was bitten in the head by another
+
+1542
+02:13:22,999 --> 02:13:27,557
+rex, and survived, because the bone around the wound shows signs of healing.
+
+1543
+02:13:32,958 --> 02:13:35,471
+It was a fight between two animals of the
+
+1544
+02:13:35,521 --> 02:13:38,158
+same species, each of them as big as a bus.
+
+1545
+02:13:38,208 --> 02:13:40,832
+That is the kind of thing that we only know about
+
+1546
+02:13:40,882 --> 02:13:43,507
+because the evidence was left behind in the bone.
+
+1547
+02:13:48,875 --> 02:13:51,819
+As we saw in the chapter on growth, the best
+
+1548
+02:13:51,869 --> 02:13:54,744
+estimates of lifespan come from bone rings.
+
+1549
+02:13:54,794 --> 02:13:57,998
+The oldest rexes known were about thirty years old.
+
+1550
+02:13:58,048 --> 02:14:03,297
+Sue died at twenty-eight, and a specimen called Trix was thirty or a little more.
+
+1551
+02:14:08,667 --> 02:14:11,870
+Most of the individuals studied were younger than that.
+
+1552
+02:14:11,920 --> 02:14:16,101
+It suggests that a rex that reached its late twenties was a fairly
+
+1553
+02:14:16,151 --> 02:14:20,267
+old animal, and that many died in their teens or early adulthood.
+
+1554
+02:14:20,317 --> 02:14:24,016
+That is typical of top predators, which have dangerous lives.
+
+1555
+02:14:29,417 --> 02:14:34,327
+There is one more type of evidence, and it is a surprising one.
+
+1556
+02:14:34,377 --> 02:14:38,900
+In 2000, a Tyrannosaurus was found in Montana, and its thigh
+
+1557
+02:14:38,950 --> 02:14:43,625
+bone had to be broken in the field, to fit it on a helicopter.
+
+1558
+02:14:43,675 --> 02:14:49,111
+It was known by its museum number, MOR 1125, and it was nicknamed B-rex.
+
+1559
+02:14:54,500 --> 02:14:58,907
+In 2005, Mary Schweitzer and colleagues looked inside the bone.
+
+1560
+02:14:58,957 --> 02:15:01,584
+They found a layer of special tissue,
+
+1561
+02:15:01,634 --> 02:15:05,057
+called medullary bone, lining the marrow cavity.
+
+1562
+02:15:10,458 --> 02:15:14,894
+Medullary bone is found in female birds, shortly before they lay eggs.
+
+1563
+02:15:14,944 --> 02:15:20,015
+It is a temporary store of calcium, that the female uses to make eggshells.
+
+1564
+02:15:20,065 --> 02:15:23,591
+Its presence in a dinosaur was strong evidence that this
+
+1565
+02:15:23,641 --> 02:15:28,317
+individual was a female, and was probably about to lay eggs when she died.
+
+1566
+02:15:33,708 --> 02:15:36,460
+It is one of the few cases where we can
+
+1567
+02:15:36,510 --> 02:15:39,837
+identify the sex of a dinosaur with confidence.
+
+1568
+02:15:39,887 --> 02:15:43,481
+It also reinforced the close link between dinosaurs and birds.
+
+1569
+02:15:48,875 --> 02:15:51,583
+There is one more question about a rex's world
+
+1570
+02:15:51,633 --> 02:15:54,820
+that you might not expect scientists to try to answer.
+
+1571
+02:15:54,870 --> 02:15:56,428
+How many were there?
+
+1572
+02:16:01,792 --> 02:16:06,461
+In 2021, a team led by Charles Marshall tried to calculate it.
+
+1573
+02:16:06,511 --> 02:16:11,364
+They combined what we know about the size of a rex's territory, its body
+
+1574
+02:16:11,414 --> 02:16:16,267
+mass, its lifespan, and the way that animal populations scale with size.
+
+1575
+02:16:16,317 --> 02:16:19,405
+Their central estimate was about twenty thousand
+
+1576
+02:16:19,455 --> 02:16:23,329
+adults alive at any one time, across the whole of its range.
+
+1577
+02:16:28,708 --> 02:16:32,323
+Over the roughly two million years that the species existed, they
+
+1578
+02:16:32,373 --> 02:16:36,325
+estimated that about two and a half billion individuals lived and died.
+
+1579
+02:16:36,375 --> 02:16:39,716
+The uncertainty is very large, and they said so.
+
+1580
+02:16:39,766 --> 02:16:43,534
+But it gives a sense of how rare the fossils are.
+
+1581
+02:16:48,875 --> 02:16:51,746
+Only a few dozen adult skeletons are known.
+
+1582
+02:16:51,796 --> 02:16:54,285
+By their calculation, that is about one in
+
+1583
+02:16:54,335 --> 02:16:57,005
+every eighty million animals that ever lived.
+
+1584
+02:16:57,055 --> 02:17:01,648
+Fossils are not a sample of life, they are a miracle of luck.
+
+1585
+02:17:07,000 --> 02:17:10,945
+So the picture is of an animal that grew up fast, lived for a few
+
+1586
+02:17:10,995 --> 02:17:15,248
+decades, and suffered the knocks, bites and infections of a hard life.
+
+1587
+02:17:15,298 --> 02:17:18,572
+It was the most powerful predator in its world, and
+
+1588
+02:17:18,622 --> 02:17:22,287
+yet it was a real animal, with a body that could be hurt.
+
+1589
+02:17:27,625 --> 02:17:31,723
+That is one of the reasons why we study fossils so closely.
+
+1590
+02:17:31,773 --> 02:17:35,056
+Each individual rex, every one of those skeletons in a
+
+1591
+02:17:35,106 --> 02:17:38,575
+museum, was a particular life, with a particular history.
+
+1592
+02:17:38,625 --> 02:17:41,678
+And in the bones, it is written down.
+
+1593
+02:17:47,000 --> 02:17:49,188
+Because it did not last.
+
+1594
+02:17:49,238 --> 02:17:52,666
+Sixty-six million years ago, something struck the Earth.
+
+1595
+02:18:06,000 --> 02:18:09,976
+Sixty-six million years ago, on an ordinary day, an object about ten
+
+1596
+02:18:10,026 --> 02:18:14,713
+kilometres across was moving at tens of kilometres per second towards the Earth.
+
+1597
+02:18:14,763 --> 02:18:19,489
+It was an asteroid, a lump of rock the size of a mountain.
+
+1598
+02:18:19,539 --> 02:18:23,633
+Nothing could have been done about it, and nothing noticed it.
+
+1599
+02:18:28,500 --> 02:18:31,832
+It struck what is now the Yucatán Peninsula, in
+
+1600
+02:18:31,882 --> 02:18:35,143
+Mexico, on the edge of a shallow tropical sea.
+
+1601
+02:18:35,193 --> 02:18:38,385
+The impact released energy that is hard to imagine, many
+
+1602
+02:18:38,435 --> 02:18:42,612
+thousands of times greater than all the world's nuclear weapons combined.
+
+1603
+02:18:42,662 --> 02:18:45,429
+And, in a geological instant, about three
+
+1604
+02:18:45,479 --> 02:18:48,658
+quarters of all the species on Earth were gone.
+
+1605
+02:19:20,542 --> 02:19:24,531
+The idea that an impact ended the dinosaurs is relatively new.
+
+1606
+02:19:24,581 --> 02:19:29,928
+It began in the 1970s, with a father and son, Luis and Walter Alvarez.
+
+1607
+02:19:29,978 --> 02:19:33,633
+Walter was a geologist, and he was studying a thin
+
+1608
+02:19:33,683 --> 02:19:37,264
+layer of clay in the hills near Gubbio, in Italy.
+
+1609
+02:19:42,167 --> 02:19:45,485
+The clay lay exactly between two kinds of limestone, one
+
+1610
+02:19:45,535 --> 02:19:48,372
+full of the fossils of tiny sea animals from the
+
+1611
+02:19:48,422 --> 02:19:52,582
+Cretaceous, the other nearly empty of them, from the following period.
+
+1612
+02:19:52,632 --> 02:19:56,701
+He wanted to know how long it had taken to be deposited.
+
+1613
+02:19:56,751 --> 02:20:00,577
+His father, a physicist, suggested a way to find out.
+
+1614
+02:20:05,458 --> 02:20:09,824
+They measured the amount of a rare metal in the clay, called iridium.
+
+1615
+02:20:09,874 --> 02:20:12,587
+Iridium is extremely rare in the Earth's crust,
+
+1616
+02:20:12,637 --> 02:20:15,703
+because it sank into the core when the planet formed.
+
+1617
+02:20:15,753 --> 02:20:18,481
+But it is much more common in asteroids.
+
+1618
+02:20:23,375 --> 02:20:25,616
+What they found was a shock.
+
+1619
+02:20:25,666 --> 02:20:28,057
+The clay layer held far more iridium than
+
+1620
+02:20:28,107 --> 02:20:31,450
+anything around it, about thirty times the normal amount.
+
+1621
+02:20:31,500 --> 02:20:35,069
+In 1980, they published the idea that it was dust from
+
+1622
+02:20:35,119 --> 02:20:38,689
+an asteroid, that had been blasted all over the world.
+
+1623
+02:20:43,583 --> 02:20:46,207
+At first, many scientists doubted it.
+
+1624
+02:20:46,257 --> 02:20:49,399
+But the same iridium layer was soon found at other
+
+1625
+02:20:49,449 --> 02:20:52,591
+sites, all around the world, always exactly at the
+
+1626
+02:20:52,641 --> 02:20:56,869
+boundary between the Cretaceous and the next period, the Paleogene.
+
+1627
+02:20:56,919 --> 02:21:02,190
+Then came more clues: grains of shocked quartz, which are only made by violent
+
+1628
+02:21:02,240 --> 02:21:08,058
+impacts, and tiny glass beads, which form when rock is melted and thrown into the air.
+
+1629
+02:21:39,958 --> 02:21:41,593
+That left one big problem.
+
+1630
+02:21:41,643 --> 02:21:43,019
+Where was the crater?
+
+1631
+02:21:43,069 --> 02:21:46,933
+It had to be big, and it had to be the right age.
+
+1632
+02:21:51,833 --> 02:21:56,953
+In fact, the first evidence for it had been found a decade earlier.
+
+1633
+02:21:57,003 --> 02:22:01,461
+In the late 1970s, the geophysicists Glen Penfield and Antonio Camargo,
+
+1634
+02:22:01,511 --> 02:22:05,905
+who were working for the Mexican state oil company, had mapped a huge,
+
+1635
+02:22:05,955 --> 02:22:10,477
+curved pattern in gravity and magnetic data, under the northern Yucatán.
+
+1636
+02:22:10,527 --> 02:22:13,379
+It was a ring, about one hundred and eighty
+
+1637
+02:22:13,429 --> 02:22:17,564
+kilometres across, buried beneath a kilometre of younger rock.
+
+1638
+02:22:22,458 --> 02:22:26,018
+The data were not widely published at the time.
+
+1639
+02:22:26,068 --> 02:22:29,781
+In 1990, Penfield met the geologist Alan Hildebrand, and
+
+1640
+02:22:29,831 --> 02:22:33,477
+the two connected the buried ring with the impact idea.
+
+1641
+02:22:33,527 --> 02:22:38,323
+The crater was named Chicxulub, after a small town near its centre.
+
+1642
+02:22:43,208 --> 02:22:46,246
+In 2016, scientists drilled into the crater's
+
+1643
+02:22:46,296 --> 02:22:49,677
+ring, under the sea, and brought up cores of rock.
+
+1644
+02:22:49,727 --> 02:22:53,354
+They found granite that had been blasted upwards from deep
+
+1645
+02:22:53,404 --> 02:22:57,095
+in the crust, and then covered with melted rock and debris.
+
+1646
+02:22:57,145 --> 02:22:59,957
+It confirmed what the models predicted, and the
+
+1647
+02:23:00,007 --> 02:23:03,549
+dating put the impact at about sixty-six million years ago.
+
+1648
+02:23:08,417 --> 02:23:12,683
+What would have happened, in the hours and years after the impact?
+
+1649
+02:23:12,733 --> 02:23:15,639
+Scientists have worked it out from the rocks, from
+
+1650
+02:23:15,689 --> 02:23:18,714
+computer models, and from the physics of explosions.
+
+1651
+02:23:23,583 --> 02:23:27,920
+In the first minutes, the impact would have thrown out a huge cloud of
+
+1652
+02:23:27,970 --> 02:23:32,557
+molten rock, which fell back, all across the continent, as burning debris.
+
+1653
+02:23:32,607 --> 02:23:35,123
+Earthquakes would have shaken the whole planet.
+
+1654
+02:23:40,000 --> 02:23:44,197
+Within hours, giant waves, much taller than any modern tsunami,
+
+1655
+02:23:44,247 --> 02:23:48,781
+would have swept around the Gulf of Mexico, and out into the oceans.
+
+1656
+02:23:48,831 --> 02:23:53,936
+Their deposits have been found in the rocks of Texas, Mexico, and elsewhere.
+
+1657
+02:23:58,833 --> 02:24:01,852
+Closer to the crater, the heat would have been
+
+1658
+02:24:01,902 --> 02:24:05,055
+intense, enough to start fires over a wide area.
+
+1659
+02:24:05,105 --> 02:24:08,842
+How far the fires spread across the world is still debated.
+
+1660
+02:24:08,892 --> 02:24:13,235
+But the effect over the next months and years was probably more important.
+
+1661
+02:24:18,083 --> 02:24:21,512
+The rock at the impact site was rich in sulphur.
+
+1662
+02:24:21,562 --> 02:24:25,010
+When it was vaporised, it formed a cloud of tiny droplets in
+
+1663
+02:24:25,060 --> 02:24:28,682
+the upper atmosphere, which reflected sunlight back into space.
+
+1664
+02:24:28,732 --> 02:24:31,254
+Dust and soot added to the gloom.
+
+1665
+02:24:36,083 --> 02:24:40,184
+For months, perhaps years, the world was dark and cold.
+
+1666
+02:24:40,234 --> 02:24:42,962
+Plants could not make food from sunlight.
+
+1667
+02:24:43,012 --> 02:24:48,224
+The temperature may have dropped by many degrees, and the sea became more acidic.
+
+1668
+02:24:53,083 --> 02:24:55,918
+When the plants failed, the herbivores starved.
+
+1669
+02:24:55,968 --> 02:24:58,803
+When the herbivores starved, the predators followed.
+
+1670
+02:24:58,853 --> 02:25:03,591
+It was a collapse of the whole food chain, from the bottom up.
+
+1671
+02:25:35,417 --> 02:25:38,258
+For Tyrannosaurus, the impact would have been
+
+1672
+02:25:38,308 --> 02:25:41,214
+terrible, although it was far from the crater.
+
+1673
+02:25:41,264 --> 02:25:44,682
+Hell Creek was more than three thousand kilometres away.
+
+1674
+02:25:44,732 --> 02:25:50,529
+But the same dust, darkness and cold would have reached it, within days or weeks.
+
+1675
+02:25:55,375 --> 02:25:58,437
+An eight-tonne predator needs an enormous amount of food.
+
+1676
+02:25:58,487 --> 02:26:03,506
+When the herbivores began to die, there would have been very little left to eat.
+
+1677
+02:26:03,556 --> 02:26:07,508
+It is likely that large animals were among the first to disappear.
+
+1678
+02:26:12,333 --> 02:26:15,198
+There is a remarkable site in North Dakota
+
+1679
+02:26:15,248 --> 02:26:18,390
+that may give us a glimpse of the first hours.
+
+1680
+02:26:18,440 --> 02:26:22,805
+It is called Tanis, and it lies in the Hell Creek Formation.
+
+1681
+02:26:22,855 --> 02:26:27,237
+In 2019, Robert DePalma and colleagues described a layer of fish, trees
+
+1682
+02:26:27,287 --> 02:26:31,856
+and debris, all piled together, with tiny glass beads in the fish's gills.
+
+1683
+02:26:36,708 --> 02:26:41,160
+They argued that it recorded the arrival of waves from the impact, a surge of
+
+1684
+02:26:41,210 --> 02:26:45,720
+water that travelled up an inland river, and buried everything within minutes.
+
+1685
+02:26:45,770 --> 02:26:48,194
+It has been a very controversial claim, and
+
+1686
+02:26:48,244 --> 02:26:51,243
+other scientists have challenged some of the details.
+
+1687
+02:26:51,293 --> 02:26:54,752
+But it shows how much research is still going on.
+
+1688
+02:27:26,583 --> 02:27:30,989
+There is another part of the story, and it is worth telling.
+
+1689
+02:27:31,039 --> 02:27:36,394
+Around the same time, huge volcanic eruptions were under way in what is now India.
+
+1690
+02:27:36,444 --> 02:27:40,391
+Over about a million years, they poured out lava, carbon dioxide
+
+1691
+02:27:40,441 --> 02:27:44,389
+and sulphur gas, and the main phases overlapped with the impact.
+
+1692
+02:27:49,250 --> 02:27:51,712
+They are called the Deccan Traps.
+
+1693
+02:27:51,762 --> 02:27:54,445
+Some scientists argued that the volcanoes,
+
+1694
+02:27:54,495 --> 02:27:57,307
+and not the asteroid, were the real killers.
+
+1695
+02:27:57,357 --> 02:27:59,819
+Others have argued for a combination.
+
+1696
+02:28:04,667 --> 02:28:08,053
+In 2020, a team led by Pincelli Hull examined the
+
+1697
+02:28:08,103 --> 02:28:12,050
+evidence from deep-sea cores, and from the fossil record.
+
+1698
+02:28:12,100 --> 02:28:16,742
+They found that the Deccan eruptions caused some warming, but that the major
+
+1699
+02:28:16,792 --> 02:28:21,744
+environmental changes, and the main extinction, matched the timing of the impact.
+
+1700
+02:28:21,794 --> 02:28:25,377
+Most scientists today agree that the impact was the decisive
+
+1701
+02:28:25,427 --> 02:28:29,314
+blow, though the volcanoes may have made ecosystems more fragile.
+
+1702
+02:28:34,167 --> 02:28:37,773
+The extinction was not only a story of the land.
+
+1703
+02:28:37,823 --> 02:28:41,542
+In the oceans, the great marine reptiles, the mosasaurs, which
+
+1704
+02:28:41,592 --> 02:28:45,372
+had been the top predators of the Cretaceous seas, disappeared.
+
+1705
+02:28:45,422 --> 02:28:48,028
+So did the ammonites, the coiled shellfish
+
+1706
+02:28:48,078 --> 02:28:51,126
+that had lived for hundreds of millions of years.
+
+1707
+02:28:55,958 --> 02:28:59,458
+The base of the ocean food chain was hit hard.
+
+1708
+02:28:59,508 --> 02:29:03,209
+Many of the tiny floating plants and animals, the plankton,
+
+1709
+02:29:03,259 --> 02:29:06,960
+which make up the foundation of marine food webs, died out.
+
+1710
+02:29:07,010 --> 02:29:09,691
+Their shells, preserved in the deep sea mud,
+
+1711
+02:29:09,741 --> 02:29:12,733
+are among the clearest records of the extinction.
+
+1712
+02:29:17,583 --> 02:29:22,011
+With the base of the food web gone, those above it could not last.
+
+1713
+02:29:22,061 --> 02:29:25,210
+It took millions of years for marine life to rebuild.
+
+1714
+02:29:25,260 --> 02:29:28,601
+And when it did, the oceans were full of animals that
+
+1715
+02:29:28,651 --> 02:29:32,247
+had been small, and obscure, in the age of the dinosaurs.
+
+1716
+02:30:04,083 --> 02:30:05,765
+Not everything died.
+
+1717
+02:30:05,815 --> 02:30:09,647
+Birds survived, as the descendants of small, feathered
+
+1718
+02:30:09,697 --> 02:30:13,960
+dinosaurs, and they are the only dinosaurs that exist today.
+
+1719
+02:30:14,010 --> 02:30:19,309
+Mammals survived, along with crocodilians, turtles, frogs, and many fish.
+
+1720
+02:30:24,167 --> 02:30:26,631
+The survivors had one thing in common.
+
+1721
+02:30:26,681 --> 02:30:29,781
+They were mostly small, and many of them could
+
+1722
+02:30:29,831 --> 02:30:33,821
+burrow, or hide in water, or live on seeds and dead matter.
+
+1723
+02:30:33,871 --> 02:30:36,632
+Those foods were available even in the dark.
+
+1724
+02:30:41,458 --> 02:30:45,908
+Within a few years, ferns spread across the burned and ruined landscape.
+
+1725
+02:30:45,958 --> 02:30:49,134
+In the rocks of that age, there is a spike
+
+1726
+02:30:49,184 --> 02:30:52,514
+in fern spores, just above the impact layer.
+
+1727
+02:30:52,564 --> 02:30:54,269
+Life was already recovering.
+
+1728
+02:30:59,125 --> 02:31:03,404
+It is worth thinking about how close this was to a coin toss.
+
+1729
+02:31:03,454 --> 02:31:07,016
+The asteroid landed in shallow sea, rich in sulphur-bearing rock.
+
+1730
+02:31:07,066 --> 02:31:10,381
+A little to one side, in the deep ocean, or in a
+
+1731
+02:31:10,431 --> 02:31:14,868
+different kind of rock, the effects might have been much milder.
+
+1732
+02:31:19,708 --> 02:31:24,867
+Without the impact, the dinosaurs might have continued for millions of years.
+
+1733
+02:31:24,917 --> 02:31:28,377
+Tyrannosaurus might have evolved into something even larger.
+
+1734
+02:31:28,427 --> 02:31:33,807
+And mammals, which were still small, might never have had their chance.
+
+1735
+02:31:38,667 --> 02:31:42,223
+That is why this event matters so much, even for us.
+
+1736
+02:31:42,273 --> 02:31:44,287
+We are here because of it.
+
+1737
+02:31:49,125 --> 02:31:53,138
+And now, how do paleontologists actually dig up a king?
+
+1738
+02:32:06,000 --> 02:32:08,824
+Everything in this film began with a person
+
+1739
+02:32:08,874 --> 02:32:12,099
+walking across a hillside, looking at the ground.
+
+1740
+02:32:12,149 --> 02:32:14,986
+There is no machine that finds dinosaurs.
+
+1741
+02:32:15,036 --> 02:32:16,855
+There is no shortcut.
+
+1742
+02:32:16,905 --> 02:32:20,027
+It is slow, hot, and often disappointing, and
+
+1743
+02:32:20,077 --> 02:32:23,411
+every skeleton in every museum started this way.
+
+1744
+02:32:52,917 --> 02:32:57,396
+In the Hell Creek badlands, the rock is eroding all the time.
+
+1745
+02:32:57,446 --> 02:33:00,098
+Wind and rain wear it away, and every
+
+1746
+02:33:00,148 --> 02:33:03,531
+season some new bone is exposed on the surface.
+
+1747
+02:33:03,581 --> 02:33:06,082
+Paleontologists walk the slopes, with their
+
+1748
+02:33:06,132 --> 02:33:08,574
+eyes on the ground, looking for fragments.
+
+1749
+02:33:13,083 --> 02:33:15,602
+These bits of broken bone, scattered downhill
+
+1750
+02:33:15,652 --> 02:33:18,341
+from where they weathered out, are called float.
+
+1751
+02:33:18,391 --> 02:33:21,472
+A good prospector follows the float uphill, tracing
+
+1752
+02:33:21,522 --> 02:33:24,848
+the scatter back to its source, like a trail of crumbs.
+
+1753
+02:33:24,898 --> 02:33:28,776
+Where the fragments stop, the bone is still in the rock.
+
+1754
+02:33:33,292 --> 02:33:35,394
+Then comes the first test.
+
+1755
+02:33:35,444 --> 02:33:41,785
+Is it a dinosaur, or just a piece of a tree, a turtle, or a crocodile?
+
+1756
+02:33:41,835 --> 02:33:44,798
+Is it a Tyrannosaurus, or a Triceratops?
+
+1757
+02:33:44,848 --> 02:33:48,678
+The answers come from tiny clues: the texture of
+
+1758
+02:33:48,728 --> 02:33:53,044
+the bone, the shape of a fragment, a tooth, or a claw.
+
+1759
+02:34:22,542 --> 02:34:25,584
+Once something promising is found, the excavation starts.
+
+1760
+02:34:25,634 --> 02:34:29,946
+It begins with permission, because much of the land is privately owned,
+
+1761
+02:34:29,996 --> 02:34:34,247
+or managed by public agencies, and fossils on it are protected by law.
+
+1762
+02:34:34,297 --> 02:34:37,602
+Then the team sets up a grid, and begins to
+
+1763
+02:34:37,652 --> 02:34:41,502
+remove the rock above the bone, a layer at a time.
+
+1764
+02:34:46,000 --> 02:34:49,303
+Heavy digging is done with picks and shovels, and
+
+1765
+02:34:49,353 --> 02:34:53,820
+sometimes with jackhammers, until the team is close to the fossil.
+
+1766
+02:34:53,870 --> 02:34:56,073
+Then the tools get smaller.
+
+1767
+02:34:56,123 --> 02:35:00,892
+Hand picks, chisels, awls, and brushes, and finally dental tools.
+
+1768
+02:35:05,417 --> 02:35:09,905
+Every bone is mapped, photographed, and measured before it is moved.
+
+1769
+02:35:09,955 --> 02:35:12,058
+The position tells a story.
+
+1770
+02:35:12,108 --> 02:35:14,542
+Which way is the skull facing?
+
+1771
+02:35:14,592 --> 02:35:18,219
+Are the bones jumbled, or in their natural order?
+
+1772
+02:35:18,269 --> 02:35:21,896
+Are there tooth marks, or other animals' bones nearby?
+
+1773
+02:35:26,417 --> 02:35:29,686
+That context is as important as the bone itself.
+
+1774
+02:35:29,736 --> 02:35:32,725
+Once a bone is taken out of the ground, the
+
+1775
+02:35:32,775 --> 02:35:37,177
+information about where it lay is gone, unless it was recorded.
+
+1776
+02:35:37,227 --> 02:35:39,864
+This is why paleontologists work so slowly.
+
+1777
+02:36:09,375 --> 02:36:11,583
+Fossil bone can be very fragile.
+
+1778
+02:36:11,633 --> 02:36:16,128
+After millions of years in the ground, it may crumble at a touch.
+
+1779
+02:36:16,178 --> 02:36:20,252
+So, before it can be moved, it has to be protected.
+
+1780
+02:36:24,750 --> 02:36:29,424
+First, the exposed bone is hardened with a glue, soaked into the cracks.
+
+1781
+02:36:29,474 --> 02:36:34,568
+Then it is covered with wet paper or foil, to stop the plaster from sticking.
+
+1782
+02:36:34,618 --> 02:36:38,991
+Strips of burlap, soaked in wet plaster, are laid over the top.
+
+1783
+02:36:43,500 --> 02:36:46,814
+When the plaster sets, it becomes a rigid shell.
+
+1784
+02:36:46,864 --> 02:36:49,879
+The block of rock and bone is then undercut, and
+
+1785
+02:36:49,929 --> 02:36:53,391
+carefully rolled over, and the bottom is plastered too.
+
+1786
+02:36:53,441 --> 02:36:55,967
+The result is called a field jacket.
+
+1787
+02:37:00,458 --> 02:37:04,435
+Jackets can weigh hundreds of kilograms, or even tonnes.
+
+1788
+02:37:04,485 --> 02:37:08,825
+Large ones are moved on sledges, or lifted by crane.
+
+1789
+02:37:08,875 --> 02:37:13,160
+In a few remote places, they have been moved by helicopter,
+
+1790
+02:37:13,210 --> 02:37:17,422
+as happened with the Tyrannosaurus known as B-rex in 2000.
+
+1791
+02:37:21,917 --> 02:37:26,317
+At the museum, the jackets are opened in the preparation laboratory.
+
+1792
+02:37:26,367 --> 02:37:31,651
+The work is done by specialists, called preparators, who are very patient people.
+
+1793
+02:37:31,701 --> 02:37:35,573
+They use needles, and air-powered pens, a little like a
+
+1794
+02:37:35,623 --> 02:37:39,566
+tiny jackhammer, to chip away the rock around each bone.
+
+1795
+02:37:44,083 --> 02:37:47,984
+They work under a microscope, sometimes one grain at a time.
+
+1796
+02:37:48,034 --> 02:37:51,497
+When a crack appears, they fill it with glue, and
+
+1797
+02:37:51,547 --> 02:37:55,010
+when a bone is broken, they put it back together.
+
+1798
+02:37:55,060 --> 02:38:00,046
+A single large skull can take months, and a full skeleton, thousands of hours.
+
+1799
+02:38:04,542 --> 02:38:07,534
+Sue's preparation took years, and it was done in
+
+1800
+02:38:07,584 --> 02:38:11,210
+public, with visitors looking through a window at the lab.
+
+1801
+02:38:11,260 --> 02:38:13,857
+That was unusual at the time, and it helped
+
+1802
+02:38:13,907 --> 02:38:16,504
+make the Field Museum's tyrannosaur famous.
+
+1803
+02:38:21,000 --> 02:38:25,381
+Once the bones are clean, they are measured, studied and described.
+
+1804
+02:38:25,431 --> 02:38:28,690
+Some are moulded and cast, so that other museums can mount
+
+1805
+02:38:28,740 --> 02:38:32,399
+copies, and researchers can compare specimens without travelling.
+
+1806
+02:38:32,449 --> 02:38:35,523
+Some are used in the mount that visitors see,
+
+1807
+02:38:35,573 --> 02:38:38,577
+and others are kept in drawers for research.
+
+1808
+02:39:08,083 --> 02:39:12,769
+The bones can now be studied in ways that early paleontologists could not imagine.
+
+1809
+02:39:12,819 --> 02:39:16,626
+Medical CT scanners can look inside a skull without breaking
+
+1810
+02:39:16,676 --> 02:39:20,805
+it, and show the sinuses, the nerves, and the shape of the brain.
+
+1811
+02:39:20,855 --> 02:39:25,235
+That is how we know about the inner ear and the olfactory bulbs.
+
+1812
+02:39:29,750 --> 02:39:32,718
+Thin slices of bone, under a microscope, reveal
+
+1813
+02:39:32,768 --> 02:39:36,056
+the growth rings that tell us how old an animal was.
+
+1814
+02:39:36,106 --> 02:39:38,555
+Chemical analysis of the teeth shows what
+
+1815
+02:39:38,605 --> 02:39:41,358
+the animal ate, and what the climate was like.
+
+1816
+02:39:41,408 --> 02:39:46,074
+Computers can run models of the skull, and of the whole animal in motion.
+
+1817
+02:39:50,583 --> 02:39:53,886
+Surface scanning, called photogrammetry, can make a perfect
+
+1818
+02:39:53,936 --> 02:39:57,523
+three-dimensional copy of a fossil from hundreds of photographs.
+
+1819
+02:39:57,573 --> 02:40:01,958
+Those digital copies can be shared with anyone in the world.
+
+1820
+02:40:02,008 --> 02:40:06,251
+It has made research faster, and the science more open.
+
+1821
+02:40:35,750 --> 02:40:39,846
+And then, there is the most surprising result of all.
+
+1822
+02:40:39,896 --> 02:40:43,649
+In 2000, the B-rex skeleton was excavated in Montana.
+
+1823
+02:40:43,699 --> 02:40:47,007
+Mary Schweitzer, a paleontologist, dissolved a
+
+1824
+02:40:47,057 --> 02:40:50,948
+small piece of its leg bone in weak acid, to study it.
+
+1825
+02:40:55,458 --> 02:40:58,465
+What was left was not what she expected.
+
+1826
+02:40:58,515 --> 02:41:03,389
+It was soft, flexible, and stretchy, and it looked like blood vessels.
+
+1827
+02:41:03,439 --> 02:41:06,768
+There were tiny structures inside that looked like cells.
+
+1828
+02:41:11,292 --> 02:41:13,991
+In 2007, her team reported that they had
+
+1829
+02:41:14,041 --> 02:41:17,839
+recovered fragments of protein, collagen, from the bone.
+
+1830
+02:41:17,889 --> 02:41:22,111
+The sequences were closest to those of birds, such as chickens and
+
+1831
+02:41:22,161 --> 02:41:26,966
+ostriches, which fits the idea that birds are the descendants of dinosaurs.
+
+1832
+02:41:31,458 --> 02:41:35,147
+It was a bombshell, and not everyone accepted it.
+
+1833
+02:41:35,197 --> 02:41:39,249
+Some scientists argued that the soft material might be the remains
+
+1834
+02:41:39,299 --> 02:41:43,600
+of bacteria that had moved into the bone, rather than original tissue.
+
+1835
+02:41:43,650 --> 02:41:46,730
+Further work has supported the idea that at least some
+
+1836
+02:41:46,780 --> 02:41:50,033
+original molecules can survive, under unusual conditions.
+
+1837
+02:41:54,542 --> 02:41:58,381
+How a molecule could last sixty-six million years is still unclear.
+
+1838
+02:41:58,431 --> 02:42:01,959
+It is one of the active puzzles of the field.
+
+1839
+02:42:02,009 --> 02:42:04,522
+And it is a good example of how even the
+
+1840
+02:42:04,572 --> 02:42:07,404
+best-studied fossil can still hold surprises.
+
+1841
+02:42:11,917 --> 02:42:17,179
+How do we know that a Tyrannosaurus is sixty-eight to sixty-six million years old?
+
+1842
+02:42:17,229 --> 02:42:21,668
+Not from the bone itself, but from the rocks around it.
+
+1843
+02:42:26,167 --> 02:42:29,097
+Volcanic ash layers in the Hell Creek Formation contain
+
+1844
+02:42:29,147 --> 02:42:32,564
+minerals that can be dated by the decay of radioactive elements.
+
+1845
+02:42:32,614 --> 02:42:36,028
+The ash gives an age for the layer, and the bones
+
+1846
+02:42:36,078 --> 02:42:39,492
+above or below it can be placed in that sequence.
+
+1847
+02:42:39,542 --> 02:42:42,326
+The famous boundary clay with its iridium is the
+
+1848
+02:42:42,376 --> 02:42:45,220
+final marker, just above the last dinosaur bones.
+
+1849
+02:42:49,708 --> 02:42:53,533
+And now, a look at some of the individual animals themselves.
+
+1850
+02:43:06,000 --> 02:43:10,697
+Behind every fact in this film is a specific animal, with a specific story.
+
+1851
+02:43:10,747 --> 02:43:14,972
+Some of those animals are now almost as famous as the species itself.
+
+1852
+02:43:15,022 --> 02:43:17,479
+Let us meet a few of them.
+
+1853
+02:43:22,667 --> 02:43:25,518
+They are scattered across the northern plains, from
+
+1854
+02:43:25,568 --> 02:43:28,987
+Saskatchewan in Canada, down through Montana and the Dakotas.
+
+1855
+02:43:29,037 --> 02:43:32,172
+Each one was found by a different person, in
+
+1856
+02:43:32,222 --> 02:43:35,358
+a different year, in the same ancient rocks.
+
+1857
+02:44:07,542 --> 02:44:10,006
+The most famous of all is Sue.
+
+1858
+02:44:10,056 --> 02:44:14,351
+She was found on the twelfth of August, 1990, by a fossil hunter named Susan
+
+1859
+02:44:14,401 --> 02:44:19,440
+Hendrickson, who was working with a commercial fossil company, the Black Hills Institute.
+
+1860
+02:44:19,490 --> 02:44:24,793
+It was the last day of the season, and the team's truck had a flat tyre.
+
+1861
+02:44:29,958 --> 02:44:33,647
+Hendrickson went for a walk, and found small pieces of
+
+1862
+02:44:33,697 --> 02:44:37,594
+bone at the foot of a cliff, near Faith, in South Dakota.
+
+1863
+02:44:37,644 --> 02:44:43,761
+Above them, in the rock, were the ends of huge vertebrae, and a part of a rib.
+
+1864
+02:44:43,811 --> 02:44:47,133
+It was a Tyrannosaurus, and it was almost complete.
+
+1865
+02:44:52,292 --> 02:44:57,019
+More than ninety per cent of the skeleton was recovered, a record at the time.
+
+1866
+02:44:57,069 --> 02:44:59,840
+It included the whole skull, with its teeth.
+
+1867
+02:44:59,890 --> 02:45:04,785
+It showed, for the first time, the shape of nearly every part of the animal.
+
+1868
+02:45:09,958 --> 02:45:12,321
+The legal story was a mess.
+
+1869
+02:45:12,371 --> 02:45:15,838
+The skeleton was on land that was held in trust for a
+
+1870
+02:45:15,888 --> 02:45:19,753
+Native American rancher, and the rancher claimed the bones.
+
+1871
+02:45:19,803 --> 02:45:22,954
+In 1992, federal agents seized the fossil from the
+
+1872
+02:45:23,004 --> 02:45:26,412
+Black Hills Institute, and a long court case followed.
+
+1873
+02:45:31,583 --> 02:45:36,507
+In the end, the court decided that the fossil belonged to the landowner.
+
+1874
+02:45:36,557 --> 02:45:41,350
+It was put up for auction, in New York, in October 1997.
+
+1875
+02:45:41,400 --> 02:45:44,999
+The Field Museum in Chicago bought it for about eight million
+
+1876
+02:45:45,049 --> 02:45:48,827
+dollars, with help from donors, including McDonald's and Disney.
+
+1877
+02:45:54,000 --> 02:45:58,324
+It was a record price for a fossil at the time, and it launched a debate
+
+1878
+02:45:58,374 --> 02:46:03,063
+about whether fossils belong in museums or in the hands of private collectors.
+
+1879
+02:46:03,113 --> 02:46:05,740
+Today, Sue is on display in Chicago, and is
+
+1880
+02:46:05,790 --> 02:46:08,542
+studied by researchers from around the world.
+
+1881
+02:46:40,708 --> 02:46:43,735
+Stan was found in 1987, in South Dakota,
+
+1882
+02:46:43,785 --> 02:46:47,119
+by an amateur collector named Stan Sacrison.
+
+1883
+02:46:47,169 --> 02:46:52,850
+The skeleton, which is about seventy per cent complete, includes a superb skull.
+
+1884
+02:46:52,900 --> 02:46:57,846
+It is catalogued as BHI 3033, and it has been moulded and cast
+
+1885
+02:46:57,896 --> 02:47:03,326
+many times, so copies of Stan stand in museums all around the world.
+
+1886
+02:47:08,500 --> 02:47:12,853
+As we saw, it is also a record of a hard life.
+
+1887
+02:47:12,903 --> 02:47:15,711
+It has an abundance of injuries, including a
+
+1888
+02:47:15,761 --> 02:47:18,504
+hole in its skull from another rex's tooth.
+
+1889
+02:47:18,554 --> 02:47:23,140
+In 2020, the original skeleton was sold at auction in New York, for almost
+
+1890
+02:47:23,190 --> 02:47:28,278
+thirty-two million dollars, the highest price ever paid for a fossil at that time.
+
+1891
+02:47:33,417 --> 02:47:38,571
+Scotty, or RSM P2523.8, was found in Saskatchewan in 1991.
+
+1892
+02:47:38,621 --> 02:47:41,930
+The discoverer was a local school principal,
+
+1893
+02:47:41,980 --> 02:47:45,824
+Robert Gebhardt, who was out walking with visitors.
+
+1894
+02:47:45,874 --> 02:47:52,011
+It took years to excavate, because the bones were embedded in hard sandstone.
+
+1895
+02:47:57,125 --> 02:48:00,399
+When the skeleton was studied in detail, in 2019,
+
+1896
+02:48:00,449 --> 02:48:04,266
+researchers estimated that it weighed almost nine tonnes.
+
+1897
+02:48:04,316 --> 02:48:07,733
+That would make it the heaviest Tyrannosaurus known.
+
+1898
+02:48:07,783 --> 02:48:13,026
+Growth rings in the bones suggested that it was around thirty years old.
+
+1899
+02:48:18,167 --> 02:48:21,802
+It is displayed at the Royal Saskatchewan Museum, in Regina.
+
+1900
+02:48:21,852 --> 02:48:24,649
+The name comes from a bottle of Scotch whisky,
+
+1901
+02:48:24,699 --> 02:48:27,619
+that the team opened to celebrate the discovery.
+
+1902
+02:48:59,750 --> 02:49:02,115
+Trix is one of the most complete adult
+
+1903
+02:49:02,165 --> 02:49:05,101
+skeletons known, and is now in the Netherlands.
+
+1904
+02:49:05,151 --> 02:49:08,421
+It was found in Montana in 2013, and bought by the
+
+1905
+02:49:08,471 --> 02:49:11,874
+Naturalis museum in Leiden, with the help of donors.
+
+1906
+02:49:11,924 --> 02:49:16,977
+It is about thirty years old, which makes it one of the oldest rexes known.
+
+1907
+02:49:22,125 --> 02:49:25,678
+Studies of Trix have revealed a lot about disease and injury.
+
+1908
+02:49:25,728 --> 02:49:30,493
+There are signs of infection, broken ribs, and a possible wound to the jaw.
+
+1909
+02:49:30,543 --> 02:49:33,520
+That is the kind of life you would expect.
+
+1910
+02:50:05,667 --> 02:50:09,120
+In 1988, a rancher named Kathy Wankel, looking along a
+
+1911
+02:50:09,170 --> 02:50:13,531
+hillside in Montana, found a piece of bone sticking out of the rock.
+
+1912
+02:50:13,581 --> 02:50:17,090
+It was part of a Tyrannosaurus, and it turned out to
+
+1913
+02:50:17,140 --> 02:50:21,265
+include a complete pair of arms, which were rare at the time.
+
+1914
+02:50:21,315 --> 02:50:25,518
+She took it to Jack Horner at the Museum of the Rockies, and the dig
+
+1915
+02:50:25,568 --> 02:50:30,022
+that followed produced one of the most important skeletons in the field.
+
+1916
+02:50:35,167 --> 02:50:38,896
+The specimen later toured the United States, and spent years at the
+
+1917
+02:50:38,946 --> 02:50:43,633
+Smithsonian's National Museum of Natural History, where millions of visitors saw it.
+
+1918
+02:50:43,683 --> 02:50:46,672
+It was a reminder that a world-class fossil
+
+1919
+02:50:46,722 --> 02:50:49,853
+can be found by an ordinary person on a walk.
+
+1920
+02:50:55,000 --> 02:50:57,290
+These animals are all very different.
+
+1921
+02:50:57,340 --> 02:51:01,080
+They were found by professionals and by amateurs, on public
+
+1922
+02:51:01,130 --> 02:51:04,998
+land and on private land, in the United States and in Canada.
+
+1923
+02:51:05,048 --> 02:51:07,651
+But they have one thing in common.
+
+1924
+02:51:12,792 --> 02:51:15,754
+Each one is a window onto a real life.
+
+1925
+02:51:15,804 --> 02:51:19,097
+We can see how big it grew, how old it was,
+
+1926
+02:51:19,147 --> 02:51:22,440
+how it was hurt, and sometimes how it died.
+
+1927
+02:51:22,490 --> 02:51:25,625
+Without them, everything in this film would be speculation.
+
+1928
+02:51:30,750 --> 02:51:32,884
+And the supply is not endless.
+
+1929
+02:51:32,934 --> 02:51:36,481
+Every year, the badlands erode a little more, and some of the
+
+1930
+02:51:36,531 --> 02:51:40,078
+next generation of discoveries are being lost to the weather.
+
+1931
+02:51:40,128 --> 02:51:43,718
+That is why the work of finding them is still urgent.
+
+1932
+02:51:48,833 --> 02:51:52,884
+After the facts and the debates, what are the biggest open questions?
+
+1933
+02:52:06,000 --> 02:52:08,463
+We have covered a lot of ground.
+
+1934
+02:52:08,513 --> 02:52:11,816
+Where tyrannosaurs came from, what Tyrannosaurus was
+
+1935
+02:52:11,866 --> 02:52:15,233
+built like, how it bit, how it grew, and how it died.
+
+1936
+02:52:15,283 --> 02:52:19,816
+But the most honest way to end is with what we do not know.
+
+1937
+02:52:51,125 --> 02:52:55,713
+It is the question every child asks, and it has no answer.
+
+1938
+02:52:55,763 --> 02:52:59,419
+Sound does not fossilise, and the soft parts that
+
+1939
+02:52:59,469 --> 02:53:03,048
+make it, the throat and the voice box, rot away.
+
+1940
+02:53:03,098 --> 02:53:05,713
+In the films, a Tyrannosaurus roars.
+
+1941
+02:53:10,000 --> 02:53:13,941
+But the living animals closest to dinosaurs are birds and
+
+1942
+02:53:13,991 --> 02:53:18,702
+crocodilians, and neither of them roars in the way that a lion does.
+
+1943
+02:53:18,752 --> 02:53:23,016
+Crocodilians produce deep rumbles and bellows, and some birds, such
+
+1944
+02:53:23,066 --> 02:53:27,524
+as ostriches and emus, make low booming calls with their beaks closed.
+
+1945
+02:53:27,574 --> 02:53:31,487
+Some paleontologists have suggested that large dinosaurs may
+
+1946
+02:53:31,537 --> 02:53:35,648
+have made similar sounds, deep, low, and felt as much as heard.
+
+1947
+02:53:39,958 --> 02:53:45,484
+That would fit the inner ear we saw earlier, which was tuned to low-frequency sound.
+
+1948
+02:53:45,534 --> 02:53:49,755
+It is only a hypothesis, but it is a plausible one.
+
+1949
+02:53:49,805 --> 02:53:53,326
+The real Tyrannosaurus may have been less like a lion,
+
+1950
+02:53:53,376 --> 02:53:56,830
+and more like a very large, very frightening ostrich.
+
+1951
+02:54:01,125 --> 02:54:07,149
+Another question is whether Tyrannosaurus rex was one species, or several.
+
+1952
+02:54:07,199 --> 02:54:12,662
+In 2022, a team led by Gregory Paul argued that the skeletons of
+
+1953
+02:54:12,712 --> 02:54:17,658
+big Tyrannosaurus, from different layers of the Hell Creek
+
+1954
+02:54:17,708 --> 02:54:23,516
+Formation, showed enough differences to be split into three species.
+
+1955
+02:54:23,566 --> 02:54:28,940
+They proposed Tyrannosaurus rex, Tyrannosaurus imperator, and Tyrannosaurus regina.
+
+1956
+02:54:33,250 --> 02:54:36,196
+The proposal was rejected by many other experts, who
+
+1957
+02:54:36,246 --> 02:54:39,308
+argued that the differences were just normal variation
+
+1958
+02:54:39,358 --> 02:54:43,226
+within one species, between individuals of different ages and sexes.
+
+1959
+02:54:43,276 --> 02:54:46,300
+It is a classic argument, and it can only be
+
+1960
+02:54:46,350 --> 02:54:50,213
+settled with more fossils, and more careful measurement.
+
+1961
+02:54:50,263 --> 02:54:54,635
+For now, the standard view is that there was one species.
+
+1962
+02:54:58,917 --> 02:55:00,934
+And then there is Nanotyrannus.
+
+1963
+02:55:00,984 --> 02:55:06,132
+We saw that the debate has taken an unexpected turn, with evidence that an animal
+
+1964
+02:55:06,182 --> 02:55:11,652
+once thought to be a teenage rex might in fact have been a separate, smaller predator.
+
+1965
+02:55:11,702 --> 02:55:16,136
+If so, Hell Creek had a richer tyrannosaur community than anyone expected.
+
+1966
+02:55:20,417 --> 02:55:22,937
+But the case is not closed.
+
+1967
+02:55:22,987 --> 02:55:27,975
+More skeletons, more growth studies, and more careful comparisons will settle it.
+
+1968
+02:55:28,025 --> 02:55:30,702
+Each new specimen of a small tyrannosaur
+
+1969
+02:55:30,752 --> 02:55:33,973
+from Hell Creek is now a major scientific event.
+
+1970
+02:56:05,292 --> 02:56:07,424
+There are many other open questions.
+
+1971
+02:56:07,474 --> 02:56:12,865
+How did a rex reproduce, and how did it care for its young, if at all?
+
+1972
+02:56:12,915 --> 02:56:17,142
+What colour was it, and what was on its skin, besides scales?
+
+1973
+02:56:21,458 --> 02:56:23,537
+Did it live in family groups?
+
+1974
+02:56:23,587 --> 02:56:28,391
+How did it hunt in practice, and how much of its food came from carcasses?
+
+1975
+02:56:28,441 --> 02:56:31,825
+How fast could it really move, when it had to?
+
+1976
+02:56:36,083 --> 02:56:38,070
+And what were the arms for?
+
+1977
+02:56:38,120 --> 02:56:40,106
+We know that they were strong.
+
+1978
+02:56:40,156 --> 02:56:42,957
+We have no confident answer for what they did.
+
+1979
+02:56:47,208 --> 02:56:48,834
+How intelligent was it?
+
+1980
+02:56:48,884 --> 02:56:53,202
+The brain was bigger than that of most reptiles, but we cannot say how
+
+1981
+02:56:53,252 --> 02:56:57,882
+its cells were organised, and the debate over neuron counts is still alive.
+
+1982
+02:57:02,125 --> 02:57:04,888
+Some people ask why we should care about an
+
+1983
+02:57:04,938 --> 02:57:08,420
+animal that has been dead for sixty-six million years.
+
+1984
+02:57:08,470 --> 02:57:14,179
+The answer, I think, is that Tyrannosaurus is a training ground for how to think.
+
+1985
+02:57:18,417 --> 02:57:21,701
+Everything we have said in this film started with
+
+1986
+02:57:21,751 --> 02:57:25,172
+a single, damaged bone, or a footprint, or a tooth.
+
+1987
+02:57:25,222 --> 02:57:27,872
+Someone looked at it carefully, measured it,
+
+1988
+02:57:27,922 --> 02:57:31,062
+compared it with something living, and made a claim.
+
+1989
+02:57:31,112 --> 02:57:35,060
+Then somebody else tested the claim, and often found it wanting.
+
+1990
+02:57:39,333 --> 02:57:41,483
+That is how science works.
+
+1991
+02:57:41,533 --> 02:57:47,677
+It does not hand down answers, it builds them, and tests them, and revises them.
+
+1992
+02:57:47,727 --> 02:57:51,659
+The picture of Tyrannosaurus has changed a great deal in a hundred
+
+1993
+02:57:51,709 --> 02:57:55,460
+and twenty years, from an upright tail-dragger to a horizontal,
+
+1994
+02:57:55,510 --> 02:57:59,623
+bone-crushing walker with excellent senses, and it is still changing.
+
+1995
+02:58:03,875 --> 02:58:08,513
+It also reminds us how rare, and how lucky, our knowledge is.
+
+1996
+02:58:08,563 --> 02:58:12,052
+A few dozen skeletons, out of billions of animals.
+
+1997
+02:58:12,102 --> 02:58:15,756
+Every year, in the Hell Creek badlands, rain and wind
+
+1998
+02:58:15,806 --> 02:58:20,439
+uncover a little more, and every year a few more people go looking.
+
+1999
+02:58:24,708 --> 02:58:27,812
+And behind it all, there is the ending.
+
+2000
+02:58:27,862 --> 02:58:31,903
+A world of enormous animals, wiped out in a geological instant.
+
+2001
+02:58:31,953 --> 02:58:36,993
+Everything we are, as mammals, came after that ending, and because of it.
+
+2002
+02:58:41,250 --> 02:58:45,437
+The birds that visit our gardens are the last of the dinosaurs.
+
+2003
+02:58:45,487 --> 02:58:48,780
+In their skeletons, their feathers, and their eggs,
+
+2004
+02:58:48,830 --> 02:58:52,123
+the story of the tyrant lizard king is still alive.
+
+2005
+02:58:52,173 --> 02:58:54,790
+It is a small piece of consolation.
+
+2006
+02:58:59,042 --> 02:59:01,896
+The rocks of Hell Creek are still there.
+
+2007
+02:59:01,946 --> 02:59:04,494
+The wind still blows across the clay.
+
+2008
+02:59:04,544 --> 02:59:07,692
+And somewhere, in a hillside, under the sun, there is
+
+2009
+02:59:07,742 --> 02:59:11,494
+almost certainly another skeleton, waiting for someone to look.
+
+2010
+02:59:15,750 --> 02:59:18,040
+Thank you for watching this film.
+
+2011
+02:59:18,090 --> 02:59:20,297
+If you enjoyed it, please subscribe to
+
+2012
+02:59:20,347 --> 02:59:23,563
+Chronorae, for more journeys through evidence and time.
+
+2013
+02:59:27,833 --> 02:59:30,265
+Image credits are listed in the description.
+
+2014
+02:59:30,315 --> 02:59:33,812
+And the scientists whose work is described in this film are
+
+2015
+02:59:33,862 --> 02:59:37,300
+far too numerous to name, but their papers are all public.
+
+2016
+02:59:37,350 --> 02:59:41,708
+I encourage you to read them, and to follow the evidence for yourself.
+
+2017
+02:59:45,958 --> 02:59:47,728
+Subscribe for more.
+

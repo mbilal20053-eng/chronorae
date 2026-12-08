@@ -1,0 +1,96 @@
+@title CHAPTER TWELVE | Lifespan, Injuries, Disease
+@pool skeleton_full
+A skeleton is more than a shape.
+It is also a medical record.
+Every break, every infection, every bite, leaves a mark in the bone, and the marks can be read, centuries or millions of years later.
+@pool field
+Tyrannosaurus skeletons, it turns out, are full of such marks.
+Together they tell us that the life of a rex was not easy.
+It was long for a dinosaur, but it was hard.
+@title SUE'S MEDICAL HISTORY
+@interlude 20|skeleton_full
+@pool skeleton_full
+Sue is the best-studied example.
+When the skeleton was prepared at the Field Museum, the researchers found that the bones carried a whole catalogue of injuries.
+@pool field
+Several of the ribs on one side had broken, and healed.
+Tail vertebrae showed damage, and one of the bones of the lower leg had been fractured and had mended.
+There was damage to the face, and to an arm.
+@pool skull_trex
+Some of those injuries may have come from fights with other rexes, and some from prey that fought back.
+Others may have come from a fall, or from a collision with another animal.
+The healed bone tells us that Sue survived each of them.
+@pool skull_trex
+The skull also shows holes in the lower jaw, with smooth edges, which suggests an infection.
+In 2009, a team led by Ewan Wolff compared such holes in a group of tyrannosaur skulls with the lesions caused by a parasite that infects modern birds, which gives them a disease called trichomonosis.
+They proposed that Sue and many others may have suffered from a similar illness, which made it painful to eat.
+@pool skull_trex
+It is an interesting idea, and it is not accepted by everyone.
+Other researchers think that the holes could have been caused by bites, or by other kinds of infection.
+Still, the damage was real, and whatever caused it, it would have hurt.
+@title STAN, THE SURVIVOR
+@pool skeleton_full
+Another famous skeleton, called Stan, tells a similar story.
+Stan is one of the best-preserved specimens, found in South Dakota, and excavated in the early 1990s.
+It has a long list of injuries, including broken ribs, and a neck that had been damaged and healed.
+@pool skull_trex
+One of the most remarkable features is a hole in the back of Stan's skull.
+The hole is about the same size and shape as a Tyrannosaurus tooth.
+A study of the damage suggested that Stan was bitten in the head by another rex, and survived, because the bone around the wound shows signs of healing.
+@pool skull_trex
+It was a fight between two animals of the same species, each of them as big as a bus.
+That is the kind of thing that we only know about because the evidence was left behind in the bone.
+@title HOW LONG DID THEY LIVE?
+@pool histology
+As we saw in the chapter on growth, the best estimates of lifespan come from bone rings.
+The oldest rexes known were about thirty years old.
+Sue died at twenty-eight, and a specimen called Trix was thirty or a little more.
+@pool histology
+Most of the individuals studied were younger than that.
+It suggests that a rex that reached its late twenties was a fairly old animal, and that many died in their teens or early adulthood.
+That is typical of top predators, which have dangerous lives.
+@title A FEMALE REX
+@pool field
+There is one more type of evidence, and it is a surprising one.
+In 2000, a Tyrannosaurus was found in Montana, and its thigh bone had to be broken in the field, to fit it on a helicopter.
+It was known by its museum number, MOR 1125, and it was nicknamed B-rex.
+@pool field
+In 2005, Mary Schweitzer and colleagues looked inside the bone.
+They found a layer of special tissue, called medullary bone, lining the marrow cavity.
+@pool birds_senses
+Medullary bone is found in female birds, shortly before they lay eggs.
+It is a temporary store of calcium, that the female uses to make eggshells.
+Its presence in a dinosaur was strong evidence that this individual was a female, and was probably about to lay eggs when she died.
+@pool field
+It is one of the few cases where we can identify the sex of a dinosaur with confidence.
+It also reinforced the close link between dinosaurs and birds.
+@title HOW MANY WERE THERE?
+@pool badlands
+There is one more question about a rex's world that you might not expect scientists to try to answer.
+How many were there?
+@stat|~20,000|adult Tyrannosaurus alive at any one time|Estimate by Marshall and colleagues, Science, 2021; the range is very wide
+@pool badlands
+In 2021, a team led by Charles Marshall tried to calculate it.
+They combined what we know about the size of a rex's territory, its body mass, its lifespan, and the way that animal populations scale with size.
+Their central estimate was about twenty thousand adults alive at any one time, across the whole of its range.
+@stat|2.5 billion|Tyrannosaurus that lived and died (estimate)|The uncertainty is huge: from about 140 million to 42 billion
+@pool badlands
+Over the roughly two million years that the species existed, they estimated that about two and a half billion individuals lived and died.
+The uncertainty is very large, and they said so.
+But it gives a sense of how rare the fossils are.
+@pool field
+Only a few dozen adult skeletons are known.
+By their calculation, that is about one in every eighty million animals that ever lived.
+Fossils are not a sample of life, they are a miracle of luck.
+@title A HARD LIFE, WELL RECORDED
+@pool skeleton_full
+So the picture is of an animal that grew up fast, lived for a few decades, and suffered the knocks, bites and infections of a hard life.
+It was the most powerful predator in its world, and yet it was a real animal, with a body that could be hurt.
+@pool skeleton_full
+That is one of the reasons why we study fossils so closely.
+Each individual rex, every one of those skeletons in a museum, was a particular life, with a particular history.
+And in the bones, it is written down.
+@title NEXT | The end of the world
+@pool extinction
+Because it did not last.
+Sixty-six million years ago, something struck the Earth.

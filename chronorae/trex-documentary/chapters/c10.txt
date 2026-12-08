@@ -1,0 +1,147 @@
+@title CHAPTER TEN | Growing Up Rex
+@pool eggs
+Every Tyrannosaurus started life as an egg.
+We have never found one.
+No egg, no nest, and no embryo of Tyrannosaurus has been identified, so everything we say about its first days is inference.
+@pool eggs
+We can say that tyrannosaurs, like all dinosaurs, laid eggs.
+Their closest living relatives, the birds and the crocodilians, all do.
+The eggs were probably hard-shelled and laid in a nest, though how many, and how they were cared for, we do not know.
+@pool skeleton_full
+What we do have are the bones of young animals.
+And they are fascinating, because they do not look like small adults.
+@title A BONE HAS A DIARY
+@pool histology
+How do you find out the age of a dinosaur?
+The answer is in the bones, and it works in a similar way to counting tree rings.
+@pool histology
+In many animals, bone grows in layers.
+In good seasons, the layers are thick.
+In hard seasons, growth slows or stops, and leaves a thin line in the bone, called a line of arrested growth.
+@pool field
+To read them, you cut a very thin slice of fossil bone, and look at it under a microscope.
+A leg bone, such as the fibula, is often used because removing a slice does little damage.
+Count the lines, and you have an estimate of the animal's age, in years.
+@pool histology
+In 2004, Gregory Erickson and colleagues did this for a series of Tyrannosaurus skeletons.
+They measured the age of each, and its weight, and plotted them against each other.
+It was the first detailed growth curve for Tyrannosaurus.
+@chart growth
+@pool histology
+The result was striking.
+For its first decade or so, a Tyrannosaurus grew steadily, but not quickly.
+Then, in its teens, it took off.
+@pool skeleton_full
+Between about fourteen and eighteen years old, a young Tyrannosaurus gained around two kilograms every day.
+That is more than seven hundred kilograms a year.
+By the end of this growth spurt, it was close to its full adult size.
+@pool skeleton_full
+After that, growth slowed to a crawl.
+The oldest individuals in the study were about twenty-eight years old.
+Sue was twenty-eight when she died.
+Another large specimen, Trix, may have lived a couple of years longer.
+@pool histology
+Later work has refined the picture.
+Some studies suggest that growth may have continued for longer than first thought, and that individuals varied a lot.
+But the basic shape, a long slow start, then a rapid rise, still stands.
+@title A TEENAGER'S BODY
+@pool relatives
+What did the teenager look like?
+Not like a small adult.
+The bones tell us that it was slim and long-legged, with a narrow skull and sharp, blade-like teeth.
+@pool relatives
+Adult teeth were thick and strong, and built to crush bone.
+Young teeth were thin and sharp, more like those of a knife.
+That suggests that the two stages of life had different diets, and different ways of killing.
+@pool skeleton_full
+A young rex may have been a quick, light predator, chasing smaller dinosaurs.
+An adult was a heavy, slow-moving bone-crusher, tackling the largest prey.
+In effect, a single species filled two ecological roles, one after the other.
+@pool hell_creek_fauna
+It matters for the whole ecosystem.
+If young rexes hunted small and medium-sized animals, then there was no big gap in the food chain between the small predators and the adult rexes.
+The young filled it.
+@title TEETH THAT CHANGE
+@pool teeth
+The teeth tell the story of growing up as clearly as any other part of the body.
+In a young tyrannosaur, the teeth were thin, curved, and blade-like, with fine serrations.
+As the animal grew, they became thicker, rounder, and stronger.
+@pool teeth
+Scientists call this a change in the shape of the tooth with age.
+It is very unusual in dinosaurs, and it matches a change in the skull.
+The young skull was narrow and shallow, and the adult one deep and wide.
+@pool skull_trex
+It is a clue to a change in diet, and in hunting technique.
+A narrow skull and blade-like teeth are good for cutting through flesh.
+A deep skull and thick teeth are good for breaking through bone.
+@title THE NANOTYRANNUS PROBLEM
+@pool relatives
+Now to one of the great arguments of the field.
+In 1942, a small tyrannosaur skull was found in Montana.
+It was about sixty centimetres long, with a narrow snout and many sharp teeth.
+@pool relatives
+In 1988, it was given its own name, Nanotyrannus, the tiny tyrant.
+Some paleontologists argued that it was a small, adult species of predator, living alongside Tyrannosaurus.
+Others argued that it was simply a juvenile Tyrannosaurus, a teenage rex.
+@pool skull_trex
+The evidence was not clear.
+Small tyrannosaurs from Hell Creek were rare, and each one had odd features.
+Whether those features reflected a different species or a different age was hard to say.
+@pool relatives
+In 2001, a very complete small skeleton was found in Montana, nicknamed Jane.
+It was studied in detail, and many paleontologists, led by Thomas Carr, argued that its features fitted a young Tyrannosaurus.
+Other experts, including Peter Larson, argued that the number of teeth, and several skull features, still marked it as a separate animal.
+@pool histology
+For years, the argument went back and forth.
+In 2025, it took a new turn.
+A team led by Lindsay Zanno studied another small tyrannosaur from Montana, a skeleton known as the Dueling Dinosaurs, because it was found locked together with a horned dinosaur.
+@pool histology
+They cut into its bones, and counted the growth lines.
+Their conclusion, published in Nature, was that the animal was already an adult, and had stopped growing.
+It was fully grown, and far too small to be a teenage Tyrannosaurus, so they argued that Nanotyrannus is a real, separate genus.
+@pool skull_trex
+Not everyone is convinced.
+Some researchers who study tyrannosaur growth think that the bone evidence can be read in other ways, and that a stunted or slow-growing individual could look like this.
+The paper has changed the debate, but it has not ended it.
+@pool skeleton_full
+It is worth pausing to think about what is at stake.
+If Nanotyrannus is real, then Hell Creek held at least two tyrannosaurs, and the ecosystem was richer than we thought.
+If it is not, then the Tyrannosaurus growth story is simpler, and the teenage rex is a real animal that we have found.
+@title WHY THE ARGUMENT MATTERS
+@pool histology
+The Nanotyrannus debate is not just about a name.
+It is about how we read the growth of an extinct animal, and how confident we can be in what the bones tell us.
+Every side agrees that the animal was a tyrannosaur.
+@pool relatives
+What they disagree about is the relationship between small and large animals, and whether they should be put in the same species.
+It depends on how much of an animal's shape changes with age, and how much is fixed.
+That is difficult to judge when the sample is a handful of rare, precious skeletons.
+@pool field
+The way to settle it is to find more.
+More small skeletons, from different layers, with different ages, and with the bone slices to prove it.
+Every season, people go back to the Hell Creek badlands, in the hope of finding the one that tips the argument.
+@title HOW MANY SURVIVED?
+@pool histology
+Growth rings also let scientists build something like a life table, a record of how many animals died at each age.
+Gregory Erickson and colleagues did this for the tyrannosaur Albertosaurus, in 2006, using the bones from the Alberta bonebed that we met earlier.
+@pool histology
+The pattern was clear.
+Many animals died when they were very young, in the first few years of life.
+Then fewer died through the teenage years, and a larger number died after reaching adult size, in their twenties.
+@pool relatives
+It looks much like the pattern seen in many large animals alive today.
+Early life is dangerous, the middle years are safer, and old age brings a new risk.
+For a young rex, the great challenge was to reach adulthood, and once it did, it had few enemies, except other rexes.
+@title WHAT WE LEARN FROM GROWING UP
+@pool histology
+Growth tells us how long an animal lived, how fast it developed, and how it fit into its world.
+For Tyrannosaurus, it tells us that the king was not born a king.
+It spent its early life as a smaller, lighter animal, and then, in a few years, became the largest predator in its world.
+@pool skeleton_full
+And it did not have long to enjoy it.
+Few individuals lived beyond thirty.
+Most, we think, died young, in the dangerous years of childhood and the teens.
+@title NEXT | What did it look like?
+@pool feather_skin
+Because what does a rex look like on the outside?
+Does the skeleton tell us the colour, the skin, or the feathers?

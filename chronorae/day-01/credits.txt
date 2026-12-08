@@ -1,0 +1,107 @@
+CHRONORAE - Day 01 - "How were the pyramids' blocks moved?"
+Credits and licences. Assets retrieved 30 November 2026.
+Wikimedia Commons file data was read through Wikipedia's public API.
+
+Changes made to every photo, print and drawing below: cropped, warm colour grade,
+slow pan and zoom, text and graphics overlaid. Extra changes are noted per item.
+
+=====================================================================
+IMAGES THAT REQUIRE ATTRIBUTION (keep these in the video description)
+=====================================================================
+
+1. Great Pyramid of Khufu ("Kheops-Pyramid.jpg")
+   Author: Nina
+   Licence: CC BY 2.5 - https://creativecommons.org/licenses/by/2.5
+   Source: https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg
+   Used in: opening shot and both thumbnails
+   Extra changes: sky extended upward (video); sky replaced with a drawn sunset (thumbnails)
+
+2. Statuette of Khufu ("Kairo Museum Statuette Cheops 03 (cropped).jpg")
+   Author: Olaf Tausch
+   Licence: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+   Source: https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statuette_Cheops_03_(cropped).jpg
+
+3. Casing stone from the Great Pyramid, British Museum
+   ("KhufuPyramidCasingStone-BritishMuseum-August19-08.jpg")
+   Author: CaptMondo
+   Licence: CC BY 2.5 - https://creativecommons.org/licenses/by/2.5
+   Source: https://commons.wikimedia.org/wiki/File:KhufuPyramidCasingStone-BritishMuseum-August19-08.jpg
+
+4. Boat relief, mastaba of Ti, Saqqara ("Saqqara BW 11 c.jpg")
+   Author: Berthold Werner (original "Saqqara_BW_11.jpg"); derivative work: JMCC1
+   Licence: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0
+   Source: https://commons.wikimedia.org/wiki/File:Saqqara_BW_11_c.jpg
+
+=====================================================================
+PUBLIC DOMAIN AND CC0 IMAGES
+=====================================================================
+
+5. David Roberts, "The Great Sphinx, Pyramids of Gizeh" (1839)
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg
+
+6. David Roberts (lithograph by Louis Haghe), "Egypt and Nubia, Volume II:
+   Pyramids of Geezeh" (1848)
+   Cleveland Museum of Art, accession 2012.155
+   Licence: CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+   Source: https://clevelandart.org/art/2012.155
+   Extra change: paper margin trimmed
+
+7. Auguste Léon, the Great Pyramid and Sphinx, autochrome (1914),
+   Albert Kahn "Archives de la planète" ("Egypt, Giza.jpg")
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:Egypt,_Giza.jpg
+
+8. James Rennell, "Map to explain the position of Memphis, and the changes in
+   the course of the Nile" (1799)
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:MemphisJamesRennell01.jpg
+   Extra changes: animated schematic route, markers and boat added (not on the original)
+
+9. Karl Richard Lepsius, "Carrière de Tourah" (Tura quarry)
+   Licence: Public domain
+   Source: https://commons.wikimedia.org/wiki/File:Tourah-lepsius.jpg
+
+10. Model paddling boat from the tomb of Meketre, MET 20.3.5
+    The Metropolitan Museum of Art
+    Licence: CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+    Source: https://commons.wikimedia.org/wiki/File:Model_Paddling_Boat_MET_20.3.5_EGDP011928.jpg
+
+11. Sir John Gardner Wilkinson, transport of the colossus of Djehutihotep
+    (19th-century copy of the wall painting at el-Bersheh)
+    Licence: Public domain
+    Source: https://commons.wikimedia.org/wiki/File:Colosse-dj%C3%A9houtih%C3%A9tep2.jpg
+
+12. Maison Bonfils, the partly excavated Sphinx (19th century)
+    Licence: Public domain
+    Source: https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg
+
+=====================================================================
+MAP DATA
+=====================================================================
+
+Natural Earth, 1:10m land and river centerlines. Public domain.
+https://www.naturalearthdata.com/  (files from github.com/nvkelso/natural-earth-vector)
+
+=====================================================================
+MADE FOR THIS VIDEO (no third-party rights)
+=====================================================================
+
+Illustrations and diagrams: papyrus, sledge, ramp, Hatnub ramp, ramp designs and
+sand-force graphic. Drawn by code (src/art.py). The papyrus marks are abstract and
+are not a copy of any ancient text.
+
+Background music: original piece synthesised by code (src/audio.py). No samples,
+no third-party recording. Mixed about 22 dB below the narration.
+
+Narration: Azure AI Speech neural text-to-speech, voice en-GB-RyanNeural
+(synthetic voice). Use is subject to your Azure terms.
+
+Fonts used to render text: Georgia and Segoe UI (supplied with Windows).
+
+=====================================================================
+STYLE AND ORIGINALITY
+=====================================================================
+
+Script, wording, graphics, music and thumbnails are original. No footage, script,
+wording or thumbnail from any other YouTube channel is used.

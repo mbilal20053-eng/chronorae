@@ -1,0 +1,108 @@
+@title CHAPTER ELEVEN | Skin, Feathers, Colour
+@pool feather_skin
+Open almost any book about dinosaurs, and you will see Tyrannosaurus drawn in one of two ways.
+Either as a big, scaly, crocodile-like animal, in dull greens and browns.
+Or, more recently, wrapped in feathers, like a gigantic, terrifying bird.
+@pool feather_skin
+Both pictures have been in print, both have been defended by experts, and they cannot both be right.
+So what does the evidence actually say?
+Let us start with what we know for certain, which is surprisingly little.
+@title FEATHERS IN THE FAMILY
+@interlude 24|relatives
+@pool relatives
+The idea of a feathered Tyrannosaurus comes from its relatives.
+In 2004, as we saw earlier, the small tyrannosaur Dilong was found with a coat of simple, hair-like filaments.
+In 2012, the much larger Yutyrannus was announced, with long feathers over its body.
+@pool feather_skin
+Those finds showed that feathers were present in the tyrannosaur family.
+And beyond tyrannosaurs, feathers are known from many other dinosaurs, in particular small predators, and the ancestors of birds.
+Some have simple filaments, and some have complex, vaned feathers, like those of a bird.
+@pool feather_skin
+So it was a reasonable guess that Tyrannosaurus, too, might have been feathered.
+A reasonable guess, but still only a guess, because nobody had found feathers, or the marks of feathers, on a big tyrannosaur.
+@title THE SKIN WE HAVE
+@pool feather_skin
+What we do have is skin.
+Not much of it, but enough to be interesting.
+Over the years, small patches of fossil skin have been found with a few tyrannosaur skeletons, preserved as impressions in the rock around the bones.
+@pool field
+In 2017, a team led by Phil Bell described the best of these.
+They studied skin from several big tyrannosaurs, including Tarbosaurus, Albertosaurus, Daspletosaurus, and, most importantly, a Tyrannosaurus from Wyoming nicknamed Wyrex.
+The patches came from the neck, the hip, and the tail.
+@pool feather_skin
+All of them showed the same thing.
+The skin was covered in small, pebbly scales, mostly one to a few millimetres across, with no sign of feathers.
+There were no quill bumps, no filaments, no feathery impressions of any kind.
+@pool feather_skin
+Bell and colleagues concluded that, at least on these parts of the body, large tyrannosaurs were scaly.
+Their idea is that feathers may have been present in small, young tyrannosaurs, and then lost as the animals became large.
+That is not at all unusual in nature.
+@title WHY LOSE FEATHERS?
+@pool mammals
+Look at living animals.
+Elephants, rhinos and hippos are all nearly bare.
+Small mammals tend to be furry, but large ones lose their hair.
+@pool mammals
+The reason is heat.
+A big animal has a small surface area compared with its volume, so it holds on to heat, and finds it hard to cool down.
+Hair or feathers would trap the heat, and make things worse, especially in a warm climate like Hell Creek.
+@pool feather_skin
+So a bare, scaly rex would make a lot of sense.
+But there are complications.
+Yutyrannus was nine metres long and a little over a tonne, and it still had feathers.
+@pool relatives
+It lived in a cooler climate, which may explain it.
+The feathers could have been insulation.
+A rex, in a warmer world, may have needed less of it.
+@title WHAT WE CANNOT SEE
+@interlude 24|feather_skin
+@pool feather_skin
+We should be careful, though, because the skin we have is a small sample.
+A few patches, from a few places, on a few animals.
+There could have been feathers elsewhere, such as along the back, or on the tail tip, or on the head.
+@pool feather_skin
+Fossil skin is also easily lost.
+If a feathered rex died and was buried, the feathers would have to be preserved in exactly the right conditions, such as fine mud or volcanic ash.
+Those are rare in Hell Creek, and so the lack of feathers there is not a strong argument either way.
+@pool skull_trex
+Some scientists therefore suggest that Tyrannosaurus may have had a mix.
+Scales on most of the body, and perhaps some feathers on the back, or on the juveniles.
+The most honest answer is that the skin we have supports scales, but cannot rule out more.
+@title THE FACE
+@pool skull_trex
+The head, as we saw in an earlier chapter, was a sensitive and complex part of the animal.
+It also had bumps and ridges.
+There was a small horn-like crest above each eye, and a rough texture on the bones of the face.
+@pool reptiles
+In life, those were probably covered with thick, horny skin.
+They could have been used for display, in the way that the casque of a cassowary, or the wattles of a rooster, signal age and health.
+We cannot be sure what colour they were.
+@title COLOUR
+@pool birds_senses
+And colour?
+Here, we run into a real wall.
+There is no direct evidence of the colour of any Tyrannosaurus.
+@pool feather_skin
+For some other dinosaurs, there is.
+The small, feathered dinosaur Sinosauropteryx had a tail with alternating dark and light bands, which scientists identified from the tiny pigment-carrying structures, called melanosomes, preserved in the fossil.
+Another, Psittacosaurus, was shown to be darker on the back and lighter underneath, a pattern called counter-shading, which helps camouflage.
+@pool field
+But those studies needed exceptionally preserved fossils.
+We do not have that for a tyrannosaur, so we cannot say what colour it was.
+Every colourful picture of a rex, bright or dull, is an artist's idea, and not data.
+@pool reptiles
+There are some clues from living animals.
+Most big land reptiles and big birds are brown, grey or green.
+Display colours, such as reds and blues, tend to be on the head, throat or crest.
+@pool skeleton_full
+So a reasonable reconstruction would have a mostly dull body, perhaps with darker back and paler belly, and some bright colour on the head.
+It is an educated guess, and nothing more.
+@title WHAT THIS TEACHES US
+@pool feather_skin
+The honest answer to "what did Tyrannosaurus look like" is that we know the shape, the size and the face, and we know that large tyrannosaurs had scaly skin on parts of their body.
+But we do not know the colours, and we are not sure about feathers.
+It is an area where careful scientists disagree, and where the next discovery could change the picture overnight.
+@title NEXT | A life, and an ending
+@pool skeleton_full
+And what was it like to live as a rex?
+How long, how hard, and how did it end?

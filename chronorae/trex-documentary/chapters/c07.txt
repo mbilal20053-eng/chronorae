@@ -1,0 +1,125 @@
+@title CHAPTER SEVEN | Movement
+@pool trackway
+In the film that made Tyrannosaurus a household name, it chased a jeep across a paddock, at highway speed.
+It was a wonderful scene.
+But was it real?
+Could a nine-tonne animal on two legs have run that fast?
+@title THE FIRST QUESTION
+@interlude 31|skeleton_full
+@pool skeleton_full
+Scientists have been trying to answer it for more than twenty years, and they have used some very different tools.
+The basic problem is easy to state.
+A big animal has heavy legs, and legs need strong bones and big muscles to move fast.
+@pool mammals
+The more an animal weighs, the harder it is to speed up.
+Modern elephants can move at about twenty-five kilometres an hour, but they never leave the ground with all four feet at once.
+The question is whether a Tyrannosaurus could do any better.
+@title THE CASE AGAINST RUNNING
+@pool skeleton_full
+In 2002, John Hutchinson and Mariano Garcia published a study in Nature.
+They built a mathematical model of Tyrannosaurus, and asked how much muscle it would need in its legs to run at high speed.
+@pool field
+Their answer was that it would need a lot.
+To run fast, a big rex would need leg muscles making up an impossibly large share of its body mass.
+They concluded that an animal that size would struggle to run at all.
+@pool skeleton_full
+Later studies supported the idea.
+In 2017, William Sellers and colleagues built a full computer model of the rex's skeleton and muscles, and tried to make it run.
+They found that, at running speed, the forces on its leg bones would be dangerously high.
+@pool mammals
+That is the key point.
+Legs are not infinitely strong.
+If the load on a bone, on each step, exceeds what the bone can take, the animal breaks something.
+And for a rex, a broken leg was probably a death sentence.
+@title WALKING, AND HOW FAST
+@pool trackway
+So how fast could it go?
+There is no simple answer, and the studies do not agree.
+Different methods give top speeds between about ten and thirty kilometres an hour.
+@pool trackway
+The more conservative estimates describe a very fast walk, with one foot always on the ground.
+The more generous ones suggest a slow, heavy-footed run, in which the animal might briefly have both feet in the air.
+Most of the recent evidence leans towards the conservative end.
+@pool skeleton_full
+And how fast did it walk, day to day?
+Studies of its leg length, and of the way big animals move, suggest a walking speed of about four to five kilometres an hour.
+That is like a brisk human walk, and it would have taken the animal a long way across a plain without using a lot of energy.
+@title BUILT FOR ENDURANCE
+@interlude 31|anatomy_other
+@pool anatomy_other
+There is a well-established rule in biomechanics.
+An animal with longer legs takes fewer steps to cover the same ground, and spends less energy for each kilometre.
+Tyrannosaurus had very long legs for its size, so walking was probably cheap, for an animal of that weight.
+@pool skull_trex
+It tells us something important about how it lived.
+A big predator that cannot sprint, but can travel cheaply, is well suited to cover large territories.
+It could search for a carcass, follow a herd, and wait, without wasting its energy.
+@title HUMANS AND OTHER RUNNERS
+@pool mammals
+It helps to compare the numbers with animals that we know.
+A fast human sprinter can reach more than forty kilometres an hour, for a few seconds.
+A racehorse can reach about seventy.
+@pool mammals
+An ostrich, which is a two-legged, bird-like runner that weighs about a hundred and thirty kilograms, can sustain fifty or sixty kilometres an hour for several minutes.
+It is the best living example of a big, two-legged runner, and it is tiny compared with a Tyrannosaurus.
+The difference in weight, about sixty times, makes all the difference in what the legs can bear.
+@pool skeleton_full
+So the more cautious estimates for Tyrannosaurus put its top speed below that of a good human sprinter.
+That would make a rex surprisingly slow, for such a fearsome animal.
+But it was not meant to be a sprinter, it was meant to be a heavy, powerful ambusher, that could keep going for a long time.
+@title AGILE ON ITS FEET
+@pool anatomy_other
+There is another side to this.
+A tyrannosaur might not have been fast in a straight line, and still have been very agile.
+In 2019, Eric Snively and colleagues studied how quickly big theropods could turn.
+@pool skeleton_full
+They looked at the weight distribution of the body, and at the size of the leg muscles.
+In tyrannosaurs, the body was compact, and the legs were strong.
+Compared with other big meat-eaters, whose bodies were longer and heavier at the ends, tyrannosaurs could probably turn more quickly.
+@pool hell_creek_fauna
+That is a useful skill for an ambush predator.
+If you cannot out-run your prey, you can wait, get close, and then pivot to meet it as it dodges.
+Speed in a straight line is only one piece of a predator's toolkit.
+@title THE YOUNG WERE QUICKER
+@interlude 31|relatives
+@pool relatives
+There is a twist.
+Younger tyrannosaurs had longer legs in proportion to their bodies than adults.
+A study led by Scott Persons and Philip Currie found that teenagers and young adults probably moved faster than older, heavier animals.
+@pool skeleton_full
+That matters for how we imagine the ecosystem.
+If young rexes were quick, and adults slow but huge, then they may have hunted in different ways, and chased different prey.
+We will return to that when we discuss growth.
+@title FOOTPRINTS
+@pool trackway
+There is also direct evidence of movement.
+In the Raton Basin of New Mexico, a huge three-toed footprint was found in rocks of about the right age.
+It is about eighty centimetres long, and it was named Tyrannosauripus, because it is thought to belong to a big tyrannosaur.
+@pool trackway
+A single footprint cannot tell you how fast an animal moved.
+But a trackway, a whole line of steps, can.
+The spacing between the prints, together with the leg length, gives the speed.
+@pool trackway
+So far, trackways of large tyrannosaurs are very rare.
+A few have been reported from North America and from Asia, and they show a slow walking pace, in the range of a few kilometres an hour.
+They fit the idea that these animals mostly walked, and did not run.
+@title THE POSTURE
+@pool skeleton_full
+One last question, the posture.
+Early reconstructions showed it upright, with its tail on the ground.
+We now know that the body was held more or less horizontally, with the legs underneath it.
+@pool anatomy_other
+The big thigh muscles pulled the leg back with each step, through the tail's muscle.
+The foot landed under the body, and the weight was carried through the long bones of the leg and the pinched bones of the foot.
+It was a walking machine, built for long days and long distances.
+@pool skeleton_full
+So the real animal was not a sprinter.
+It was a powerful, heavy walker, with the ability to turn quickly, and the stamina to cover a large area.
+@pool trackway
+Which brings us back to the paddock, and the jeep.
+At best, a rex would have struggled to catch it.
+Cinema was kind, but science is kinder to the jeep.
+@title NEXT | Hunter or scavenger?
+@pool hell_creek_fauna
+Because that is the real question.
+If it could not run down its prey, how did it feed?

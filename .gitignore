@@ -1,0 +1,49 @@
+# --- secrets ---
+.env
+.env.*
+*.key
+*.pem
+# --- environments, caches, models ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+models/
+.cache/
+node_modules/
+# --- media and heavy files (kept locally, not in git) ---
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.ogv
+*.avi
+*.m4v
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.zip
+*.7z
+*.tar
+*.gz
+*.pkl
+*.npy
+*.npz
+*.jp2
+*.tif
+*.tiff
+*.img
+*.superseded
+# --- downloaded source images (re-downloadable; URLs are in the licence logs) ---
+_candidates/
+raw/
+**/Assets/Images/

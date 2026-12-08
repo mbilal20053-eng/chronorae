@@ -1,0 +1,97 @@
+[
+ {
+  "check": "duration 50-58 s",
+  "pass": true,
+  "detail": "55.43 s"
+ },
+ {
+  "check": "resolution 1080x1920",
+  "pass": true,
+  "detail": "1080x1920"
+ },
+ {
+  "check": "30 fps",
+  "pass": true,
+  "detail": "30/1, 1663 frames"
+ },
+ {
+  "check": "H.264 video",
+  "pass": true,
+  "detail": "h264 High yuv420p"
+ },
+ {
+  "check": "AAC audio",
+  "pass": true,
+  "detail": "aac 48000 Hz 2 ch"
+ },
+ {
+  "check": "audio and video same length",
+  "pass": true,
+  "detail": "video 55.43 s, audio 55.43 s"
+ },
+ {
+  "check": "no clipping",
+  "pass": true,
+  "detail": "true peak -1.7 dBTP, sample peak -1.70 dBFS, clipped samples 0"
+ },
+ {
+  "check": "loudness suitable for Shorts",
+  "pass": true,
+  "detail": "-15.0 LUFS integrated"
+ },
+ {
+  "check": "voice position in final matches timings",
+  "pass": true,
+  "detail": "offset 5.0 ms"
+ },
+ {
+  "check": "word timings match speech onsets after pauses",
+  "pass": true,
+  "detail": "27 onsets, mean 39 ms, worst 86 ms"
+ },
+ {
+  "check": "captions equal the script word for word",
+  "pass": true,
+  "detail": "130 caption words, 130 script words"
+ },
+ {
+  "check": "captions never overlap",
+  "pass": true,
+  "detail": "50 caption cards"
+ },
+ {
+  "check": "speaking rate about 140 wpm",
+  "pass": true,
+  "detail": "143.0 wpm, 130 words, voice en-GB-RyanNeural"
+ },
+ {
+  "check": "visual changes every few seconds",
+  "pass": true,
+  "detail": "22 shots, 1.69-3.30 s, mean 2.52 s"
+ },
+ {
+  "check": "no unintended black frames",
+  "pass": true,
+  "detail": "black sections: none"
+ },
+ {
+  "check": "thumbnail.png",
+  "pass": true,
+  "detail": "1080x1920, 1.84 MB"
+ },
+ {
+  "check": "thumbnail_1280x720.png",
+  "pass": true,
+  "detail": "1280x720, 1.13 MB"
+ },
+ {
+  "check": "title under 60 characters",
+  "pass": true,
+  "detail": "34 characters"
+ },
+ {
+  "check": "description has 3 hashtags",
+  "pass": true,
+  "detail": "#AncientEgypt #Pyramids #History"
+ }
+]

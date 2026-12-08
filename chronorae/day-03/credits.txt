@@ -1,0 +1,12 @@
+CHRONORAE - Day 03 - "How big was Megalodon?"
+Credits and licences.
+
+Every visual in this video was made for it: the 3D shark, school bus, diver, tooth, vertebrae
+and sea floor are generated in code (src/scene3d.py), and the music is synthesised in code
+(src/audio.py). No third-party images, video clips or music were used, so no attribution is
+required.
+
+Narration: synthetic voice (Azure AI Speech, en-GB-RyanNeural).
+Fonts: Georgia, Segoe UI and related Windows system fonts, used as installed.
+Brand logo: the Chronorae logo on the end card.
+Facts: see facts.md and the sources in description.txt.

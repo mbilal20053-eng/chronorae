@@ -1,0 +1,1515 @@
+{
+ "voice": "en-GB-RyanNeural",
+ "rate_percent": -24.7,
+ "duration": 49.87,
+ "script_words": 94,
+ "words_per_minute": 113.1,
+ "boundary_events": [
+  {
+   "text": "Longer",
+   "offset": 359,
+   "start": 0.16,
+   "dur": 0.514604
+  },
+  {
+   "text": "than",
+   "offset": 366,
+   "start": 0.691208,
+   "dur": 0.166
+  },
+  {
+   "text": "a",
+   "offset": 371,
+   "start": 0.873812,
+   "dur": 0.066395
+  },
+  {
+   "text": "school",
+   "offset": 373,
+   "start": 0.956812,
+   "dur": 0.481416
+  },
+  {
+   "text": "bus",
+   "offset": 380,
+   "start": 1.4548119,
+   "dur": 0.630812
+  },
+  {
+   "text": "That",
+   "offset": 406,
+   "start": 2.665041,
+   "dur": 0.315395
+  },
+  {
+   "text": "was",
+   "offset": 411,
+   "start": 2.997041,
+   "dur": 0.199208
+  },
+  {
+   "text": "Megalodon",
+   "offset": 455,
+   "start": 3.212833,
+   "dur": 0.83002
+  },
+  {
+   "text": "the",
+   "offset": 476,
+   "start": 4.308458,
+   "dur": 0.132812
+  },
+  {
+   "text": "biggest",
+   "offset": 480,
+   "start": 4.457854,
+   "dur": 0.481416
+  },
+  {
+   "text": "shark",
+   "offset": 488,
+   "start": 4.955875,
+   "dur": 0.448208
+  },
+  {
+   "text": "that",
+   "offset": 494,
+   "start": 5.420687,
+   "dur": 0.182604
+  },
+  {
+   "text": "ever",
+   "offset": 499,
+   "start": 5.619875,
+   "dur": 0.215812
+  },
+  {
+   "text": "lived",
+   "offset": 504,
+   "start": 5.852291,
+   "dur": 0.564416
+  },
+  {
+   "text": "It",
+   "offset": 532,
+   "start": 7.1425,
+   "dur": 0.249
+  },
+  {
+   "text": "hunted",
+   "offset": 535,
+   "start": 7.408104,
+   "dur": 0.415
+  },
+  {
+   "text": "the",
+   "offset": 542,
+   "start": 7.839708,
+   "dur": 0.182604
+  },
+  {
+   "text": "oceans",
+   "offset": 546,
+   "start": 8.038916,
+   "dur": 0.514604
+  },
+  {
+   "text": "from",
+   "offset": 553,
+   "start": 8.570125,
+   "dur": 0.199208
+  },
+  {
+   "text": "about",
+   "offset": 558,
+   "start": 8.785916,
+   "dur": 0.365208
+  },
+  {
+   "text": "twenty-three",
+   "offset": 564,
+   "start": 9.167729,
+   "dur": 0.780208
+  },
+  {
+   "text": "to",
+   "offset": 577,
+   "start": 9.964541,
+   "dur": 0.132812
+  },
+  {
+   "text": "three",
+   "offset": 580,
+   "start": 10.113937,
+   "dur": 0.381812
+  },
+  {
+   "text": "point",
+   "offset": 586,
+   "start": 10.512354,
+   "dur": 0.415
+  },
+  {
+   "text": "six",
+   "offset": 592,
+   "start": 10.943958,
+   "dur": 0.381812
+  },
+  {
+   "text": "million",
+   "offset": 596,
+   "start": 11.342354,
+   "dur": 0.498
+  },
+  {
+   "text": "years",
+   "offset": 604,
+   "start": 11.856979,
+   "dur": 0.381812
+  },
+  {
+   "text": "ago",
+   "offset": 610,
+   "start": 12.255375,
+   "dur": 0.464812
+  },
+  {
+   "text": "But",
+   "offset": 636,
+   "start": 13.345979,
+   "dur": 0.265604
+  },
+  {
+   "text": "no",
+   "offset": 640,
+   "start": 13.628187,
+   "dur": 0.232395
+  },
+  {
+   "text": "complete",
+   "offset": 643,
+   "start": 13.877187,
+   "dur": 0.564416
+  },
+  {
+   "text": "skeleton",
+   "offset": 652,
+   "start": 14.458208,
+   "dur": 0.597604
+  },
+  {
+   "text": "exists",
+   "offset": 661,
+   "start": 15.072416,
+   "dur": 0.846604
+  },
+  {
+   "text": "We",
+   "offset": 690,
+   "start": 16.594833,
+   "dur": 0.249
+  },
+  {
+   "text": "have",
+   "offset": 693,
+   "start": 16.860437,
+   "dur": 0.265604
+  },
+  {
+   "text": "giant",
+   "offset": 698,
+   "start": 17.142645,
+   "dur": 0.531208
+  },
+  {
+   "text": "teeth",
+   "offset": 704,
+   "start": 17.690458,
+   "dur": 0.498
+  },
+  {
+   "text": "up",
+   "offset": 711,
+   "start": 18.437458,
+   "dur": 0.149395
+  },
+  {
+   "text": "to",
+   "offset": 714,
+   "start": 18.603458,
+   "dur": 0.116208
+  },
+  {
+   "text": "eighteen",
+   "offset": 717,
+   "start": 18.73627,
+   "dur": 0.647416
+  },
+  {
+   "text": "centimetres",
+   "offset": 726,
+   "start": 19.40027,
+   "dur": 0.846604
+  },
+  {
+   "text": "long",
+   "offset": 738,
+   "start": 20.2635,
+   "dur": 0.464812
+  },
+  {
+   "text": "and",
+   "offset": 744,
+   "start": 21.076895,
+   "dur": 0.182604
+  },
+  {
+   "text": "a",
+   "offset": 748,
+   "start": 21.276104,
+   "dur": 0.083
+  },
+  {
+   "text": "few",
+   "offset": 750,
+   "start": 21.375708,
+   "dur": 0.365208
+  },
+  {
+   "text": "huge",
+   "offset": 754,
+   "start": 21.75752,
+   "dur": 0.547812
+  },
+  {
+   "text": "vertebrae",
+   "offset": 799,
+   "start": 22.321916,
+   "dur": 0.863208
+  },
+  {
+   "text": "From",
+   "offset": 841,
+   "start": 23.810937,
+   "dur": 0.398416
+  },
+  {
+   "text": "these",
+   "offset": 846,
+   "start": 24.225958,
+   "dur": 0.415
+  },
+  {
+   "text": "scientists",
+   "offset": 853,
+   "start": 24.873354,
+   "dur": 0.813416
+  },
+  {
+   "text": "estimate",
+   "offset": 864,
+   "start": 25.703375,
+   "dur": 0.597604
+  },
+  {
+   "text": "fifteen",
+   "offset": 873,
+   "start": 26.317583,
+   "dur": 0.66402
+  },
+  {
+   "text": "to",
+   "offset": 881,
+   "start": 26.998187,
+   "dur": 0.166
+  },
+  {
+   "text": "eighteen",
+   "offset": 884,
+   "start": 27.180791,
+   "dur": 0.564416
+  },
+  {
+   "text": "metres",
+   "offset": 893,
+   "start": 27.761812,
+   "dur": 0.730416
+  },
+  {
+   "text": "That",
+   "offset": 901,
+   "start": 28.96802,
+   "dur": 0.315395
+  },
+  {
+   "text": "is",
+   "offset": 906,
+   "start": 29.30002,
+   "dur": 0.132812
+  },
+  {
+   "text": "about",
+   "offset": 909,
+   "start": 29.449437,
+   "dur": 0.332
+  },
+  {
+   "text": "three",
+   "offset": 915,
+   "start": 29.798041,
+   "dur": 0.332
+  },
+  {
+   "text": "times",
+   "offset": 921,
+   "start": 30.146645,
+   "dur": 0.498
+  },
+  {
+   "text": "the",
+   "offset": 927,
+   "start": 30.66125,
+   "dur": 0.116208
+  },
+  {
+   "text": "largest",
+   "offset": 931,
+   "start": 30.794041,
+   "dur": 0.581
+  },
+  {
+   "text": "great",
+   "offset": 939,
+   "start": 31.391666,
+   "dur": 0.415
+  },
+  {
+   "text": "white",
+   "offset": 945,
+   "start": 31.82327,
+   "dur": 0.581
+  },
+  {
+   "text": "One",
+   "offset": 973,
+   "start": 33.080083,
+   "dur": 0.448208
+  },
+  {
+   "text": "3D",
+   "offset": 977,
+   "start": 33.5448949,
+   "dur": 0.630813
+  },
+  {
+   "text": "model",
+   "offset": 980,
+   "start": 34.192291,
+   "dur": 0.398416
+  },
+  {
+   "text": "suggests",
+   "offset": 986,
+   "start": 34.607312,
+   "dur": 0.66402
+  },
+  {
+   "text": "over",
+   "offset": 995,
+   "start": 35.287916,
+   "dur": 0.249
+  },
+  {
+   "text": "sixty",
+   "offset": 1000,
+   "start": 35.5535199,
+   "dur": 0.464812
+  },
+  {
+   "text": "tonnes",
+   "offset": 1006,
+   "start": 36.034916,
+   "dur": 0.713812
+  },
+  {
+   "text": "Estimates",
+   "offset": 1035,
+   "start": 37.424541,
+   "dur": 0.697208
+  },
+  {
+   "text": "still",
+   "offset": 1045,
+   "start": 38.138354,
+   "dur": 0.365208
+  },
+  {
+   "text": "vary",
+   "offset": 1051,
+   "start": 38.520166,
+   "dur": 0.514604
+  },
+  {
+   "text": "from",
+   "offset": 1057,
+   "start": 39.267166,
+   "dur": 0.215812
+  },
+  {
+   "text": "fourteen",
+   "offset": 1062,
+   "start": 39.499583,
+   "dur": 0.697208
+  },
+  {
+   "text": "metres",
+   "offset": 1071,
+   "start": 40.2133949,
+   "dur": 0.464812
+  },
+  {
+   "text": "to",
+   "offset": 1078,
+   "start": 40.694791,
+   "dur": 0.116208
+  },
+  {
+   "text": "over",
+   "offset": 1081,
+   "start": 40.827604,
+   "dur": 0.315395
+  },
+  {
+   "text": "twenty",
+   "offset": 1086,
+   "start": 41.159604,
+   "dur": 0.564416
+  },
+  {
+   "text": "and",
+   "offset": 1094,
+   "start": 41.989604,
+   "dur": 0.166
+  },
+  {
+   "text": "experts",
+   "offset": 1098,
+   "start": 42.172208,
+   "dur": 0.647416
+  },
+  {
+   "text": "debate",
+   "offset": 1106,
+   "start": 42.836229,
+   "dur": 0.448208
+  },
+  {
+   "text": "its",
+   "offset": 1113,
+   "start": 43.301041,
+   "dur": 0.182604
+  },
+  {
+   "text": "body",
+   "offset": 1117,
+   "start": 43.500229,
+   "dur": 0.332
+  },
+  {
+   "text": "shape",
+   "offset": 1122,
+   "start": 43.848833,
+   "dur": 0.547812
+  },
+  {
+   "text": "Now",
+   "offset": 1150,
+   "start": 45.092458,
+   "dur": 0.431604
+  },
+  {
+   "text": "only",
+   "offset": 1154,
+   "start": 45.540666,
+   "dur": 0.381812
+  },
+  {
+   "text": "its",
+   "offset": 1159,
+   "start": 45.939062,
+   "dur": 0.199208
+  },
+  {
+   "text": "teeth",
+   "offset": 1163,
+   "start": 46.154875,
+   "dur": 0.381812
+  },
+  {
+   "text": "remain",
+   "offset": 1169,
+   "start": 46.5532699,
+   "dur": 0.680604
+  },
+  {
+   "text": "Subscribe",
+   "offset": 1198,
+   "start": 48.009687,
+   "dur": 0.879812
+  },
+  {
+   "text": "for",
+   "offset": 1208,
+   "start": 48.906104,
+   "dur": 0.149395
+  },
+  {
+   "text": "more",
+   "offset": 1212,
+   "start": 49.072104,
+   "dur": 0.514604
+  }
+ ],
+ "words": [
+  {
+   "line": 1,
+   "index": 0,
+   "text": "Longer",
+   "start": 0.16,
+   "end": 0.675,
+   "spoken": [
+    "Longer"
+   ]
+  },
+  {
+   "line": 1,
+   "index": 1,
+   "text": "than",
+   "start": 0.691,
+   "end": 0.857,
+   "spoken": [
+    "than"
+   ]
+  },
+  {
+   "line": 1,
+   "index": 2,
+   "text": "a",
+   "start": 0.874,
+   "end": 0.94,
+   "spoken": [
+    "a"
+   ]
+  },
+  {
+   "line": 1,
+   "index": 3,
+   "text": "school",
+   "start": 0.957,
+   "end": 1.438,
+   "spoken": [
+    "school"
+   ]
+  },
+  {
+   "line": 1,
+   "index": 4,
+   "text": "bus.",
+   "start": 1.455,
+   "end": 2.086,
+   "spoken": [
+    "bus"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 0,
+   "text": "That",
+   "start": 2.665,
+   "end": 2.98,
+   "spoken": [
+    "That"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 1,
+   "text": "was",
+   "start": 2.997,
+   "end": 3.196,
+   "spoken": [
+    "was"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 2,
+   "text": "Megalodon,",
+   "start": 3.213,
+   "end": 4.043,
+   "spoken": [
+    "Megalodon"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 3,
+   "text": "the",
+   "start": 4.308,
+   "end": 4.441,
+   "spoken": [
+    "the"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 4,
+   "text": "biggest",
+   "start": 4.458,
+   "end": 4.939,
+   "spoken": [
+    "biggest"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 5,
+   "text": "shark",
+   "start": 4.956,
+   "end": 5.404,
+   "spoken": [
+    "shark"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 6,
+   "text": "that",
+   "start": 5.421,
+   "end": 5.603,
+   "spoken": [
+    "that"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 7,
+   "text": "ever",
+   "start": 5.62,
+   "end": 5.836,
+   "spoken": [
+    "ever"
+   ]
+  },
+  {
+   "line": 2,
+   "index": 8,
+   "text": "lived.",
+   "start": 5.852,
+   "end": 6.417,
+   "spoken": [
+    "lived"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 0,
+   "text": "It",
+   "start": 7.143,
+   "end": 7.391,
+   "spoken": [
+    "It"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 1,
+   "text": "hunted",
+   "start": 7.408,
+   "end": 7.823,
+   "spoken": [
+    "hunted"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 2,
+   "text": "the",
+   "start": 7.84,
+   "end": 8.022,
+   "spoken": [
+    "the"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 3,
+   "text": "oceans",
+   "start": 8.039,
+   "end": 8.554,
+   "spoken": [
+    "oceans"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 4,
+   "text": "from",
+   "start": 8.57,
+   "end": 8.769,
+   "spoken": [
+    "from"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 5,
+   "text": "about",
+   "start": 8.786,
+   "end": 9.151,
+   "spoken": [
+    "about"
+   ]
+  },
+  {
+   "line": 3,
+   "index": 6,
+   "text": "twenty-three",
+   "start": 9.168,
+   "end": 9.948,
+   "spoken": [
+    "twenty-three"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 0,
+   "text": "to",
+   "start": 9.965,
+   "end": 10.097,
+   "spoken": [
+    "to"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 1,
+   "text": "three",
+   "start": 10.114,
+   "end": 10.496,
+   "spoken": [
+    "three"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 2,
+   "text": "point",
+   "start": 10.512,
+   "end": 10.927,
+   "spoken": [
+    "point"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 3,
+   "text": "six",
+   "start": 10.944,
+   "end": 11.326,
+   "spoken": [
+    "six"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 4,
+   "text": "million",
+   "start": 11.342,
+   "end": 11.84,
+   "spoken": [
+    "million"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 5,
+   "text": "years",
+   "start": 11.857,
+   "end": 12.239,
+   "spoken": [
+    "years"
+   ]
+  },
+  {
+   "line": 4,
+   "index": 6,
+   "text": "ago.",
+   "start": 12.255,
+   "end": 12.72,
+   "spoken": [
+    "ago"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 0,
+   "text": "But",
+   "start": 13.346,
+   "end": 13.612,
+   "spoken": [
+    "But"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 1,
+   "text": "no",
+   "start": 13.628,
+   "end": 13.861,
+   "spoken": [
+    "no"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 2,
+   "text": "complete",
+   "start": 13.877,
+   "end": 14.442,
+   "spoken": [
+    "complete"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 3,
+   "text": "skeleton",
+   "start": 14.458,
+   "end": 15.056,
+   "spoken": [
+    "skeleton"
+   ]
+  },
+  {
+   "line": 5,
+   "index": 4,
+   "text": "exists.",
+   "start": 15.072,
+   "end": 15.919,
+   "spoken": [
+    "exists"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 0,
+   "text": "We",
+   "start": 16.595,
+   "end": 16.844,
+   "spoken": [
+    "We"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 1,
+   "text": "have",
+   "start": 16.86,
+   "end": 17.126,
+   "spoken": [
+    "have"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 2,
+   "text": "giant",
+   "start": 17.143,
+   "end": 17.674,
+   "spoken": [
+    "giant"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 3,
+   "text": "teeth,",
+   "start": 17.69,
+   "end": 18.188,
+   "spoken": [
+    "teeth"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 4,
+   "text": "up",
+   "start": 18.437,
+   "end": 18.587,
+   "spoken": [
+    "up"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 5,
+   "text": "to",
+   "start": 18.603,
+   "end": 18.72,
+   "spoken": [
+    "to"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 6,
+   "text": "eighteen",
+   "start": 18.736,
+   "end": 19.384,
+   "spoken": [
+    "eighteen"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 7,
+   "text": "centimetres",
+   "start": 19.4,
+   "end": 20.247,
+   "spoken": [
+    "centimetres"
+   ]
+  },
+  {
+   "line": 6,
+   "index": 8,
+   "text": "long,",
+   "start": 20.264,
+   "end": 20.728,
+   "spoken": [
+    "long"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 0,
+   "text": "and",
+   "start": 21.077,
+   "end": 21.259,
+   "spoken": [
+    "and"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 1,
+   "text": "a",
+   "start": 21.276,
+   "end": 21.359,
+   "spoken": [
+    "a"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 2,
+   "text": "few",
+   "start": 21.376,
+   "end": 21.741,
+   "spoken": [
+    "few"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 3,
+   "text": "huge",
+   "start": 21.758,
+   "end": 22.305,
+   "spoken": [
+    "huge"
+   ]
+  },
+  {
+   "line": 7,
+   "index": 4,
+   "text": "vertebrae.",
+   "start": 22.322,
+   "end": 23.185,
+   "spoken": [
+    "vertebrae"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 0,
+   "text": "From",
+   "start": 23.811,
+   "end": 24.209,
+   "spoken": [
+    "From"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 1,
+   "text": "these,",
+   "start": 24.226,
+   "end": 24.641,
+   "spoken": [
+    "these"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 2,
+   "text": "scientists",
+   "start": 24.873,
+   "end": 25.687,
+   "spoken": [
+    "scientists"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 3,
+   "text": "estimate",
+   "start": 25.703,
+   "end": 26.301,
+   "spoken": [
+    "estimate"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 4,
+   "text": "fifteen",
+   "start": 26.318,
+   "end": 26.982,
+   "spoken": [
+    "fifteen"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 5,
+   "text": "to",
+   "start": 26.998,
+   "end": 27.164,
+   "spoken": [
+    "to"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 6,
+   "text": "eighteen",
+   "start": 27.181,
+   "end": 27.745,
+   "spoken": [
+    "eighteen"
+   ]
+  },
+  {
+   "line": 8,
+   "index": 7,
+   "text": "metres.",
+   "start": 27.762,
+   "end": 28.492,
+   "spoken": [
+    "metres"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 0,
+   "text": "That",
+   "start": 28.968,
+   "end": 29.283,
+   "spoken": [
+    "That"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 1,
+   "text": "is",
+   "start": 29.3,
+   "end": 29.433,
+   "spoken": [
+    "is"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 2,
+   "text": "about",
+   "start": 29.449,
+   "end": 29.781,
+   "spoken": [
+    "about"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 3,
+   "text": "three",
+   "start": 29.798,
+   "end": 30.13,
+   "spoken": [
+    "three"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 4,
+   "text": "times",
+   "start": 30.147,
+   "end": 30.645,
+   "spoken": [
+    "times"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 5,
+   "text": "the",
+   "start": 30.661,
+   "end": 30.777,
+   "spoken": [
+    "the"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 6,
+   "text": "largest",
+   "start": 30.794,
+   "end": 31.375,
+   "spoken": [
+    "largest"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 7,
+   "text": "great",
+   "start": 31.392,
+   "end": 31.807,
+   "spoken": [
+    "great"
+   ]
+  },
+  {
+   "line": 9,
+   "index": 8,
+   "text": "white.",
+   "start": 31.823,
+   "end": 32.404,
+   "spoken": [
+    "white"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 0,
+   "text": "One",
+   "start": 33.08,
+   "end": 33.528,
+   "spoken": [
+    "One"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 1,
+   "text": "3D",
+   "start": 33.545,
+   "end": 34.176,
+   "spoken": [
+    "3D"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 2,
+   "text": "model",
+   "start": 34.192,
+   "end": 34.591,
+   "spoken": [
+    "model"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 3,
+   "text": "suggests",
+   "start": 34.607,
+   "end": 35.271,
+   "spoken": [
+    "suggests"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 4,
+   "text": "over",
+   "start": 35.288,
+   "end": 35.537,
+   "spoken": [
+    "over"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 5,
+   "text": "sixty",
+   "start": 35.554,
+   "end": 36.018,
+   "spoken": [
+    "sixty"
+   ]
+  },
+  {
+   "line": 10,
+   "index": 6,
+   "text": "tonnes.",
+   "start": 36.035,
+   "end": 36.749,
+   "spoken": [
+    "tonnes"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 0,
+   "text": "Estimates",
+   "start": 37.425,
+   "end": 38.122,
+   "spoken": [
+    "Estimates"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 1,
+   "text": "still",
+   "start": 38.138,
+   "end": 38.504,
+   "spoken": [
+    "still"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 2,
+   "text": "vary,",
+   "start": 38.52,
+   "end": 39.035,
+   "spoken": [
+    "vary"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 3,
+   "text": "from",
+   "start": 39.267,
+   "end": 39.483,
+   "spoken": [
+    "from"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 4,
+   "text": "fourteen",
+   "start": 39.5,
+   "end": 40.197,
+   "spoken": [
+    "fourteen"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 5,
+   "text": "metres",
+   "start": 40.213,
+   "end": 40.678,
+   "spoken": [
+    "metres"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 6,
+   "text": "to",
+   "start": 40.695,
+   "end": 40.811,
+   "spoken": [
+    "to"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 7,
+   "text": "over",
+   "start": 40.828,
+   "end": 41.143,
+   "spoken": [
+    "over"
+   ]
+  },
+  {
+   "line": 11,
+   "index": 8,
+   "text": "twenty,",
+   "start": 41.16,
+   "end": 41.724,
+   "spoken": [
+    "twenty"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 0,
+   "text": "and",
+   "start": 41.99,
+   "end": 42.156,
+   "spoken": [
+    "and"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 1,
+   "text": "experts",
+   "start": 42.172,
+   "end": 42.82,
+   "spoken": [
+    "experts"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 2,
+   "text": "debate",
+   "start": 42.836,
+   "end": 43.284,
+   "spoken": [
+    "debate"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 3,
+   "text": "its",
+   "start": 43.301,
+   "end": 43.484,
+   "spoken": [
+    "its"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 4,
+   "text": "body",
+   "start": 43.5,
+   "end": 43.832,
+   "spoken": [
+    "body"
+   ]
+  },
+  {
+   "line": 12,
+   "index": 5,
+   "text": "shape.",
+   "start": 43.849,
+   "end": 44.397,
+   "spoken": [
+    "shape"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 0,
+   "text": "Now",
+   "start": 45.092,
+   "end": 45.524,
+   "spoken": [
+    "Now"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 1,
+   "text": "only",
+   "start": 45.541,
+   "end": 45.922,
+   "spoken": [
+    "only"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 2,
+   "text": "its",
+   "start": 45.939,
+   "end": 46.138,
+   "spoken": [
+    "its"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 3,
+   "text": "teeth",
+   "start": 46.155,
+   "end": 46.537,
+   "spoken": [
+    "teeth"
+   ]
+  },
+  {
+   "line": 13,
+   "index": 4,
+   "text": "remain.",
+   "start": 46.553,
+   "end": 47.234,
+   "spoken": [
+    "remain"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 0,
+   "text": "Subscribe",
+   "start": 48.01,
+   "end": 48.889,
+   "spoken": [
+    "Subscribe"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 1,
+   "text": "for",
+   "start": 48.906,
+   "end": 49.055,
+   "spoken": [
+    "for"
+   ]
+  },
+  {
+   "line": 14,
+   "index": 2,
+   "text": "more.",
+   "start": 49.072,
+   "end": 49.587,
+   "spoken": [
+    "more"
+   ]
+  }
+ ]
+}

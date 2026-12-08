@@ -1,0 +1,173 @@
+@title CHAPTER FOUR | Anatomy of a Giant
+@pool skeleton_full
+Stand in front of a Tyrannosaurus skeleton, and the first thing you notice is the size.
+The second is the shape.
+It is not a lizard, and it is not a crocodile.
+It is a two-legged animal built around a huge head, a short, powerful neck, a deep chest, and a thick, tapering tail.
+@pool skeleton_full
+Let us start with the biggest question: how big?
+@chart sizes
+@pool skeleton_full
+The most complete large skeleton in the world is a Tyrannosaurus nicknamed Sue.
+It is catalogued as FMNH PR 2081, and it lives at the Field Museum in Chicago.
+Sue is about twelve and a third metres long, from snout to tail tip, and stands about three and a half metres tall at the hips.
+@pool skeleton_full
+Another giant, called Scotty, was found in Saskatchewan in Canada.
+It is a little longer, about thirteen metres by some measures, and it has been called the largest Tyrannosaurus known.
+These are exceptional animals, though.
+Most adult Tyrannosaurus were smaller.
+@title HOW HEAVY?
+@interlude 23|skeleton_full
+@pool skeleton_full
+Length is easy to measure from a skeleton.
+Weight is not.
+Bones do not tell you how much muscle, fat, skin and air an animal carried.
+So scientists use models.
+@pool field
+One method is to build a digital model of the skeleton, wrap it in a body, and calculate the volume.
+Another is to measure the thickness of the leg bones, which have to carry the animal's weight, and compare them with living animals.
+The two methods give different answers.
+@stat|8 to 9 tonnes|Typical estimates for a large adult|Published estimates for Sue range from about 6 to over 14 tonnes
+@pool skeleton_full
+A well-known 2011 study put Sue at about nine and a half tonnes, with a wide margin of error.
+A 2019 study of Scotty estimated almost nine tonnes.
+So the commonly quoted range is roughly eight to nine tonnes, with real uncertainty on either side.
+That is more than a large bull African elephant.
+@title THE SKULL
+@pool skull_trex
+Now the head.
+A big Tyrannosaurus skull is about one and a half metres long.
+It is not a solid block of bone.
+It is full of large openings, windows that lighten the structure, and let the muscles of the jaw attach.
+@pool skull_trex
+The skull is also wide at the back, and narrower at the front.
+That shape gave the animal good forward vision, as we will see in a later chapter.
+It also gave a very strong platform for the jaw muscles.
+And the bones of the skull roof were fused and braced, so the whole skull could take huge forces without coming apart.
+@pool teeth
+The teeth are the best-known feature.
+A mature Tyrannosaurus had around sixty teeth.
+The longest, in a very large animal, could be around thirty centimetres from tip to root, and about half of that stuck out of the gum.
+@pool teeth
+They were not flat blades, like the teeth of most meat-eaters.
+In cross-section, the big teeth were thick and oval, closer to a banana than a steak knife.
+That shape made them strong enough to bite into bone without snapping.
+The edges carried small serrations, which helped to hold on to flesh.
+@pool teeth
+And they were replaced, continually.
+Growth lines in tyrannosaur teeth suggest that a tooth lasted for a year or two before a new one pushed it out.
+A Tyrannosaurus went through hundreds of teeth in its life.
+@title A HOT-BLOODED KILLER?
+@interlude 23|skeleton_full
+@pool skeleton_full
+One question about the body is not about its shape at all.
+Was Tyrannosaurus warm-blooded, like a mammal, or cold-blooded, like a lizard?
+@pool histology
+The old answer was cold-blooded, because dinosaurs were thought of as reptiles.
+The modern answer is more subtle, because the terms themselves are too simple.
+Some animals make their own body heat, and some rely on the sun, and many fall in between.
+@pool histology
+In 2014, John Grady and colleagues compared the growth rates of dinosaurs, worked out from their bone rings, with the growth rates and metabolic rates of living animals.
+Their results suggested that many dinosaurs, including large tyrannosaurs, had a metabolism somewhere in the middle, between that of a modern reptile and a mammal.
+They called it mesothermy.
+@pool skeleton_full
+That fits other evidence.
+The fast growth in the teenage years needs a lot of energy.
+The bird-like air sacs suggest an efficient way of breathing.
+@pool skeleton_full
+There is another factor, which is size.
+A huge animal loses heat very slowly, because it has so little surface for its bulk.
+So an eight-tonne rex, even with a modest metabolism, would have stayed warm for a very long time, and would have had to work hard to get rid of heat.
+@pool badlands
+It is not a settled question.
+Different methods give different answers, and some studies point towards a faster, more bird-like metabolism.
+But the idea that a rex was a sluggish, sun-warmed reptile is no longer taken seriously.
+@title THE BODY
+@pool skeleton_full
+Behind the head came the neck.
+It was short and S-shaped, and supported by strong muscles.
+Behind that came a deep rib cage, a long back, and a tail that made up almost half of the animal's length.
+@pool field
+Many of its bones were hollow.
+Tyrannosaurus, like birds, had air sacs that invaded the vertebrae, and left pockets and openings in the bone.
+This lightened the skeleton without weakening it.
+@pool anatomy_other
+The hind legs were massive.
+A thigh bone could be well over a metre long.
+The three-toed foot was built with a pinched middle bone in the arch, a feature shared by the tyrannosaurs and by some other fast dinosaurs, that spread the load of each step.
+@pool anatomy_other
+The tail was a big part of the story.
+It worked as a counterweight, balancing the heavy head and body over the hips, like a seesaw.
+It also carried the main muscle that pulled the thigh backwards with each stride.
+Without that heavy tail, the animal could not have walked.
+@title A SKELETON, PART BY PART
+@pool skeleton_full
+It helps to know what a skeleton is made of.
+A Tyrannosaurus had about ten vertebrae in its neck, and about thirteen in its back, and five fused together at the hips.
+Then came a tail of around forty bones, and it shrank in size towards the tip.
+@pool skeleton_full
+Each rib was long and curved, forming a deep, barrel-shaped chest.
+Beneath the ribs, in the belly, was a set of thin, rod-like bones called gastralia, sometimes called belly ribs.
+They were not attached to the spine, and they supported the underside of the body, much as they do in a crocodile.
+@pool anatomy_other
+Sue's skeleton also revealed something that surprised many people.
+It had a wishbone, the furcula, a thin, boomerang-shaped bone in the chest.
+Wishbones are well known in birds, and finding one in Tyrannosaurus was one more link between dinosaurs and their living descendants.
+@pool skull_trex
+The skull itself was made of dozens of separate bones, fitted together like the pieces of a puzzle.
+In life, they were covered with skin, muscle and horn.
+The huge windows in the bone were not empty, and were filled with muscle, fat and air-filled spaces.
+@pool field
+This kind of detail only comes from long, careful study.
+Each bone has been measured, compared with other specimens, and checked against living animals.
+It is what gives us confidence that when we say what a Tyrannosaurus looked like, we are working from evidence.
+@title THE ARMS
+@interlude 23|skeleton_full
+@pool skeleton_full
+And then, the arms.
+They are the most famous joke about Tyrannosaurus.
+Tiny arms, absurd arms, arms that could not even reach its mouth.
+But look closely.
+@pool anatomy_other
+A big Tyrannosaurus arm was about a metre long.
+That is longer than a human arm, attached to an animal weighing several tonnes.
+The bones are thick, with big attachment points for muscle.
+Each hand had just two fingers, with strong claws.
+@pool anatomy_other
+Calculations of the muscle power suggest that a Tyrannosaurus could lift a very large weight with each arm, on the order of a couple of hundred kilograms.
+So the arms were short, but they were not weak.
+What they were used for, though, nobody knows.
+@pool skeleton_full
+One idea is that they helped to hold struggling prey close.
+Another is that they helped the animal to rise from lying down.
+A third is that they had once been useful in smaller ancestors, and had been getting smaller ever since, with no pressure to lose them entirely.
+The honest answer is that we do not have strong evidence for any of these.
+@title WHY NOT BIGGER?
+@pool skeleton_full
+If bigger is better, why did Tyrannosaurus stop where it did?
+Part of the answer is simple physics.
+If you double an animal's length, its weight goes up by about eight times, but the strength of its bones only goes up by about four.
+@pool anatomy_other
+So bigger animals need proportionally thicker bones, and stronger muscles, and at some point the legs cannot carry the load.
+The leg bones of a rex are already very thick for their length.
+There was a limit to how much further a two-legged body could go.
+@pool hell_creek_fauna
+Food was another limit.
+A bigger predator needs more prey, and a larger range, and it eventually runs out of both.
+The rex may simply have reached the size at which the benefits stopped outweighing the costs.
+@title WHAT WE KNOW, AND HOW
+@pool field
+Every one of these descriptions was built up from fossils.
+Each bone is measured, and compared with others.
+Each muscle scar tells us where a muscle was attached, and how big it was.
+@pool skeleton_full
+The picture will keep changing.
+Every new skeleton, every new scan, adds something.
+Sue, in her glass hall in Chicago, has been studied for decades, and researchers are still publishing new findings from her bones.
+@pool skeleton_full
+That body was built for a purpose.
+It had to find food, to catch it, and to kill.
+And the most important tool for that job was a bite that was among the most powerful of any land animal that ever lived.
+@title NEXT | The bite
+@pool skull_trex teeth
+How strong was it, really?

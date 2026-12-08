@@ -1,0 +1,97 @@
+[
+ {
+  "check": "duration about 50 s (48-52)",
+  "pass": true,
+  "detail": "51.33 s"
+ },
+ {
+  "check": "resolution 1080x1920",
+  "pass": true,
+  "detail": "1080x1920"
+ },
+ {
+  "check": "30 fps",
+  "pass": true,
+  "detail": "30/1, 1540 frames"
+ },
+ {
+  "check": "H.264 video",
+  "pass": true,
+  "detail": "h264 High yuv420p"
+ },
+ {
+  "check": "AAC audio",
+  "pass": true,
+  "detail": "aac 48000 Hz 2 ch"
+ },
+ {
+  "check": "audio and video same length",
+  "pass": true,
+  "detail": "video 51.33 s, audio 51.33 s"
+ },
+ {
+  "check": "no clipping",
+  "pass": true,
+  "detail": "true peak -1.7 dBTP, sample peak -1.67 dBFS, clipped samples 0"
+ },
+ {
+  "check": "loudness suitable for Shorts",
+  "pass": true,
+  "detail": "-15.0 LUFS integrated"
+ },
+ {
+  "check": "voice position in final matches timings",
+  "pass": true,
+  "detail": "offset 5.0 ms"
+ },
+ {
+  "check": "word timings match speech onsets after pauses",
+  "pass": true,
+  "detail": "22 onsets, mean 46 ms, worst 80 ms"
+ },
+ {
+  "check": "captions equal the script word for word",
+  "pass": true,
+  "detail": "119 caption words, 119 script words"
+ },
+ {
+  "check": "captions never overlap",
+  "pass": true,
+  "detail": "50 caption cards"
+ },
+ {
+  "check": "speaking rate about 140 wpm",
+  "pass": true,
+  "detail": "141.6 wpm, 119 words, voice en-GB-RyanNeural"
+ },
+ {
+  "check": "visual changes every few seconds",
+  "pass": true,
+  "detail": "24 shots, 1.28-3.06 s, mean 2.14 s"
+ },
+ {
+  "check": "no unintended black frames",
+  "pass": true,
+  "detail": "black sections: none"
+ },
+ {
+  "check": "thumbnail.png",
+  "pass": true,
+  "detail": "1080x1920, 1.86 MB"
+ },
+ {
+  "check": "thumbnail_1280x720.png",
+  "pass": true,
+  "detail": "1280x720, 1.24 MB"
+ },
+ {
+  "check": "title under 60 characters",
+  "pass": true,
+  "detail": "26 characters"
+ },
+ {
+  "check": "description has 3 hashtags",
+  "pass": true,
+  "detail": "#Dinosaurs #Science #History"
+ }
+]

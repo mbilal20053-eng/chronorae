@@ -1,0 +1,132 @@
+@title CHAPTER TWO | Deep Roots
+@pool skeleton_full skull_trex
+Tyrannosaurus did not arrive fully formed.
+It was the last member of a long family tree, a group that paleontologists call the tyrannosauroids.
+That family was already old when Tyrannosaurus appeared, and its early members looked almost nothing like it.
+@title 167 MILLION YEARS AGO | Proceratosaurus
+@interlude 26|relatives
+@pool relatives
+The oldest known relatives lived in the Middle Jurassic.
+One, called Proceratosaurus, was found in England, in a quarry in Gloucestershire.
+It was about three metres long, with a thin snout, a small crest on its nose, and three-fingered hands.
+Dinosaurs of that kind were quick, small, and fragile, nothing like a tyrant.
+@pool feather_skin relatives
+A little later, around a hundred and sixty million years ago, came Guanlong, from the deserts of north-western China.
+It was about three metres long, lightly built, with a delicate, hollow crest along the top of its skull.
+Guanlong means crowned dragon.
+That crest was probably for display, a signal to rivals and to mates, and not for fighting.
+@title THE FEATHERED TYRANT
+@pool relatives
+In 2004, a find in China's Liaoning province changed how we picture the whole family.
+It was a small tyrannosauroid called Dilong, about one and a half metres long, most of it tail.
+Along its jaw and tail, the rock had preserved a fuzz of thin filaments, an early kind of feather.
+@pool relatives feather_skin
+Then, in 2012, researchers announced Yutyrannus, which means feathered tyrant.
+It was much larger.
+At around nine metres long, and a little over a tonne, it was one of the biggest feathered animals ever found.
+Fossils of three individuals were preserved together, with streaks of long, simple feathers over their bodies.
+@pool feather_skin
+It does not mean that Tyrannosaurus rex was feathered.
+We will look at that argument in detail later in this film.
+But it does show that feathers were part of the tyrannosaur story, long before the king.
+@title SMALL FOR 100 MILLION YEARS
+@pool relatives
+Here is the striking thing.
+For most of their history, tyrannosaurs stayed small.
+For roughly a hundred million years, they were the size of people or ponies, hunting in the shadows of bigger predators.
+In North America, those bigger predators were allosaurs, and later the carcharodontosaurs, meat-eaters twice the size of any tyrannosaur.
+@pool field badlands
+In 2019, a team led by Lindsay Zanno described a new species from the Cedar Mountain Formation in Utah, about ninety-six million years old.
+They named it Moros intrepidus, the harbinger of doom.
+Moros stood about a metre and a quarter at the hip, weighed perhaps eighty kilograms, and was built for speed, with long, slender legs.
+@pool skeleton_full relatives
+Moros matters because of where it sits on the family tree.
+It looks like an early member of the group that led to the giants, and it lived in North America.
+That implies the ancestors of Tyrannosaurus had already crossed over from Asia, millions of years before the giants arrived.
+@title BRAINS BEFORE BRAWN
+@interlude 26|badlands field
+@pool badlands field
+A few years earlier, in the Kyzylkum Desert of Uzbekistan, Stephen Brusatte and colleagues studied another animal, Timurlengia.
+It lived about ninety million years ago, and it was only about the size of a horse.
+But CT scans of its skull revealed an inner ear built for hearing low-frequency sounds, and a brain that already looked like a tyrannosaur's.
+@pool field skull_trex
+The conclusion was striking.
+The tyrannosaurs' sharp senses evolved first, while they were still small.
+Their huge size came afterwards, when the world changed around them.
+@title HOW TO READ A FAMILY TREE
+@pool field
+It is worth asking how scientists work out a family tree for animals that have been dead for tens of millions of years.
+The method is to list hundreds of features of the skeleton, in many species, such as the number of teeth, the shape of a bone, or the position of an opening in the skull.
+Then a computer looks for the arrangement of species that explains the pattern of shared features most simply.
+@pool relatives
+The result is a hypothesis, and not a fact.
+Every new fossil can shift a branch.
+A good example is a small tyrannosaur from Mongolia called Raptorex, announced in 2009, which was claimed to show that tyrannosaurs had their typical body plan long before they became big.
+@pool relatives
+In 2011, a reanalysis argued that Raptorex was not an adult of a separate species at all.
+It was probably a young Tarbosaurus, and the features that had seemed so primitive were simply those of a juvenile.
+It is a reminder to treat any single new fossil carefully, and a good example of how science corrects itself.
+@title THE RISE OF THE GIANTS
+@pool skeleton_full relatives
+That change came about eighty million years ago.
+By then, the big allosaur-like predators were fading from the northern continents, and tyrannosaurs began to move into the space they left.
+Within perhaps fifteen million years, they went from the size of a horse to the size of a bus.
+@pool relatives skeleton_full
+We can read this growth in the fossils.
+Lythronax, from Utah, lived about eighty million years ago, with a wide, short skull that gave it good binocular vision.
+Gorgosaurus and Daspletosaurus came a few million years later.
+Albertosaurus, from Alberta, was nine metres long, but lightly built, with thin legs and a narrower head.
+@pool skeleton_full relatives
+On the other side of the world, in the Gobi Desert of Mongolia, lived Tarbosaurus.
+It is the closest known relative of Tyrannosaurus.
+In 2016, a new analysis placed Tyrannosaurus together with Tarbosaurus, and with a recently found animal from China called Zhuchengtyrannus, in a single branch of the family tree.
+@pool skull_trex relatives
+It suggests that the ancestors of Tyrannosaurus came across the Bering land bridge, from Asia to North America, in the last stage of the Cretaceous.
+Not everyone agrees, and the fossil record is full of gaps.
+But the idea fits the evidence we have.
+@title THE LONG-NOSED TYRANTS
+@interlude 26|relatives
+@pool relatives
+Not every late tyrannosaur had the deep, powerful skull of Tyrannosaurus.
+In Mongolia lived Alioramus, a tyrannosaur with a long, low snout, and a row of small bony bumps along its nose.
+It was lightly built, and it probably hunted smaller prey than its heavier cousins.
+@pool relatives
+In 2014, researchers described another, from southern China, called Qianzhousaurus.
+It also had a long, narrow snout, and it was nicknamed Pinocchio rex by the press.
+In Mongolia, Alioramus lived in the same rocks as Tarbosaurus, so two very different kinds of tyrannosaur could share the same part of the world.
+@pool relatives
+That is an important point.
+It suggests that the tyrannosaur body plan was flexible, and that different species could specialise on different prey.
+The deep-skulled giants and the slender, long-snouted ones may not have competed directly.
+@title WHAT MAKES A TYRANNOSAUR
+@pool teeth skull_trex
+By the late Cretaceous, the tyrannosaurs shared a set of features that no other dinosaurs had.
+Their skulls were deep and strong, with the bones fused together in the roof.
+Their front teeth were D-shaped in cross-section, like thick pegs, while other meat-eaters' teeth were thin and blade-like.
+@pool skeleton_full relatives
+Their arms were short, and their hands had just two fingers.
+Their hind legs were long and powerful, and their tail was heavy, balancing the head.
+The same plan was built on a small scale for Albertosaurus, and on a vast one for Tyrannosaurus.
+@title SHRINKING ARMS
+@pool anatomy_other
+There is one more trend that the family tree reveals.
+The earliest tyrannosauroids, such as Guanlong, had three fingers on each hand, and arms of a good length.
+Later tyrannosaurs lost the third finger, and their arms became shorter and shorter.
+@pool skull_trex
+At the same time, the skull was getting bigger and stronger.
+It is as if the head had taken over the job that the hands once did.
+Rather than grabbing prey, the animal killed with its jaws.
+@pool skeleton_full
+In the end, the arms of Tarbosaurus were proportionally even smaller than those of Tyrannosaurus.
+So it was not a trait unique to the king, but a long-term trend in the whole family.
+It was an evolutionary trade, with the arms being given up while the skull was perfected.
+@title THE LAST AND THE LARGEST
+@pool skeleton_full skull_trex
+Tyrannosaurus rex first appears in the fossil record about sixty-eight million years ago.
+By then, the family had been evolving, in one form or another, for a hundred million years.
+It was larger than any tyrannosaur before it, and larger than any predator on land in North America at the time.
+@pool badlands
+Its reign was brief, in geological terms.
+Tyrannosaurus rex lived for perhaps two million years.
+Then, sixty-six million years ago, its world ended.
+But first, let us walk through the world it ruled.

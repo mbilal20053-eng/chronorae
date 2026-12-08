@@ -1,0 +1,10 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="en-GB">
+<voice name="en-GB-RyanNeural">
+<mstts:silence type="Leading-exact" value="80ms"/>
+<mstts:silence type="Tailing-exact" value="100ms"/>
+<mstts:silence type="Sentenceboundary-exact" value="260ms"/>
+<prosody rate="+4.0%" pitch="-2%">
+Over two million stone blocks. <break time="120ms"/>How were they moved? <break time="320ms"/>Around twenty-six hundred BC, <phoneme alphabet="ipa" ph="ˈkuːfuːz">Khufu's</phoneme> pyramid rose at <phoneme alphabet="ipa" ph="ˈɡiːzə">Giza</phoneme>. Most of its stone was cut nearby. <break time="160ms"/>But its fine white casing came from <phoneme alphabet="ipa" ph="ˈtʊərə">Tura</phoneme>, across the Nile. <break time="330ms"/>In twenty thirteen, near the Red Sea, archaeologists found Egypt's oldest inscribed papyri, including logbooks from an inspector, <phoneme alphabet="ipa" ph="ˈmɛrər">Merer</phoneme>. His crew of about forty loaded <phoneme alphabet="ipa" ph="ˈtʊərə">Tura</phoneme> limestone onto boats bound for <phoneme alphabet="ipa" ph="ˈɡiːzə">Giza</phoneme>. <break time="330ms"/>On land, stones likely rode on sledges. A tomb painting, centuries later, shows water poured before a sledge hauling a colossal statue. Tests show damp sand can halve the pull. <break time="300ms"/>Going up? Most experts say ramps. At <phoneme alphabet="ipa" ph="ˈhætnuːb">Hatnub</phoneme> quarry, a steep one from <phoneme alphabet="ipa" ph="ˈkuːfuːz">Khufu's</phoneme> time has post holes, likely for hauling ropes. <break time="160ms"/><phoneme alphabet="ipa" ph="ˈɡiːzəz">Giza's</phoneme> exact design? Still debated. <break time="220ms"/>The stones are silent. <phoneme alphabet="ipa" ph="ˈmɛrərz">Merer's</phoneme> logbooks aren't. 
+</prosody>
+</voice>
+</speak>

@@ -1,0 +1,106 @@
+{
+ "davis": {
+  "title": "Chicxulub impact - artist impression.jpg",
+  "author": "Donald E. Davis",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicxulub_impact_-_artist_impression.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "trex": {
+  "title": "Tyrannosaurus Rex skeleton is on display in the Dinosaurs hall at the Smithsonian's National Museum of Natural History in Washington, D.C..jpg",
+  "author": "USDAgov",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_skeleton_is_on_display_in_the_Dinosaurs_hall_at_the_Smithsonian%27s_National_Museum_of_Natural_History_in_Washington,_D.C..jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "knight": {
+  "title": "Tyrannosaurus Rex and Triceratops, painting by Charles R Knight.jpg",
+  "author": "Charles Robert Knight",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_and_Triceratops,_painting_by_Charles_R_Knight.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "boundary": {
+  "title": "K–Pg boundary in Colorado.JPG",
+  "author": "Jeffrey Beall",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:K%E2%80%93Pg_boundary_in_Colorado.JPG",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "iridium": {
+  "title": "Iridium (Element - 77) 1.jpg",
+  "author": "James St. John",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Iridium_(Element_-_77)_1.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "alvarez": {
+  "title": "LWA with Walt.JPG",
+  "author": "U S Government",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:LWA_with_Walt.JPG",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "crater": {
+  "title": "Chicxulub.jpg",
+  "author": "Shuttle Radar Topography Mission",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicxulub.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "bennu": {
+  "title": "BennuAsteroid.jpg",
+  "author": "NASA/Goddard/University of Arizona",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:BennuAsteroid.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "triceratops": {
+  "title": "HustonTriceratops.jpg",
+  "author": "TheUltimateGrass",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:HustonTriceratops.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "deccan": {
+  "title": "Deccan Traps.jpg",
+  "author": "Shyamal L.",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Deccan_Traps.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "deccan_wide": {
+  "title": "Deccan Trap.jpg",
+  "author": "Shyamal L.",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Deccan_Trap.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "cassowary": {
+  "title": "Cassowary head frontal.jpg",
+  "author": "Paul IJsendoorn",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Cassowary_head_frontal.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "heron": {
+  "title": "211 Great blue Heron.jpg",
+  "author": "John James Audubon",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:211_Great_blue_Heron.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ }
+}

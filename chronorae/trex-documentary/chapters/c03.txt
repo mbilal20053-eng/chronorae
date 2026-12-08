@@ -1,0 +1,132 @@
+@title CHAPTER THREE | The World of Hell Creek
+@pool badlands
+If you want to understand an animal, you have to understand its home.
+A predator is shaped by what it eats, by where it lives, and by what is trying to eat it.
+So before we look at the bones of Tyrannosaurus, let us rebuild the place where it lived.
+@chart map_na
+@pool badlands
+The Hell Creek Formation is a thick stack of sandstone, mudstone and clay.
+It is exposed across eastern Montana, the Dakotas and Wyoming.
+Most of it was laid down between about sixty-eight and sixty-six million years ago, in the last stretch of the Cretaceous Period.
+@pool seaway
+At that time, North America looked very different.
+For tens of millions of years, a shallow arm of the ocean, the Western Interior Seaway, had split the continent into two landmasses, one in the west and one in the east.
+By the time of Tyrannosaurus, that sea was shrinking and draining away to the east and the north.
+@pool badlands
+To the west, the young Rocky Mountains were rising.
+Rivers carried sand and mud down from the highlands, and spread it across a broad, low coastal plain.
+That plain, layer upon layer, became the Hell Creek rocks that we dig into today.
+@pool extinction
+Volcanoes in the west were also active.
+They threw ash across the plain, and some of that ash settled in thin layers between the river deposits.
+Those ash layers are a gift to scientists.
+They contain minerals that can be dated with radioactive decay, so we can put real ages on the rocks around the bones.
+@title RIVERS AND FOSSIL SOILS
+@interlude 25|badlands
+@pool badlands
+The rocks themselves are a record of the landscape.
+Geologists read the shapes of sandstone bodies, and can tell where a river channel once ran.
+Curved layers show where a river bent, and mud-filled hollows mark old lakes, and abandoned loops of the stream.
+@pool field
+Between the channels, the mudstones contain fossil soils.
+You can see roots preserved in them, and the colours of ancient soil layers, from the grey of swampy ground to the red of drier land.
+They show that the plain flooded in some seasons, and dried out in others.
+@pool badlands
+It means that the world of Tyrannosaurus was not a single, uniform forest.
+It was a patchwork of river banks, swamps, drier forest, and open clearings.
+Each one had its own plants, and its own animals.
+@title A WARM, WET PLAIN
+@pool flora
+So what was the weather like?
+There was no ice at the poles.
+The climate was warm and humid, probably something like the modern coasts of the southern United States, though with differences in the seasons.
+Fossil crocodile relatives and turtles in the Hell Creek rocks tell us that hard freezes were rare.
+@pool flora
+The plants tell us the same story.
+Fossil leaves show a forest of broad-leaved flowering trees, with conifers related to the modern dawn redwood, and ferns, and palms.
+Grasslands had not yet spread across the world.
+Flowering plants were a fairly new group, and they were already the dominant plants in this ecosystem.
+@pool flora badlands
+The ground under the trees was thick with ferns.
+Rivers meandered across the plain, and swamps filled the low places.
+When the rivers flooded, they buried the bodies of animals in mud.
+That is why we find so many fossils here.
+@title THE GREAT HERBIVORES
+@pool hell_creek_fauna
+The most common large dinosaur in Hell Creek was Triceratops.
+It was about eight or nine metres long, with a massive skull, three horns, and a bony frill.
+Counts of fossils in the formation suggest that Triceratops made up a large share of all the big dinosaur bones, so it was probably very abundant.
+@pool hell_creek_fauna
+Its relative Torosaurus lived here too, with an even longer frill, and with large openings in it.
+Whether Torosaurus was a separate species, or just an older Triceratops whose frill had grown and changed, is another argument in this field.
+Both ideas have been defended in print.
+@pool hell_creek_fauna
+Then there was Edmontosaurus, a duck-billed dinosaur around twelve metres long.
+It had a broad, toothless beak at the front of its mouth, and hundreds of grinding teeth behind.
+It was a herd animal, and probably an important source of food for the tyrannosaurs.
+@pool hell_creek_fauna
+Armoured dinosaurs also lived here.
+Ankylosaurus was a low, wide animal, protected by bony plates and a heavy club on its tail.
+Pachycephalosaurus had a dome of thick bone on top of its skull, and its relatives Dracorex and Stygimoloch were once thought to be separate species.
+Some paleontologists argue that they were younger stages of Pachycephalosaurus, which would be a growth story much like the one we will meet later with Tyrannosaurus.
+@title SMALLER LIVES
+@pool hell_creek_fauna
+Beneath the giants lived a bustling cast of small animals.
+Thescelosaurus, a stocky plant-eater, about three or four metres long, browsed the undergrowth.
+Ostrich-like dinosaurs, the ornithomimids, ran across open ground.
+@pool feather_skin
+Small, feathered predators hunted lizards and mammals.
+One of them, Anzu, was an oviraptorosaur about three and a half metres long, sometimes nicknamed the chicken from hell.
+Birds were here too, along with pterosaurs overhead.
+@pool reptiles
+The rivers and swamps held crocodile relatives, turtles, salamanders, and fish.
+The ancestors of today's alligators and crocodiles had changed very little, and they hunted at the water's edge, as their descendants still do.
+@pool mammals
+And there were mammals, though none of them was big.
+Most were the size of mice or rats.
+One, Didelphodon, was a marsupial about the size of a cat, with strong, crushing teeth, and may have hunted small animals, including young reptiles.
+For mammals, this was a long wait, because their time would come, but only after the dinosaurs were gone.
+@title TRICERATOPS FOUGHT BACK
+@pool hell_creek_fauna
+The horns of Triceratops were not just for defence against predators.
+In 2009, Andrew Farke and colleagues studied the skulls of many Triceratops, and found that a number of them had wounds on the bones of the frill, the cheek, and the skull roof.
+@pool hell_creek_fauna
+They compared those wounds with the pattern of injuries in other horned animals, and concluded that many of them look like the marks of horns from another Triceratops.
+In other words, they fought each other, probably over mates or status, much as deer and antelope do today.
+@pool hell_creek_fauna
+So the horns served at least two purposes.
+They were weapons against rivals, and against predators, and also signals.
+It is a reminder that the animals of Hell Creek had complicated social lives, which we are only starting to understand.
+@title THE HUNTERS OF THE UNDERGROWTH
+@pool feather_skin
+Not all the meat-eaters in Hell Creek were giants.
+Small, feathered predators called dromaeosaurs, relatives of Velociraptor, also lived there.
+One of them, Acheroraptor, was named in 2013, from Montana, and was about two metres long, with a sickle-shaped claw on each foot.
+@pool feather_skin
+These animals probably hunted small prey, such as lizards, mammals, and young dinosaurs.
+They lived beneath the notice of the great tyrannosaur, and their own world was a smaller, quicker one.
+But they were hunters, and so they matter for understanding the food web.
+@title THE KING AT THE TOP
+@pool skeleton_full
+At the top of this food chain stood Tyrannosaurus.
+In the Hell Creek ecosystem, it was the only large predator.
+There were smaller meat-eaters, but none of them was anywhere near its size.
+@pool skull_trex
+That matters.
+In modern African grasslands, there are many large carnivores, and they compete for the same food.
+In Hell Creek, there was probably only one species of big predator, and so a rex could, in principle, take almost any prey in the neighbourhood.
+@pool hell_creek_fauna skeleton_full
+For young Triceratops, a hunting rex was a constant threat.
+For adult ones, the story may have been more complicated.
+We will see, in a later chapter, what the fossils reveal about how these animals met.
+@pool badlands
+It was a rich world, and a stable one.
+Plants grew, herbivores fed, and carnivores followed.
+Nothing in the rocks suggests that anyone, any rex, any Triceratops, knew that it was close to the end.
+@pool night_sky
+But at the very end of this world, something else was on its way.
+Far above the plain, in the cold dark of the solar system, a rock was falling towards the Earth.
+@title NEXT | The body of a giant
+@pool skeleton_full
+But first, the animal itself.
+Let us take it apart, bone by bone.

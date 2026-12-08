@@ -1,0 +1,129 @@
+@title CHAPTER SIX | Senses and Brain
+@pool birds_senses
+A predator is only as good as its senses.
+It has to know where the prey is, where it is going, and whether it is injured or healthy.
+It has to do this in forest, or in fog, or in the dark.
+So what could a Tyrannosaurus see, smell and hear?
+@title READING A BRAIN FROM A SKULL
+@interlude 23|field
+@pool field
+The answer is hidden inside the skull.
+A living brain does not fossilise, but the space that held it does.
+If you fill that space with a model, you get an endocast, a rough copy of the shape of the brain.
+@pool skull_trex
+In the 2000s, Lawrence Witmer and Ryan Ridgely scanned the skull of a Tyrannosaurus with a medical CT scanner, and mapped the inside of the braincase.
+They could trace the shape of the brain, the nerves, the blood vessels, and the structures of the inner ear.
+It gave a far more detailed look inside a Tyrannosaurus head than anyone had managed before.
+@title SMELL
+@pool birds_senses
+The first surprise was the front of the brain.
+The two olfactory bulbs, the parts that process smells, were very large.
+In proportion to the rest of the brain, they were among the biggest of any dinosaur.
+@pool birds_senses
+Another team, led by Darla Zelenitsky, compared the bulbs of many meat-eating dinosaurs.
+They found that tyrannosaurs had unusually large ones, similar to those of animals that rely heavily on smell, such as the turkey vulture.
+The nasal passages of Tyrannosaurus were also large and complex, with plenty of room for smell-sensing tissue.
+@pool skull_trex
+It suggests that a rex could pick up scents from a long way off.
+That is useful for finding a carcass, and also for tracking living prey by its trail.
+It does not tell us how well it could do either, but the evidence points in the same direction.
+@title VISION
+@pool birds_senses
+Now the eyes.
+In 2006, Kent Stevens built a computer model of the skull of Tyrannosaurus, and studied what its eyes would have seen.
+The key was where the eye sockets were placed.
+@pool skull_trex
+In many predatory dinosaurs, the eyes look sideways.
+In Tyrannosaurus, the snout was narrow and the back of the skull was wide, so the eyes pointed forward.
+The fields of view of the two eyes overlapped in front, by around fifty degrees.
+@pool birds_senses
+That overlap is what gives an animal depth perception.
+It is the same trick that hawks and cats use to judge distance.
+Stevens found that the binocular overlap of Tyrannosaurus was wider than that of a modern hawk.
+@pool birds_senses
+He also estimated how sharp its vision was, from the size of the eyeballs, and the number of nerve cells that could fit in the retina.
+His model suggested that the eyesight was better than ours, in some estimates many times better.
+That last number is a model result, though, and it cannot be checked directly.
+@pool reptiles
+We know less about colour.
+Many dinosaurs probably saw colour, as birds do, and their living relatives, the crocodilians, have colour vision too.
+But there is no way to tell what the retina of a rex contained, and so no way to know what colours it could see.
+@title THE SIZE OF A NOSE
+@pool skull_trex
+It helps to see how large the nose of a Tyrannosaurus really was.
+The nasal passage ran along the snout, and into the skull, through a wide, branching cavity.
+That cavity was lined with tissue that detects smells, and its surface was much larger than the opening of the nostril would suggest.
+@pool birds_senses
+Animals with a good sense of smell, like vultures and bears, have large nasal cavities, and large olfactory bulbs.
+Tyrannosaurus had both.
+It could probably follow a scent trail, and distinguish the smell of different animals, even from a distance.
+@pool birds_senses
+That ability would also help it to find a mate, or a rival.
+In many animals, smell is the language of territory.
+We cannot know whether a rex marked its range, but the equipment was there.
+@title A DIGITAL BRAIN
+@pool field
+The first detailed look inside a Tyrannosaurus skull came with the arrival of CT scanning.
+In the late 1990s, Christopher Brochu scanned the braincase of Sue, and built a digital model of the space inside.
+It was one of the earliest such studies of a large dinosaur.
+@pool skull_trex
+The model showed a brain that was long and narrow, with its parts arranged in a line, as in reptiles and birds, rather than being stacked up, as in mammals.
+It also showed the pathways of the nerves, and the passages for blood vessels.
+@pool birds_senses
+Since then, scans of other skulls, and of other tyrannosaurs, have confirmed and extended the picture.
+Each one is a new view of a mind that last worked sixty-six million years ago, and it is hard to think of a more remarkable use for a medical scanner.
+@title HEARING AND BALANCE
+@pool birds_senses
+The inner ear is a coiled structure called the cochlea.
+In Tyrannosaurus, it was long, longer than in most reptiles.
+Studies of its length suggest that the animal was tuned to low-frequency sounds.
+@pool birds_senses
+That kind of hearing is best for deep rumbles, and for the sounds of large animals moving, and also for communication over long distances.
+Its relatives may have had a similar range.
+The earlier tyrannosaur Timurlengia, which we met in chapter two, had this kind of inner ear while still small, so the trait is old in the family.
+@pool skull_trex
+The balance organs tell a similar story.
+The semicircular canals of Tyrannosaurus were large, as in animals that need to keep their heads steady while the body moves.
+For an animal with a head of several hundred kilograms on a short neck, that was a very useful skill.
+@title A SENSITIVE FACE
+@pool reptiles
+And touch.
+The bones of the snout and jaw in tyrannosaurs are covered with tiny openings, called foramina, where nerves and blood vessels passed through.
+In 2017, Thomas Carr and colleagues, studying a relative called Daspletosaurus, argued that this pattern looks like that of modern crocodiles.
+@pool reptiles
+A crocodile's face is packed with pressure sensors.
+They detect tiny ripples in the water, and the slightest touch.
+If tyrannosaurs had faces like that, they may have been very sensitive to the feel of prey, and to the feel of a mate, a rival, or a nest.
+@title A BRAIN, AND WHAT IT COULD DO
+@pool skull_trex
+How smart was it?
+That is a harder question, because brain size does not map neatly onto intelligence.
+The braincase of a big Tyrannosaurus held a brain that was a few hundred cubic centimetres in volume.
+@pool birds_senses
+In proportion to its body, it was bigger than that of most reptiles, and smaller than that of most birds.
+Researchers compare brains using a measure called the encephalisation quotient.
+Estimates for Tyrannosaurus put it somewhere between the two groups, in the range of a crocodile to a large bird.
+@pool birds_senses
+In 2023, a study by Suzana Herculano-Houzel suggested that large dinosaurs might have had many more brain cells than that, perhaps more than three billion, comparable to a baboon.
+It was a bold claim, and it got a lot of attention.
+@pool field
+In 2024, a team led by Kai Caspar argued the opposite.
+They pointed out that in many living reptiles, the brain fills only part of the braincase, with the rest taken up by fluid, membranes and blood vessels.
+If that was true of dinosaurs too, then the endocasts overestimate the real size of the brain, and the neuron counts would be too high.
+@pool skull_trex
+The question is open.
+The truth, as usual, is probably somewhere in the middle.
+Tyrannosaurus was clearly not stupid, and its senses were well developed.
+But whether it was clever like a crow, or like a crocodile, is not yet settled.
+@title PUTTING IT TOGETHER
+@pool birds_senses skull_trex
+So the picture is of a predator with a powerful nose, forward-facing eyes, and ears tuned to low sounds.
+It could smell a carcass from far away, track a moving animal in the dusk, and judge the distance of a leap.
+It had a face sensitive to touch, and a body with excellent balance.
+@pool badlands
+These are the tools of a hunter.
+But did it actually use them to hunt?
+For that, we need to know how it moved.
+@title NEXT | Movement
+@pool trackway
+Could it run?
